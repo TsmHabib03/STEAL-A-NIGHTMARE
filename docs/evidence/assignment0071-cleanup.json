@@ -5,7 +5,7 @@
       "bytes": 2690273,
       "sha256": "0E9A79686BBF26C69C10019F5327A8F513EEE0E04CD1118B09818E40999DFD4D",
       "survivor": "Forgotten-Dreamyard-005-Isolated.rbxl",
-      "status": "Planned, requires tracked remote survivor and clone verification",
+      "status": "Removed after remote and fresh-clone hash verification",
       "reason": "Complete byte-identical duplicate, no active Studio reference or executable/configuration dependency found. Original identity remains in historical inventory."
     },
     {
@@ -13,7 +13,7 @@
       "bytes": 2690273,
       "sha256": "0E9A79686BBF26C69C10019F5327A8F513EEE0E04CD1118B09818E40999DFD4D",
       "survivor": "Forgotten-Dreamyard-005-Isolated.rbxl",
-      "status": "Planned, requires tracked remote survivor and clone verification",
+      "status": "Removed after remote and fresh-clone hash verification",
       "reason": "Complete byte-identical duplicate, no active Studio reference or executable/configuration dependency found. Original identity remains in historical inventory."
     },
     {
@@ -21,7 +21,7 @@
       "bytes": 45951,
       "sha256": "BE45988992146534D3EE22FA351F2715C729BDC9FAB0D45B81112D6C10EEBC37",
       "survivor": "tests/fixtures/assignment006/Source.rbxlx",
-      "status": "Planned, requires tracked remote survivor and clone verification",
+      "status": "Removed after remote and fresh-clone hash verification",
       "reason": "Complete byte-identical duplicate, no active Studio reference or executable/configuration dependency found. Original identity remains in historical inventory."
     },
     {
@@ -29,7 +29,7 @@
       "bytes": 45951,
       "sha256": "BE45988992146534D3EE22FA351F2715C729BDC9FAB0D45B81112D6C10EEBC37",
       "survivor": "tests/fixtures/assignment006/Source.rbxlx",
-      "status": "Planned, requires tracked remote survivor and clone verification",
+      "status": "Removed after remote and fresh-clone hash verification",
       "reason": "Complete byte-identical duplicate, no active Studio reference or executable/configuration dependency found. Original identity remains in historical inventory."
     },
     {
@@ -37,12 +37,16 @@
       "bytes": 45951,
       "sha256": "BE45988992146534D3EE22FA351F2715C729BDC9FAB0D45B81112D6C10EEBC37",
       "survivor": "tests/fixtures/assignment006/Source.rbxlx",
-      "status": "Planned, requires tracked remote survivor and clone verification",
+      "status": "Removed after remote and fresh-clone hash verification",
       "reason": "Complete byte-identical duplicate, no active Studio reference or executable/configuration dependency found. Original identity remains in historical inventory."
     }
   ],
   "grossCandidateBytes": 5518399,
   "addedCanonicalFixtureBytes": 45951,
   "plannedNetFileReductionBytes": 5472448,
-  "guards": "Resolve exact explicit Temp paths, rehash source and survivor immediately before deletion, require survivor in pushed main and fresh clone, do not recurse or remove directories."
+  "guards": "Resolve exact explicit Temp paths, rehash source and survivor immediately before deletion, require survivor in pushed main and fresh clone, do not recurse or remove directories.",
+  "verifiedRemoteCheckpoint": "2b23d3f382284aead22264f67b89e0fc19e833b5",
+  "removedAtUtc": "2026-12-29T07:43:46.0937482Z",
+  "actualRemovedFiles": 5,
+  "actualRecoveredBytes": 5518399
 }

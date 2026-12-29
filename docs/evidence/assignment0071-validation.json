@@ -1,0 +1,1912 @@
+{
+  "passed": true,
+  "localHead": "2b23d3f382284aead22264f67b89e0fc19e833b5",
+  "remoteHead": "2b23d3f382284aead22264f67b89e0fc19e833b5",
+  "branch": "main",
+  "upstream": "origin/main",
+  "trackedFiles": 373,
+  "checks": 380,
+  "failures": [],
+  "results": [
+    {
+      "check": "Preserved input",
+      "path": "AGENTS.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "default.project.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Forgotten-Dreamyard-005-Isolated.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Forgotten-Dreamyard-005.1-Collision.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Forgotten-Dreamyard-006-Egg-Tucklet-Integration.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Forgotten-Dreamyard-006-UNIFIED-FULLMAP.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Place1.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "STEAL-A-NIGHTMARE-Prototype-001.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "STEAL-A-NIGHTMARE-Prototype-002.1-Backup.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "STEAL-A-NIGHTMARE-Prototype-003.1.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "STEAL-A-NIGHTMARE-Prototype-003.1A.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "STEAL-A-NIGHTMARE-Tucklet-v003-LocalImport-Test.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "STEAL-A-NIGHTMARE-Tucklet-v003-Test.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/Detail.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/Front.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/Icon48.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/Nightmare_Egg_v001_Cotton.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/Presentation.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/Quarter.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/Side.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/Verification.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Detail.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Front.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Icon48.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Nightmare_Egg_v001_Cotton.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Nightmare_Egg_v001.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Nightmare_Egg_v001.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Nightmare_Egg_v001.py",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Presentation.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Quarter.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Side.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/sidecar.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Verification.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/monsters/NM001_Tucklet_v001/NM001_Tucklet_v001.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/monsters/NM001_Tucklet_v002/NM001_Tucklet_v002.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/monsters/NM001_Tucklet_v003/Front.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/monsters/NM001_Tucklet_v003/NM001_Tucklet_v003.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/monsters/NM001_Tucklet_v003/Portrait.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "assets/monsters/NM001_Tucklet_v003/Viewport.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/default.project.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/evidence/EggLocal.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/evidence/FreshEdit.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/evidence/FullEditRestored.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/evidence/FullMapEgg.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/evidence/FullMapHatched.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/evidence/FullMapTucklet.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/evidence/FullPedestal.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/evidence/Hatched.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/evidence/LocalFront.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/evidence/Pedestal1.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/evidence/PlayCheck.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/evidence/StarterEgg.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/evidence/TuckletLocal.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/evidence/TuckletPlay.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/evidence/UnifiedPlayCheck.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/Recovery0061I/INVARIANTS.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/Recovery0061I/src/server/ProfileService.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/src/client/NightmareClient.client.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/src/server/CollectionService.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/src/server/CreatureModel.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/src/server/DataStoreAdapter.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/src/server/MockPersistence.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/src/server/NightmareServer.server.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/src/server/ProfileService.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/src/server/StorageConfig.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/src/shared/CreatureDefinitions.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006-Isolated/src/shared/GameConfig.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006_2/Dreamyard-006_2-QA.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006_2/evidence/01-Spawn.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006_2/evidence/02-Before.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006_2/evidence/03-Egg.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006_2/evidence/04-Hatched.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006_2/evidence/05-Tucklet.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "Assignment006_2/evidence/006_2R/01-OwnerPlay-Before.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "backups/assignment007-20261229/Economy-0061-Isolated_AutoRecovery_0.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "backups/assignment007-20261229/Economy-0061-Isolated.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "backups/assignment007-20261229/preservation-manifest.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "backups/assignment007-20261229/README.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/Audit.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/Build.py",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/Deliver.py",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/Forgotten_Dreamyard_Review.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/Forgotten_Dreamyard.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/Inventory.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/Render.py",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/Review.py",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/architecture/AbbeyWall.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/architecture/BrokenArch.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/architecture/Pillar.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/architecture/Rubble.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/architecture/SanctuaryGate.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/decorations/Birdbath.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/decorations/Chain.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/decorations/Lamplighter.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/decorations/Pendant.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/decorations/Shard.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/decorations/Sign.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/decorations/Watcher.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/landmarks/Elder.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/landmarks/Inlay.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/landmarks/Skywell.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/plots/Seal01.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/plots/Seal02.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/plots/Seal03.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/plots/Seal04.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/plots/Seal05.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/plots/Seal06.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/plots/Terrace.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/terrain/Bank.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/terrain/Court.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/terrain/Curb.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/terrain/Moss.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/terrain/Scree.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/terrain/Underlay.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/terrain/Walk26.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/terrain/WalkShort.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/vegetation/Caps.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/vegetation/DreamBloom.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/vegetation/Fern.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/vegetation/Grove.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/vegetation/Hedge.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/vegetation/Root.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/vegetation/Sedge.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/assets/vegetation/Snag.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/architecture/AbbeyWall.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/architecture/BrokenArch.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/architecture/Pillar.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/architecture/Rubble.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/architecture/SanctuaryGate.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/decorations/Birdbath.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/decorations/Chain.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/decorations/Lamplighter.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/decorations/Pendant.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/decorations/Shard.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/decorations/Sign.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/decorations/Watcher.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/landmarks/Elder.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/landmarks/Inlay.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/landmarks/Skywell.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/plots/Seal01.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/plots/Seal02.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/plots/Seal03.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/plots/Seal04.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/plots/Seal05.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/plots/Seal06.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/plots/Terrace.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/terrain/Bank.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/terrain/Court.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/terrain/Curb.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/terrain/Moss.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/terrain/Scree.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/terrain/Underlay.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/terrain/Walk26.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/terrain/WalkShort.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/vegetation/Caps.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/vegetation/DreamBloom.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/vegetation/Fern.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/vegetation/Grove.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/vegetation/Hedge.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/vegetation/Root.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/vegetation/Sedge.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/exports/vegetation/Snag.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/AbbeyWall_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Bank_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Birdbath_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/BrokenArch_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Caps_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Chain_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Court_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Curb_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Details.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/DetailSheet.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/DreamBloom_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Elder_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Fern_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Gate.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Grove_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Hedge_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Inlay_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Lamplighter_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Moss_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Overview.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Pendant_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Pillar_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Player.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Root_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Route.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Rubble_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/SanctuaryGate_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Scree_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Seal01_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Seal02_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Seal03_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Seal04_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Seal05_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Seal06_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Sedge_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Shard_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Sign_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Skywell_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Skywell.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Snag_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Terrace_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Territory.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/ThirdPerson.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Twilight.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Underlay_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Walk26_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/WalkShort_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Watcher_asset.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Arch.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Details.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Elder.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/FBX.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Garden.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Grove.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Overview.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Plaza.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Plot.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Ruins.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Scene.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Twilight.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/textures/Garden.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/environment/Forgotten_Dreamyard/textures/Roughness.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/exports/Nightmare_Egg_v001.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/exports/NM001_Tucklet_v003.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/exports/Nightmare_Egg_v001.fbm/Nightmare_Egg_v001_Cotton.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/models/Nightmare_Egg_v001.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/models/NM001_Tucklet_v003.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/models/Tucklet.blend",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/scripts/Nightmare_Egg_v001.py",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/scripts/NM001_Tucklet_v001.py",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/scripts/NM001_Tucklet_v002.py",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "blender/scripts/NM001_Tucklet_v003.py",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/ART_DIRECTION.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/ASSET_PRODUCTION_LOG.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/ASSIGNMENT_006_1_ECONOMY_AUDIT.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/ASSIGNMENT_006_1R_FINAL_COMPLETION.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/ASSIGNMENT_006_1R_HARNESS_INVESTIGATION.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/ASSIGNMENT_006_1R_I_TRANSACTION_RECOVERY.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/ASSIGNMENT_006_1R_J_INTEGRATION_READINESS.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/ASSIGNMENT_006_1R_REFUND_REPAIR.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/ASSIGNMENT_006_2_VISUAL_QA_REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/ASSIGNMENT_006_2R_ASSET_INTEGRATION_REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/ASSIGNMENT_006_EGG_TUCKLET_INTEGRATION_REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/ASSIGNMENT_007_PROJECT_CONSOLIDATION_REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/DEVELOPMENT_ROADMAP.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/EGG_ASSET_INTEGRATION_REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/FORGOTTEN_DREAMYARD_005_1_COLLISION_REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/FORGOTTEN_DREAMYARD_005_2_PERFORMANCE_AUDIT.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/FORGOTTEN_DREAMYARD_PRODUCTION_REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/FORGOTTEN_DREAMYARD_ROBLOX_INTEGRATION_REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/GAME_DESIGN_DOCUMENT.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/GAMEPLAY_SYSTEMS.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/MILESTONE_003_1A_VALIDATION_REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/MILESTONE_003_2_IMPLEMENTATION_PLAN.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/MONSTER_DATABASE.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/NIGHTMARE_EGG_ASSET_SPECIFICATION.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/NIGHTMARE_EGG_V001_ROBLOX_INTEGRATION_REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/PROTOTYPE_001_SPECIFICATION.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/TECHNICAL_ARCHITECTURE.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/TUCKLET_V003_COMPATIBILITY_CHECKLIST.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/TUCKLET_V003_ROBLOX_INTEGRATION_REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/UI_UX_DESIGN.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061h-ambiguity-comparison.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061h-integrity.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061h-manifest.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061h-run1-output.txt",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061h-run1.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061h-run2-output.txt",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061h-run2.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061i-artifact-hashes.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061i-baseline.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061i-case-results.txt",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061i-development-manifest.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061i-development-run.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061i-final-manifest.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061i-final-output.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061i-final-run.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061i-historical21.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061i-integrity.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061i-repeat-output.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061i-repeat-run.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061j-artifact-hashes.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061j-baseline.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061j-case-results.txt",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061j-integrity.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061j-platform-references.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061j-repeat-output.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061j-review-output.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061j-review-repeat.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061j-review-run.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment0061j-test-manifest.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment007-baseline.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment007-duplicates.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment007-git-audit.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment007-inventory.csv",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment007-places.csv",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment007-places.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment007-process-audit.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment007-script-comparison.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment007-storage.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment007-studio-audit.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment007-studio-edit-captures.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/assignment007-verification.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "docs/evidence/006/Dreamyard006Baseline.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "references/screenshots/Dreamyard005/Approach.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "references/screenshots/Dreamyard005/Basin.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "references/screenshots/Dreamyard005/Courtyard.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "references/screenshots/Dreamyard005/Inlay.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "references/screenshots/Dreamyard005/Junction.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "references/screenshots/Dreamyard005/Landmark.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "references/screenshots/Dreamyard005/Layout.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "references/screenshots/Dreamyard005/Phone.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "references/screenshots/Dreamyard005/PhoneHub.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "references/screenshots/Dreamyard005/Seam.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "references/screenshots/Dreamyard005_1/Junction02.jpg",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "references/screenshots/Dreamyard005_1/Measurements.json",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "src/client/NightmareClient.client.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "src/server/CollectionService.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "src/server/CreatureModel.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "src/server/DataStoreAdapter.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "src/server/MockPersistence.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "src/server/NightmareServer.server.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "src/server/ProfileService.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "src/server/StorageConfig.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "src/shared/CreatureDefinitions.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "src/shared/GameConfig.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/manual_multiplayer.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/persistence_smoke.server.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/economy-harness/BarrierAdapter.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/economy-harness/BuildHarness.ps1",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/economy-harness/Fixture.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/economy-harness/ProfileService_Test.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/economy-harness/README.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/economy-harness/RunUnitTest.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/economy-readiness/BuildHarness.ps1",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/economy-readiness/FakeStore.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/economy-readiness/README.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/economy-readiness/Review_Test.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/economy-recovery/BarrierAdapter.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/economy-recovery/BuildHarness.ps1",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/economy-recovery/Fixture.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/economy-recovery/ProfileService_Test.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/economy-recovery/README.md",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/economy-recovery/RunUnitTest.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/economy-recovery/TransactionRecovery_Test.lua",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/tucklet-v003-import/NM001_Tucklet_v003.fbx",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tests/tucklet-v003-import/NM001_Tucklet_v003.fbm/NM001_Tucklet_v003.png",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tools/Export-ProjectInventory.ps1",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tools/Measure-ProjectConsolidation.ps1",
+      "passed": true
+    },
+    {
+      "check": "Preserved input",
+      "path": "tools/Test-ProjectConsolidation.ps1",
+      "passed": true
+    },
+    {
+      "check": "Original remote retained",
+      "path": "https://github.com/TsmHabib03/STEAL-A-NIGHTMARE.git",
+      "passed": true
+    },
+    {
+      "check": "Original history retained",
+      "path": "59ddbdede46fe4ea728843e1444552bf420d556e",
+      "passed": true
+    },
+    {
+      "check": "Main branch",
+      "path": "main",
+      "passed": true
+    },
+    {
+      "check": "Upstream",
+      "path": "origin/main",
+      "passed": true
+    },
+    {
+      "check": "Remote equality",
+      "path": "2b23d3f382284aead22264f67b89e0fc19e833b5",
+      "passed": true
+    },
+    {
+      "check": "No untracked implementation/assets",
+      "path": "src/assets/blender/backups/tests",
+      "passed": true
+    },
+    {
+      "check": "Essential input tracked and visible",
+      "path": "src/server/ProfileService.lua",
+      "passed": true
+    },
+    {
+      "check": "Essential input tracked and visible",
+      "path": "Forgotten-Dreamyard-006-UNIFIED-FULLMAP.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Essential input tracked and visible",
+      "path": "blender/models/NM001_Tucklet_v003.blend",
+      "passed": true
+    },
+    {
+      "check": "Essential input tracked and visible",
+      "path": "blender/exports/NM001_Tucklet_v003.fbx",
+      "passed": true
+    },
+    {
+      "check": "Essential input tracked and visible",
+      "path": "blender/models/Nightmare_Egg_v001.blend",
+      "passed": true
+    },
+    {
+      "check": "Essential input tracked and visible",
+      "path": "blender/exports/Nightmare_Egg_v001.fbx",
+      "passed": true
+    },
+    {
+      "check": "Essential input tracked and visible",
+      "path": "assets/monsters/NM001_Tucklet_v003/NM001_Tucklet_v003.png",
+      "passed": true
+    },
+    {
+      "check": "Essential input tracked and visible",
+      "path": "assets/eggs/Nightmare_Egg_v001/Nightmare_Egg_v001_Cotton.png",
+      "passed": true
+    },
+    {
+      "check": "Essential input tracked and visible",
+      "path": "backups/assignment007-20261229/Economy-0061-Isolated.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Essential input tracked and visible",
+      "path": "backups/assignment007-20261229/Economy-0061-Isolated_AutoRecovery_0.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Local-only input ignored",
+      "path": ".env",
+      "passed": true
+    },
+    {
+      "check": "Local-only input ignored",
+      "path": ".env.development",
+      "passed": true
+    },
+    {
+      "check": "Local-only input ignored",
+      "path": "local/config.json",
+      "passed": true
+    },
+    {
+      "check": "Local-only input ignored",
+      "path": "scratch/temporary.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Local-only input ignored",
+      "path": "Forgotten-Dreamyard-006-UNIFIED-FULLMAP.rbxl.lock",
+      "passed": true
+    },
+    {
+      "check": "Economy backup manifest",
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\backups\\assignment007-20261229\\Economy-0061-Isolated.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Economy backup manifest",
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\backups\\assignment007-20261229\\Economy-0061-Isolated_AutoRecovery_0.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Duplicate removed and replacement intact",
+      "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard005-1848\\Final005.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Duplicate removed and replacement intact",
+      "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard005-1848\\ReviewCheck.rbxl",
+      "passed": true
+    },
+    {
+      "check": "Duplicate removed and replacement intact",
+      "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-final-check.rbxlx",
+      "passed": true
+    },
+    {
+      "check": "Duplicate removed and replacement intact",
+      "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\steal-nightmare-asset-check.rbxlx",
+      "passed": true
+    },
+    {
+      "check": "Duplicate removed and replacement intact",
+      "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\steal-nightmare-check.rbxlx",
+      "passed": true
+    }
+  ]
+}

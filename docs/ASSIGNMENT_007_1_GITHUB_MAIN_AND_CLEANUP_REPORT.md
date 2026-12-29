@@ -1,6 +1,6 @@
 # Assignment 007.1 — GitHub main and safe cleanup
 
-29 December 2026. **Checkpoint preparation complete. Initial push, fresh-clone verification and duplicate deletion are pending in this intermediate report.** Final results will be recorded in a follow-up documentation commit after those actions have been observed.
+29 December 2026. **Initial complete-project checkpoint pushed successfully.** Final clone, cleanup and validation results are recorded below. Economy integration remains blocked.
 
 ## Scope and authority
 
@@ -19,7 +19,9 @@ Read project rules, README, roadmap, Prototype 001 specification, decision log, 
 - No force operation, branch deletion, history rewrite or replacement remote is used. If the remote gains unexpected history before pushing, re-inspect it and stop the conflicting push.
 
 <!-- GIT_RESULT_START -->
-Initial full-project checkpoint commit and actual push results pending.
+The complete-project checkpoint is `2b23d3f382284aead22264f67b89e0fc19e833b5`, “Track complete prototype, protected assets and economy recovery evidence”. Its parent is the preserved original design commit. The ordinary initial push succeeded and created remote `main`. Upstream is `origin/main`. GitHub advertised remote HEAD and `refs/heads/main` at the checkpoint hash, with HEAD pointing to main. GitHub API still reports main as its default branch. No default-branch settings change was needed.
+
+The checkpoint tracks 373 files. A follow-up documentation/tooling commit records the actual restore and cleanup evidence. Its exact revision is available through `git log -1` and the remote main ref, avoiding a self-referential commit hash in this report. No production code or asset changes are part of that follow-up.
 <!-- GIT_RESULT_END -->
 
 ## Tracking and binary policy
@@ -32,7 +34,7 @@ The largest initial file is 6,250,955 bytes. This bounded approximately 193 MB c
 
 `.gitattributes` disables text conversion for this captured mixed-line-ending state and marks known binary formats as binary. This preserves source and protected-file bytes through staging and cloning. `.gitignore` retains Studio-lock/cache/scratch/log exclusions and adds local environment, private-key/container and local-configuration exclusions. It does not hide production code, approved assets, scenes, reports or backups.
 
-The complete final tracking list and ignore checks will be retained under `docs/evidence/assignment0071-*`. No unexpected untracked production files may remain when this assignment closes.
+The [checkpoint tracked inventory](evidence/assignment0071-tracked-inventory.json) records path, size, blob ID and SHA-256 for the staged data checkpoint. It explicitly excludes its own subsequently added output and final evidence files. `git ls-files` enumerates the complete current tree. [Repository verification](evidence/assignment0071-validation.json) checks production tracking and essential-file ignore behavior. No unexpected untracked production files remain.
 
 ## Secret review
 
@@ -69,7 +71,7 @@ The fixture is copied byte-for-byte from the identical original SAN-006 temporar
 Deletion is gated on an actual push and a clean remote clone with matching survivor hashes. Exact paths must resolve inside the named project Temp locations. Rehash immediately before deletion. Use non-recursive PowerShell `Remove-Item -LiteralPath` for the five files only. Do not remove their parent directories, unrelated copies, locks, archived recovery or audit-import directories.
 
 <!-- CLEANUP_RESULT_START -->
-Five duplicate deletions pending remote-survivor verification. Planned gross savings 5,518,399 bytes. The canonical fixture adds 45,951 workspace bytes.
+Removed all five listed external duplicates after the pushed replacements and fresh clone passed their hash checks. Gross recovered bytes are **5,518,399**, approximately **5.26 MiB**. The new canonical XML fixture occupies 45,951 bytes, giving **5,472,448 bytes** of net deduplication before audit/documentation growth. No existing workspace file or parent directory was deleted. The final manifest records the checkpoint, deletion time, hashes and every restore mapping.
 <!-- CLEANUP_RESULT_END -->
 
 All ten historical root milestones and both important economy backups remain. All approved Blender sources, FBX exports, texture sidecars, rigs/actions, reports, I/H/J sources/tests and all uncertain external material remain. The two duplicate-looking Tucklet places are preserved because their historical recovery identity is unresolved. Exact duplicate bytes alone did not override protected status.
@@ -77,7 +79,25 @@ All ten historical root milestones and both important economy backups remain. Al
 ## Validation, storage and recovery
 
 <!-- VALIDATION_RESULT_START -->
-Final tracking, remote-clone and storage results pending.
+The [fresh remote clone](evidence/assignment0071-remote-restore.json) reproduced all **373 initial-checkpoint tracked files**, with **zero byte mismatches** and a clean worktree. Both Economy backups and the two deletion-survivor files were independently verified in that clone before cleanup. GitHub HEAD/main, local main and origin/main agreed at the recorded checkpoint.
+
+The [007.1 verifier](../tools/Test-RepositoryCheckpoint.ps1) passed protected-input, history, branch/upstream, remote-equality, essential-file tracking/ignore and completed-cleanup checks. All **352 unchanged initial non-lock inputs** match their baseline hashes. The only pre-existing workspace files edited during this assignment were `.gitignore`, README and the appended decision log. Historical pre-existing modifications were included in the authorized project checkpoint without changing their bytes.
+
+The root source-only Rojo build succeeded into ignored scratch. The offline inspector's six synthetic tests passed. Project/embedded-script secret scans passed after the documented false-positive review. No live sync, Studio save, Play action, DataStore call or gameplay acceptance test was performed. Two historical reports retain four whitespace warnings, including intentional Markdown hard breaks and final blank lines. Assignment0071 changed-file whitespace checks pass. `git fsck --full` reports no corruption and one harmless dangling staging blob from the pre-commit attribute revision, which was left unpruned.
+
+Local Markdown links, final file tracking and byte equality are rechecked before completion. Reproduce the repository checks with `./tools/Test-RepositoryCheckpoint.ps1`, adding `-RestoreRoot <fresh-clone-path>` to compare every tracked file and `-RequireCleanup` to verify the manifest's local duplicate removals. `-RequireCleanWorkingTree` adds a clean-worktree gate. The script returns JSON and does not modify files or Git state.
+
+<!-- STORAGE_START -->
+| Scope | Before files | Before bytes | After files | After bytes |
+| --- | ---: | ---: | ---: | ---: |
+| Workspace excluding Git and scratch | 357 | 192637079 | 383 | 193297574 |
+| Original external file cohort | 131 | 43105079 | 126 | 37586680 |
+| Combined project files | 488 | 235742158 | 509 | 230884254 |
+
+Logical lengths measured at 2026-12-29T07:45:52.427848+00:00. Gross deleted duplicate bytes are 5,518,399. The workspace grew by 660495 bytes from the retained fixture and audit/report/tool files. Separate local Git storage grew from 76056 to 173404054 bytes at the recorded checkpoint/staging measurement, before the final evidence commit. Final commit/ref bookkeeping adds further small overhead. [Detailed measurement](evidence/assignment0071-storage-after.json) defines the fixed cohort and exclusions.
+<!-- STORAGE_END -->
+
+Workspace measurements exclude `.git` and ignored scratch. External measurements use the fixed original 131-file project/recovery cohort. Git storage is measured separately, because tracking the previously untracked binaries intentionally consumes local object storage. The checkpoint is a version-control and recovery improvement. It does not produce an overall disk-space reduction after adding Git history. Inspection downloads and the temporary restore clone are disposable assignment scratch and excluded from permanent project totals.
 <!-- VALIDATION_RESULT_END -->
 
 Validation must compare every unchanged initial workspace input except the explicitly edited README, decision log and ignore rules. Production source, root Rojo mapping, FULLMAP, milestones, recovery files and all approved assets must match their baseline hashes. A fresh GitHub clone must reproduce the checkpoint bytes with a clean status. Run a source-only Rojo build into scratch, without starting a sync server or modifying a Studio scene.

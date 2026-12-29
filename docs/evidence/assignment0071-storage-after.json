@@ -1,0 +1,22 @@
+{
+  "measuredAtUtc": "2026-12-29T07:45:52.427848+00:00",
+  "workspaceBeforeFiles": 357,
+  "workspaceBeforeBytes": 192637079.0,
+  "workspaceAfterFiles": 383,
+  "workspaceAfterBytes": 193297574,
+  "workspaceDeltaBytes": 660495.0,
+  "externalBeforeFiles": 131,
+  "externalBeforeBytes": 43105079.0,
+  "externalAfterFiles": 126,
+  "externalAfterBytes": 37586680,
+  "duplicateFilesRemoved": 5,
+  "grossRecoveredBytes": 5518399,
+  "addedCanonicalFixtureBytes": 45951,
+  "netDeduplicationBeforeAuditGrowthBytes": 5472448,
+  "combinedFilesBeforeBytes": 235742158.0,
+  "combinedFilesAfterBytes": 230884254,
+  "gitBeforeBytes": 76056.0,
+  "gitAfterCheckpointBytes": 173404054,
+  "gitMeasurement": "After initial data checkpoint and final documentation staging, before final evidence commit. No pruning or GC.",
+  "exclusions": "Workspace .git and scratch are excluded. Git object storage measured separately. Temporary clone/downloads not permanent project material."
+}

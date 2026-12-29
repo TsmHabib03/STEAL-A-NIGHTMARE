@@ -1,0 +1,271 @@
+{
+  "checkedLinks": 53,
+  "failures": [],
+  "checks": [
+    {
+      "document": "README.md",
+      "target": "docs/DECISION_LOG.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/PROTOTYPE_001_SPECIFICATION.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "Forgotten-Dreamyard-006-UNIFIED-FULLMAP.rbxl",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "backups/assignment007-20261229/README.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/ASSIGNMENT_007_1_ECONOMY_RECONCILIATION.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/ASSIGNMENT_007_1_GITHUB_MAIN_AND_CLEANUP_REPORT.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/ASSIGNMENT_007_PROJECT_CONSOLIDATION_REPORT.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/ASSIGNMENT_006_1R_J_INTEGRATION_READINESS.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/GAME_DESIGN_DOCUMENT.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/GAMEPLAY_SYSTEMS.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/MONSTER_DATABASE.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/UI_UX_DESIGN.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/ART_DIRECTION.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/TECHNICAL_ARCHITECTURE.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/DEVELOPMENT_ROADMAP.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/DECISION_LOG.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "AGENTS.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "default.project.json",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "PROTOTYPE_001_SPECIFICATION.md",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "GAMEPLAY_SYSTEMS.md",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "TECHNICAL_ARCHITECTURE.md",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "../AGENTS.md",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "PROTOTYPE_001_SPECIFICATION.md",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "../default.project.json",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "PROTOTYPE_001_SPECIFICATION.md",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "GAME_DESIGN_DOCUMENT.md",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "MONSTER_DATABASE.md",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "GAMEPLAY_SYSTEMS.md",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "PROTOTYPE_001_SPECIFICATION.md",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "PROTOTYPE_001_SPECIFICATION.md",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "TECHNICAL_ARCHITECTURE.md",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "MILESTONE_003_1A_VALIDATION_REPORT.md",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "FORGOTTEN_DREAMYARD_ROBLOX_INTEGRATION_REPORT.md",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "FORGOTTEN_DREAMYARD_005_1_COLLISION_REPORT.md",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "ASSIGNMENT_006_1R_HARNESS_INVESTIGATION.md",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "ASSIGNMENT_006_1R_I_TRANSACTION_RECOVERY.md",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "ASSIGNMENT_006_1R_J_INTEGRATION_READINESS.md",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "ASSIGNMENT_007_PROJECT_CONSOLIDATION_REPORT.md",
+      "exists": true
+    },
+    {
+      "document": "docs/DECISION_LOG.md",
+      "target": "ASSIGNMENT_007_1_GITHUB_MAIN_AND_CLEANUP_REPORT.md",
+      "exists": true
+    },
+    {
+      "document": "docs/ASSIGNMENT_007_1_GITHUB_MAIN_AND_CLEANUP_REPORT.md",
+      "target": "evidence/assignment0071-baseline.json",
+      "exists": true
+    },
+    {
+      "document": "docs/ASSIGNMENT_007_1_GITHUB_MAIN_AND_CLEANUP_REPORT.md",
+      "target": "evidence/assignment0071-tracked-inventory.json",
+      "exists": true
+    },
+    {
+      "document": "docs/ASSIGNMENT_007_1_GITHUB_MAIN_AND_CLEANUP_REPORT.md",
+      "target": "evidence/assignment0071-validation.json",
+      "exists": true
+    },
+    {
+      "document": "docs/ASSIGNMENT_007_1_GITHUB_MAIN_AND_CLEANUP_REPORT.md",
+      "target": "evidence/assignment0071-secret-review.json",
+      "exists": true
+    },
+    {
+      "document": "docs/ASSIGNMENT_007_1_GITHUB_MAIN_AND_CLEANUP_REPORT.md",
+      "target": "ASSIGNMENT_007_1_ECONOMY_RECONCILIATION.md",
+      "exists": true
+    },
+    {
+      "document": "docs/ASSIGNMENT_007_1_GITHUB_MAIN_AND_CLEANUP_REPORT.md",
+      "target": "evidence/assignment0071-economy-comparison.json",
+      "exists": true
+    },
+    {
+      "document": "docs/ASSIGNMENT_007_1_GITHUB_MAIN_AND_CLEANUP_REPORT.md",
+      "target": "evidence/assignment0071-place-classification.json",
+      "exists": true
+    },
+    {
+      "document": "docs/ASSIGNMENT_007_1_GITHUB_MAIN_AND_CLEANUP_REPORT.md",
+      "target": "evidence/assignment0071-cleanup.json",
+      "exists": true
+    },
+    {
+      "document": "docs/ASSIGNMENT_007_1_GITHUB_MAIN_AND_CLEANUP_REPORT.md",
+      "target": "evidence/assignment0071-remote-restore.json",
+      "exists": true
+    },
+    {
+      "document": "docs/ASSIGNMENT_007_1_GITHUB_MAIN_AND_CLEANUP_REPORT.md",
+      "target": "../tools/Test-RepositoryCheckpoint.ps1",
+      "exists": true
+    },
+    {
+      "document": "docs/ASSIGNMENT_007_1_GITHUB_MAIN_AND_CLEANUP_REPORT.md",
+      "target": "../README.md",
+      "exists": true
+    },
+    {
+      "document": "docs/ASSIGNMENT_007_1_ECONOMY_RECONCILIATION.md",
+      "target": "../tools/inspect_rbxl.py",
+      "exists": true
+    },
+    {
+      "document": "docs/ASSIGNMENT_007_1_ECONOMY_RECONCILIATION.md",
+      "target": "evidence/assignment0071-economy-comparison.json",
+      "exists": true
+    },
+    {
+      "document": "docs/ASSIGNMENT_007_1_ECONOMY_RECONCILIATION.md",
+      "target": "evidence/assignment0071-economy-recovery.diff",
+      "exists": true
+    }
+  ]
+}

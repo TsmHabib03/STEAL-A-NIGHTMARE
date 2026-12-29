@@ -1,0 +1,32 @@
+{
+  "verifiedAtUtc": "2026-12-29T07:44:14.7780939Z",
+  "github": {
+    "default_branch": "main",
+    "full_name": "TsmHabib03/STEAL-A-NIGHTMARE",
+    "html_url": "https://github.com/TsmHabib03/STEAL-A-NIGHTMARE",
+    "permissions": {
+      "admin": true,
+      "maintain": true,
+      "pull": true,
+      "push": true,
+      "triage": true
+    },
+    "visibility": "public"
+  },
+  "branch": "main",
+  "upstream": "origin/main",
+  "checkpoint": "2b23d3f382284aead22264f67b89e0fc19e833b5",
+  "advertisedRefs": [
+    "ref: refs/heads/main\tHEAD",
+    "2b23d3f382284aead22264f67b89e0fc19e833b5\tHEAD",
+    "2b23d3f382284aead22264f67b89e0fc19e833b5\trefs/heads/main"
+  ],
+  "history": [
+    "2b23d3f382284aead22264f67b89e0fc19e833b5 Track complete prototype, protected assets and economy recovery evidence",
+    "59ddbdede46fe4ea728843e1444552bf420d556e Document Prototype 001 design review and prepare scoped Rojo project"
+  ],
+  "lfsVersion": "git-lfs/3.7.1 (GitHub; windows amd64; go 1.25.1; git b84b3384)",
+  "lfsFiles": [],
+  "trackedCount": 373,
+  "remoteWrite": "Initial ordinary push succeeded"
+}

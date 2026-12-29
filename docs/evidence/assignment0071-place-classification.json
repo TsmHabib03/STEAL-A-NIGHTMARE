@@ -2534,7 +2534,7 @@
         "sha256": "401CB7CA2F9C6D2D637CF5A7E575E7628EF1DED51CC0B0BCF8054B410CE6ADEE"
       }
     ],
-    "action": "Retain pending final cleanup manifest"
+    "action": "Removed, byte-identical tracked replacement Forgotten-Dreamyard-005-Isolated.rbxl verified in remote clone"
   },
   {
     "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard005-1848\\Reopen005.rbxl",
@@ -2758,7 +2758,7 @@
         "sha256": "401CB7CA2F9C6D2D637CF5A7E575E7628EF1DED51CC0B0BCF8054B410CE6ADEE"
       }
     ],
-    "action": "Retain pending final cleanup manifest"
+    "action": "Removed, byte-identical tracked replacement Forgotten-Dreamyard-005-Isolated.rbxl verified in remote clone"
   },
   {
     "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\Economy-0061-SourceCheck.rbxlx",
@@ -4996,7 +4996,7 @@
         "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
       }
     ],
-    "action": "Retain pending final cleanup manifest"
+    "action": "Removed, byte-identical tracked replacement tests/fixtures/assignment006/Source.rbxlx verified in remote clone"
   },
   {
     "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-prototype-003-final.rbxlx",
@@ -5212,7 +5212,7 @@
         "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
       }
     ],
-    "action": "Retain pending final cleanup manifest"
+    "action": "Removed, byte-identical tracked replacement tests/fixtures/assignment006/Source.rbxlx verified in remote clone"
   },
   {
     "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\steal-nightmare-check.rbxlx",
@@ -5275,6 +5275,6 @@
         "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
       }
     ],
-    "action": "Retain pending final cleanup manifest"
+    "action": "Removed, byte-identical tracked replacement tests/fixtures/assignment006/Source.rbxlx verified in remote clone"
   }
 ]

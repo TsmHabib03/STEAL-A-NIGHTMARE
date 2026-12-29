@@ -1,0 +1,9 @@
+{
+  "capturedAtUtc": "2026-12-29T07:42:50.2398711Z",
+  "workspaceBeforeBytes": 192637079.0,
+  "workspaceBeforeFiles": 357,
+  "gitBeforeBytes": 76056.0,
+  "externalCohortBeforeBytes": 43105079.0,
+  "externalCohortBeforeFiles": 131,
+  "measurement": "Logical file lengths. Workspace excludes .git and scratch. External cohort is the captured Assignment007 project-specific Temp and AutoSaves files."
+}

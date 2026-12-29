@@ -1,0 +1,9 @@
+{
+  "checkpoint": "2b23d3f382284aead22264f67b89e0fc19e833b5",
+  "origin": "https://github.com/TsmHabib03/STEAL-A-NIGHTMARE.git",
+  "trackedFiles": 373,
+  "comparedFiles": 373,
+  "byteMismatches": [],
+  "cleanCloneStatus": "",
+  "method": "Fresh HTTPS clone from GitHub, direct byte comparison for every tracked path against the working checkpoint"
+}

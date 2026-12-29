@@ -1,0 +1,262 @@
+[
+  {
+    "studio": "economy",
+    "instance": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+    "class": "ModuleScript",
+    "characters": 239,
+    "normalizedSha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8",
+    "rootFile": "src/shared/CreatureDefinitions.lua",
+    "matchesRoot": true,
+    "matchesIsolated": true
+  },
+  {
+    "studio": "economy",
+    "instance": "ReplicatedStorage.NightmareShared.GameConfig",
+    "class": "ModuleScript",
+    "characters": 243,
+    "normalizedSha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8",
+    "rootFile": "src/shared/GameConfig.lua",
+    "matchesRoot": true,
+    "matchesIsolated": true
+  },
+  {
+    "studio": "economy",
+    "instance": "ServerScriptService.DreamyardLocalArt",
+    "class": "Script",
+    "characters": 307,
+    "normalizedSha256": "9DB9086B0E6BEA823F7BFCCF8D85D860D1A8A41B5C37C63BF0A6BB9926C9A5EE",
+    "rootFile": null,
+    "matchesRoot": null,
+    "matchesIsolated": null
+  },
+  {
+    "studio": "economy",
+    "instance": "ServerScriptService.NightmareServer.CollectionService",
+    "class": "ModuleScript",
+    "characters": 15140,
+    "normalizedSha256": "C9A7D1390AEEBFDEACA6FE5B70C8090BBB22AF183045D6344C52D163C2B50576",
+    "rootFile": "src/server/CollectionService.lua",
+    "matchesRoot": true,
+    "matchesIsolated": false
+  },
+  {
+    "studio": "economy",
+    "instance": "ServerScriptService.NightmareServer.CreatureModel",
+    "class": "ModuleScript",
+    "characters": 1380,
+    "normalizedSha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C",
+    "rootFile": "src/server/CreatureModel.lua",
+    "matchesRoot": true,
+    "matchesIsolated": false
+  },
+  {
+    "studio": "economy",
+    "instance": "ServerScriptService.NightmareServer.DataStoreAdapter",
+    "class": "ModuleScript",
+    "characters": 3904,
+    "normalizedSha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8",
+    "rootFile": "src/server/DataStoreAdapter.lua",
+    "matchesRoot": true,
+    "matchesIsolated": true
+  },
+  {
+    "studio": "economy",
+    "instance": "ServerScriptService.NightmareServer.MockPersistence",
+    "class": "ModuleScript",
+    "characters": 2684,
+    "normalizedSha256": "1C7C7A8DA69C97673499FB3AC8A497F6D043DB0565AD2850CE376D24932D2E0E",
+    "rootFile": "src/server/MockPersistence.lua",
+    "matchesRoot": true,
+    "matchesIsolated": false
+  },
+  {
+    "studio": "economy",
+    "instance": "ServerScriptService.NightmareServer.NightmareServer",
+    "class": "Script",
+    "characters": 155,
+    "normalizedSha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75",
+    "rootFile": "src/server/NightmareServer.server.lua",
+    "matchesRoot": true,
+    "matchesIsolated": true
+  },
+  {
+    "studio": "economy",
+    "instance": "ServerScriptService.NightmareServer.ProfileService",
+    "class": "ModuleScript",
+    "characters": 9217,
+    "normalizedSha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015",
+    "rootFile": "src/server/ProfileService.lua",
+    "matchesRoot": true,
+    "matchesIsolated": false
+  },
+  {
+    "studio": "economy",
+    "instance": "ServerScriptService.NightmareServer.StorageConfig",
+    "class": "ModuleScript",
+    "characters": 398,
+    "normalizedSha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F",
+    "rootFile": "src/server/StorageConfig.lua",
+    "matchesRoot": true,
+    "matchesIsolated": true
+  },
+  {
+    "studio": "economy",
+    "instance": "ServerStorage.DreamyardReview",
+    "class": "ModuleScript",
+    "characters": 4094,
+    "normalizedSha256": "FFE8B0BFE3641003A3B5791D18A4F3B526A1BD5E5BD47E7FA99410E1E3FFE81F",
+    "rootFile": null,
+    "matchesRoot": null,
+    "matchesIsolated": null
+  },
+  {
+    "studio": "economy",
+    "instance": "StarterPlayer.StarterPlayerScripts.DreamyardLocalArt",
+    "class": "LocalScript",
+    "characters": 276,
+    "normalizedSha256": "405D93725727FA5CA5775392469EE063952CB8AA1882283D86746B68D5673BCA",
+    "rootFile": null,
+    "matchesRoot": null,
+    "matchesIsolated": null
+  },
+  {
+    "studio": "economy",
+    "instance": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+    "class": "LocalScript",
+    "characters": 9325,
+    "normalizedSha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E",
+    "rootFile": "src/client/NightmareClient.client.lua",
+    "matchesRoot": true,
+    "matchesIsolated": false
+  },
+  {
+    "studio": "visualQA",
+    "instance": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+    "class": "ModuleScript",
+    "characters": 239,
+    "normalizedSha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8",
+    "rootFile": "src/shared/CreatureDefinitions.lua",
+    "matchesRoot": true,
+    "matchesIsolated": true
+  },
+  {
+    "studio": "visualQA",
+    "instance": "ReplicatedStorage.NightmareShared.GameConfig",
+    "class": "ModuleScript",
+    "characters": 243,
+    "normalizedSha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8",
+    "rootFile": "src/shared/GameConfig.lua",
+    "matchesRoot": true,
+    "matchesIsolated": true
+  },
+  {
+    "studio": "visualQA",
+    "instance": "ServerScriptService.DreamyardLocalArt",
+    "class": "Script",
+    "characters": 307,
+    "normalizedSha256": "9DB9086B0E6BEA823F7BFCCF8D85D860D1A8A41B5C37C63BF0A6BB9926C9A5EE",
+    "rootFile": null,
+    "matchesRoot": null,
+    "matchesIsolated": null
+  },
+  {
+    "studio": "visualQA",
+    "instance": "ServerScriptService.NightmareServer.CollectionService",
+    "class": "ModuleScript",
+    "characters": 15140,
+    "normalizedSha256": "C9A7D1390AEEBFDEACA6FE5B70C8090BBB22AF183045D6344C52D163C2B50576",
+    "rootFile": "src/server/CollectionService.lua",
+    "matchesRoot": true,
+    "matchesIsolated": false
+  },
+  {
+    "studio": "visualQA",
+    "instance": "ServerScriptService.NightmareServer.CreatureModel",
+    "class": "ModuleScript",
+    "characters": 1380,
+    "normalizedSha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C",
+    "rootFile": "src/server/CreatureModel.lua",
+    "matchesRoot": true,
+    "matchesIsolated": false
+  },
+  {
+    "studio": "visualQA",
+    "instance": "ServerScriptService.NightmareServer.DataStoreAdapter",
+    "class": "ModuleScript",
+    "characters": 3904,
+    "normalizedSha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8",
+    "rootFile": "src/server/DataStoreAdapter.lua",
+    "matchesRoot": true,
+    "matchesIsolated": true
+  },
+  {
+    "studio": "visualQA",
+    "instance": "ServerScriptService.NightmareServer.MockPersistence",
+    "class": "ModuleScript",
+    "characters": 2684,
+    "normalizedSha256": "1C7C7A8DA69C97673499FB3AC8A497F6D043DB0565AD2850CE376D24932D2E0E",
+    "rootFile": "src/server/MockPersistence.lua",
+    "matchesRoot": true,
+    "matchesIsolated": false
+  },
+  {
+    "studio": "visualQA",
+    "instance": "ServerScriptService.NightmareServer.NightmareServer",
+    "class": "Script",
+    "characters": 155,
+    "normalizedSha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75",
+    "rootFile": "src/server/NightmareServer.server.lua",
+    "matchesRoot": true,
+    "matchesIsolated": true
+  },
+  {
+    "studio": "visualQA",
+    "instance": "ServerScriptService.NightmareServer.ProfileService",
+    "class": "ModuleScript",
+    "characters": 9217,
+    "normalizedSha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015",
+    "rootFile": "src/server/ProfileService.lua",
+    "matchesRoot": true,
+    "matchesIsolated": false
+  },
+  {
+    "studio": "visualQA",
+    "instance": "ServerScriptService.NightmareServer.StorageConfig",
+    "class": "ModuleScript",
+    "characters": 398,
+    "normalizedSha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F",
+    "rootFile": "src/server/StorageConfig.lua",
+    "matchesRoot": true,
+    "matchesIsolated": true
+  },
+  {
+    "studio": "visualQA",
+    "instance": "ServerStorage.DreamyardReview",
+    "class": "ModuleScript",
+    "characters": 4094,
+    "normalizedSha256": "FFE8B0BFE3641003A3B5791D18A4F3B526A1BD5E5BD47E7FA99410E1E3FFE81F",
+    "rootFile": null,
+    "matchesRoot": null,
+    "matchesIsolated": null
+  },
+  {
+    "studio": "visualQA",
+    "instance": "StarterPlayer.StarterPlayerScripts.DreamyardLocalArt",
+    "class": "LocalScript",
+    "characters": 276,
+    "normalizedSha256": "405D93725727FA5CA5775392469EE063952CB8AA1882283D86746B68D5673BCA",
+    "rootFile": null,
+    "matchesRoot": null,
+    "matchesIsolated": null
+  },
+  {
+    "studio": "visualQA",
+    "instance": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+    "class": "LocalScript",
+    "characters": 9325,
+    "normalizedSha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E",
+    "rootFile": "src/client/NightmareClient.client.lua",
+    "matchesRoot": true,
+    "matchesIsolated": false
+  }
+]

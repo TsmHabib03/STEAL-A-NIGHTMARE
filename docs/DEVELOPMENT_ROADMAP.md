@@ -1,6 +1,6 @@
 # Development roadmap
 
-**Revision 0.2 · Design review and local preparation authorized. Implementation and publishing await separate approval.** This sequence replaces the earlier progression-first plan. [Prototype 001](PROTOTYPE_001_SPECIFICATION.md) defines the first playable gate.
+**Revision 0.9 · Tucklet v003 isolated mesh scale corrected to the approved dimensions; texture, carry bone and animation remain unresolved. Egg display asset absent from current source. Persistence and multiplayer acceptance remain open.** This sequence replaces the earlier progression-first plan. [Prototype 001](PROTOTYPE_001_SPECIFICATION.md) defines the first playable gate.
 
 ## Phases and exit criteria
 
@@ -8,6 +8,12 @@
 | --- | --- | --- | --- |
 | 0 · Foundation | Owner brief | Planning files, directories, source notes | Initial evidence recorded in revision 0.1 |
 | 0.2 · Readiness | Owner review request | Eight-decision review, theft proposal, tool audit, isolated local Git root and narrow Rojo mapping | Verify source map, links, tool versions, remote and approval boundaries. Record any missing Baseplate |
+| 0.3 · Graybox environment | Owner approval for Milestone 002 | Six numbered plot platforms, central market and safe spawn, six connected routes and 18 pedestal-position markers | Inspect layout, measure overlaps, test spawn and one walking route. Preserve the Baseplate. Keep gameplay and place saving outside this milestone |
+| 0.4 · Core collection loop | Owner approval for Milestone 003 | One-time Starter Egg hatch, Tucklet placement, passive Dream Coins, six base assignment and basic HUD using explicit local mock storage | Verify server validation and one owner per plot. Test hatch exactly once, place/remove rules, income, multi-client visibility and recovery from injected save errors. Durable rejoin persistence remains blocked until an isolated DataStore implementation is tested |
+| 0.41 · Reliability validation | Owner approval for Milestone 003.1 | Audit lifecycle, server validation, inventory rules and economy. Run local-server two-client checks and regression cases | Document executed test topology. Correct regressions. If local-server controls are unavailable, keep multiplayer exit criteria open. Do not enable production API access or claim durable persistence |
+| 0.411 · Test infrastructure | Owner approval for Milestone 003.1A | Add Studio-only ordinary fixtures, mock persistence failure injection and repeatable manual multi-client procedure | Hooks absent from production remotes. Run fixture placement/removal, income, failure and lifecycle matrix; record real client count. Keep unexecuted checks explicitly open |
+| 0.412 · Durable persistence plan | Owner request, planning only | Inspect MockPersistence callers and mutations. Specify versioned profile, lease, serialization, retry/recovery, fixture boundary and validation gates | Plan reviewed and approved before implementation. No DataStore calls in this phase. See [003.2 implementation plan](MILESTONE_003_2_IMPLEMENTATION_PLAN.md) |
+| 0.42 · Durable persistence implementation | Separate explicit implementation approval, approved isolated experience and reviewed 003.2 plan | Add injected storage adapter, profile lease/queue, schema validation/migration, idempotent receipts, checkpoints and recovery | Test missing/corrupt/migrated records, ambiguous writes, duplicate actions, stale leases, leave/shutdown, restart/rejoin and 1/2/6-player budgets in isolation. Keep live data and publishing separate |
 | 1 · Test setup | Explicit build approval and Q01 | Verify target place, inspect mount points and review a scoped test sync. Choose isolated storage tests | No unrelated objects replaced. Test profiles separated from live data |
 | 2 · Solo slice | Approved scope, P08 and phase 1 | Six graybox homes, allocation, starter, ordinary hatch, pedestals, coins, HUD and profile saves | First grant and hatch exactly once. Recovery works from zero with no opponent |
 | 3 · Theft safety | Q02, movement feasibility and phase 2 | Exercise transfer protocol with injected failures before enabling real persistent stakes | Every interrupted operation resolves once or remains safely blocked. Validate against an approved isolated store |
@@ -20,7 +26,13 @@
 
 Windows checks found Git 2.54.0.windows.1, Rojo 7.8.1, a local RojoManagedPlugin file, Blender 5.3.1 and running Roblox Studio 0.751.0.7511605. The project originally inherited a different Git repository above it. The new local root uses main and the supplied GitHub origin. The initial remote query succeeded with no advertised branches. No remote write is part of this review.
 
-The [local configuration](../default.project.json) resolves the three expected folders with Rojo sourcemap. At initial inspection Studio MCP responded with no place open. Open a new Baseplate in Edit mode for a read-only target check. The plugin file and CLI alone cannot verify live synchronization. No sync, cloud access or gameplay testing is authorized here.
+The [local configuration](../default.project.json) resolves the three expected folders with Rojo sourcemap. At initial inspection Studio MCP responded with no place open. The owner later opened Place1, and Milestone 001 verified Studio MCP and live Rojo synchronization. The graybox built in Milestone 002 is live in Workspace, outside the Rojo mapping. The current Studio session has not been saved to a local place file. This does not authorize gameplay, cloud data access or publication.
+
+## Milestone 002 environment status · 2026-12-28
+
+The six-plot graybox, six connected pathways and 18 floor-seated pedestal markers were inspected in Edit mode. The existing Baseplate geometry remains unchanged and SpawnLocation now sits in the central safe zone. Rectangle-separation checks found no intersections between plots, between paths, or between plots and the courtyard. Each path meets the courtyard and its matching plot, and no path intersects another plot. A single avatar spawned in the safe zone and was navigated from spawn to Plot 01 in Play mode. Studio returned to Edit mode without reported Output errors. These checks do not establish multi-client fairness, mobile device usability or the later 6–10 second route timing target. No stands, return mats, assignment, gameplay code or persistence are present.
+
+The graybox was repaired and saved locally as `Place1.rbxl` in the repository root. The requested filename was created as a byte-identical copy and verified by SHA-256. No commit or remote push was made. Gameplay implementation remains gated by owner approval.
 
 Keep early gameplay tests small. A private publish is still a publish. If a test requires cloud access, use an approved isolated experience. Record any blocked check and continue local checks. Never connect Studio testing to production data.
 
@@ -63,3 +75,15 @@ These are review requirements for a future release. No eligibility, audience acc
 ## Later candidates
 
 Review rebirth only after collection pacing stabilizes. Trading needs its own ownership and recovery review. Temporary visits may return as a separate event. Survival nights, bosses, world events, seasons and daily quests each need a separate content, device and safety review. None is committed to the first release.
+
+## Milestone 003.2 cleanup and build check · 2026-12-28
+
+Removed temporary Studio fixture hooks from production server modules and kept tests outside the default Rojo project tree. Rebuilt `default.project.json` successfully after cleanup. The current runtime grants only the one-time bound starter and does not yet provide an ordinary Tucklet purchase, so ordinary placement/removal and the two-player route remain unverified. Persistence uses a volatile in-memory adapter and is not durable. No new `.rbxl` was saved because the active place predates the gameplay source and syncing the project into the active session was not verified after the cleanup. Preserve the existing milestone backups and use a dedicated test copy for the next Studio sync and manual checks.
+
+## Asset integration investigation · 2026-12-28
+
+In the isolated Studio place, the Tucklet mesh was corrected from the prior 17.79 × 10.75 × 12.17-stud test size to the approved 4.98 × 3.01 × 3.41-stud source proportions. Blender scene units are metric at scale 1.0, and the corrected MeshPart bounds match the approved dimensions. Texture content still fails to resolve in Output. Four deformation bones are present in Studio, while Carry and a Roblox Animation object are absent. No pedestal/runtime animation acceptance is claimed. Source review found no egg asset or world egg display reference. The currently box-shaped object is `CreatureModel.Create`'s Tucklet placeholder, so it cannot be replaced by an egg without breaking creature presentation. The egg integration report records the gap and preserves all hatch server logic. No new asset was produced, no gameplay source was changed, and no snapshot was saved. See [Tucklet report](TUCKLET_V003_ROBLOX_INTEGRATION_REPORT.md) and [egg report](EGG_ASSET_INTEGRATION_REPORT.md). Rojo build and whitespace checks passed; no current-source Play regression was run because the active isolated place was not synced to the current project source.
+
+## Milestone 002.1 pathway repair · 2026-12-28
+
+All six 14-stud-wide routes now connect the central courtyard to their matching plot. Each plot has a centered 20-stud opening formed by two 18-stud inner-boundary parts. All six hub-to-plot avatar navigation checks passed in Play mode. Studio is back in Edit mode and Output had no reported errors. The as-built hierarchy, route lengths and local save status are recorded in the [Prototype 001 specification](PROTOTYPE_001_SPECIFICATION.md).

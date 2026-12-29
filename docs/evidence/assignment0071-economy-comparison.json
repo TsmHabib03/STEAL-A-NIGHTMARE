@@ -1,0 +1,415 @@
+{
+  "method": "Read-only binary chunk inspection, decompressed property-column comparison and script text extraction. No Studio code executed.",
+  "saved": {
+    "sha256": "29DEC9209DF6D0E3A80484D94E22901C743D3F6C8CB07EEB799EF309DCB105DC",
+    "instances": 2921,
+    "scripts": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ServerScriptService.DreamyardLocalArt",
+        "sha256": "9DB9086B0E6BEA823F7BFCCF8D85D860D1A8A41B5C37C63BF0A6BB9926C9A5EE",
+        "matchesIgnoringFinalNewlines": {}
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "F989B88BD61DE2EC504ED68A0A9693BE68E661089AF980AB02EFDBB03AAED0BE",
+        "matchesIgnoringFinalNewlines": {
+          "root": false,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "7F43CB394F40330C0699A064C1B04C19CC9C507B0E13A66E08EAA203BFF32B70",
+        "matchesIgnoringFinalNewlines": {
+          "root": false,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "5025086820CA82236D0610C8523FCA9373DCE430110C1614B14BAFF559AD239A",
+        "matchesIgnoringFinalNewlines": {
+          "root": false,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "668B217856A4826B483C755DD86563DFBAC367A2E2471497D4E64F6133001A7E",
+        "matchesIgnoringFinalNewlines": {
+          "root": false,
+          "isolatedH": true,
+          "isolatedI": false
+        }
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ServerStorage.DreamyardReview",
+        "sha256": "FFE8B0BFE3641003A3B5791D18A4F3B526A1BD5E5BD47E7FA99410E1E3FFE81F",
+        "matchesIgnoringFinalNewlines": {}
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.DreamyardLocalArt",
+        "sha256": "405D93725727FA5CA5775392469EE063952CB8AA1882283D86746B68D5673BCA",
+        "matchesIgnoringFinalNewlines": {}
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "07C91DDC09EC31ECA3E1EB9A75E2F4F45EF7496086AC1A9578280C2E70D0A10A",
+        "matchesIgnoringFinalNewlines": {
+          "root": false,
+          "isolatedH": true
+        }
+      }
+    ]
+  },
+  "autoRecovery": {
+    "sha256": "111AE49FBAF7588C427FF7E4B8B3B232738AA1430C505997391A247E23665919",
+    "instances": 2921,
+    "scripts": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ServerScriptService.DreamyardLocalArt",
+        "sha256": "9DB9086B0E6BEA823F7BFCCF8D85D860D1A8A41B5C37C63BF0A6BB9926C9A5EE",
+        "matchesIgnoringFinalNewlines": {}
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "C9A7D1390AEEBFDEACA6FE5B70C8090BBB22AF183045D6344C52D163C2B50576",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": false
+        }
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": false
+        }
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "1C7C7A8DA69C97673499FB3AC8A497F6D043DB0565AD2850CE376D24932D2E0E",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": false
+        }
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": false,
+          "isolatedI": false
+        }
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ServerStorage.DreamyardReview",
+        "sha256": "FFE8B0BFE3641003A3B5791D18A4F3B526A1BD5E5BD47E7FA99410E1E3FFE81F",
+        "matchesIgnoringFinalNewlines": {}
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.DreamyardLocalArt",
+        "sha256": "405D93725727FA5CA5775392469EE063952CB8AA1882283D86746B68D5673BCA",
+        "matchesIgnoringFinalNewlines": {}
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": false
+        }
+      }
+    ]
+  },
+  "fullmap": {
+    "sha256": "2583EBB5E967A75D8877EC19FC21B7D3DB8AF365549B18C866626A205524918B",
+    "instances": 2918,
+    "scripts": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ServerScriptService.DreamyardLocalArt",
+        "sha256": "9DB9086B0E6BEA823F7BFCCF8D85D860D1A8A41B5C37C63BF0A6BB9926C9A5EE",
+        "matchesIgnoringFinalNewlines": {}
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "A6AEBA550D524B9C59488065085B1FE8F31BCB3E1110603E00654964ED5740A9",
+        "matchesIgnoringFinalNewlines": {
+          "root": false,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "7F43CB394F40330C0699A064C1B04C19CC9C507B0E13A66E08EAA203BFF32B70",
+        "matchesIgnoringFinalNewlines": {
+          "root": false,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "895CEE3B4C0609B3FEBB4E9E950CE9580CCE20B26FCCDEA2AAF910C037C79709",
+        "matchesIgnoringFinalNewlines": {
+          "root": false,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "DE6D61FA3A9AE5FC25FB4C5B6B8C0488960BDEFE3EA477B79DBEBA967E333076",
+        "matchesIgnoringFinalNewlines": {
+          "root": false,
+          "isolatedH": true,
+          "isolatedI": false
+        }
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F",
+        "matchesIgnoringFinalNewlines": {
+          "root": true,
+          "isolatedH": true
+        }
+      },
+      {
+        "path": "ServerStorage.DreamyardReview",
+        "sha256": "FFE8B0BFE3641003A3B5791D18A4F3B526A1BD5E5BD47E7FA99410E1E3FFE81F",
+        "matchesIgnoringFinalNewlines": {}
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.DreamyardLocalArt",
+        "sha256": "405D93725727FA5CA5775392469EE063952CB8AA1882283D86746B68D5673BCA",
+        "matchesIgnoringFinalNewlines": {}
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "07C91DDC09EC31ECA3E1EB9A75E2F4F45EF7496086AC1A9578280C2E70D0A10A",
+        "matchesIgnoringFinalNewlines": {
+          "root": false,
+          "isolatedH": true
+        }
+      }
+    ]
+  },
+  "sameEconomyHierarchy": true,
+  "propertyColumnsPerEconomyFile": 1932,
+  "differingPropertyColumns": [
+    {
+      "className": "Camera",
+      "property": "CFrame",
+      "saved": {
+        "classId": 18,
+        "className": "Camera",
+        "property": "CFrame",
+        "type": 16,
+        "bytes": 49,
+        "sha256": "A4F853FC509944DBEAA980CCE03F816024CC969D7526C75B4269251473A37984"
+      },
+      "recovery": {
+        "classId": 18,
+        "className": "Camera",
+        "property": "CFrame",
+        "type": 16,
+        "bytes": 49,
+        "sha256": "E6DC6320EBFD2C480FC165F03D4C6FCDF90012027F4A6B96E4B1FC60A49D7A69"
+      }
+    },
+    {
+      "className": "Camera",
+      "property": "Focus",
+      "saved": {
+        "classId": 18,
+        "className": "Camera",
+        "property": "Focus",
+        "type": 16,
+        "bytes": 13,
+        "sha256": "A92C573F4ACD8A47873AC0378D7B45082067A5D264745F20D38722B8445C56E6"
+      },
+      "recovery": {
+        "classId": 18,
+        "className": "Camera",
+        "property": "Focus",
+        "type": 16,
+        "bytes": 13,
+        "sha256": "E67BC8FA1F4AA47D7EFB72DAAF65F66ECC78B3DC724FBCD236C75414A75B0C29"
+      }
+    },
+    {
+      "className": "Instance",
+      "property": "UniqueId",
+      "saved": {
+        "classId": 36,
+        "className": "Instance",
+        "property": "UniqueId",
+        "type": 31,
+        "bytes": 64,
+        "sha256": "104AAF03FAF012165D7A70ED90F4943474A3A90577F63B3D8B1AF7F54D1ECD80"
+      },
+      "recovery": {
+        "classId": 36,
+        "className": "Instance",
+        "property": "UniqueId",
+        "type": 31,
+        "bytes": 64,
+        "sha256": "2678CC48025A5946A4783B8FEB25B050A33572D9A3A7F0C2D35C34F274DA4B4B"
+      }
+    },
+    {
+      "className": "LocalScript",
+      "property": "Source",
+      "saved": {
+        "classId": 40,
+        "className": "LocalScript",
+        "property": "Source",
+        "type": 1,
+        "bytes": 11032,
+        "sha256": "EB4C341FA6056E6208999D39817A749AF345A672CBE05B775FE35F4988C52C47"
+      },
+      "recovery": {
+        "classId": 40,
+        "className": "LocalScript",
+        "property": "Source",
+        "type": 1,
+        "bytes": 9626,
+        "sha256": "B7BADA9D7D5855028A4EEF56EB2A3DCA9A92D83A5EA62D5301AECAB975B8AEB5"
+      }
+    },
+    {
+      "className": "ModuleScript",
+      "property": "Source",
+      "saved": {
+        "classId": 47,
+        "className": "ModuleScript",
+        "property": "Source",
+        "type": 1,
+        "bytes": 39518,
+        "sha256": "5BE171957375389A100CBA2D94555912203177EF47F5AD569EF7E9DCEEA464F9"
+      },
+      "recovery": {
+        "classId": 47,
+        "className": "ModuleScript",
+        "property": "Source",
+        "type": 1,
+        "bytes": 37335,
+        "sha256": "E488B256DC7C354DD81B91A74A229BE3DE17E88119083EBB37739C8A7E24A45F"
+      }
+    }
+  ],
+  "canonicalEconomyDecision": "No verified canonical repair selected. Preserve saved proposal and newer root-source recovery as separate states.",
+  "decoderLimitations": "Opaque properties are compared byte-for-byte by complete array. No geometry or runtime semantics inferred from unknown property types. Lune 0.11.2 full deserialization failed on Content type 3, so no model reserialization was used."
+}

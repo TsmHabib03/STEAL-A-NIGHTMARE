@@ -1,0 +1,2150 @@
+{
+  "capturedAtUtc": "2026-12-29T07:30:50.3344232Z",
+  "head": "59ddbdede46fe4ea728843e1444552bf420d556e",
+  "remote": "https://github.com/TsmHabib03/STEAL-A-NIGHTMARE.git",
+  "branch": "main",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 313,
+      "sha256": "F31FF9E2594C217EB9033D5CC32C9962B3F98D5EDCFCF2F25F9C27785706ECDC"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 3645,
+      "sha256": "CF6C41514C2419CADFAE86AE60ACAACEE9457DF532E75565B2B24CBD8913E1F4"
+    },
+    {
+      "path": "default.project.json",
+      "bytes": 910,
+      "sha256": "3C6580E0255740EEE71DE9CF8B174F32B7E604006BAAB66631E2EA89AC863EF1"
+    },
+    {
+      "path": "Forgotten-Dreamyard-005-Isolated.rbxl",
+      "bytes": 2690273,
+      "sha256": "0E9A79686BBF26C69C10019F5327A8F513EEE0E04CD1118B09818E40999DFD4D"
+    },
+    {
+      "path": "Forgotten-Dreamyard-005.1-Collision.rbxl",
+      "bytes": 2690654,
+      "sha256": "7B9782AF4EDC4A8420FAA95EF001741A158847AA8CCD9055ECDCC71BCD11159E"
+    },
+    {
+      "path": "Forgotten-Dreamyard-006-Egg-Tucklet-Integration.rbxl",
+      "bytes": 2731614,
+      "sha256": "7D9D1F1FE7ABECC092BADE90F571C53FA16CC3CE33DEB5F0C99BDF19895E9E25"
+    },
+    {
+      "path": "Forgotten-Dreamyard-006-UNIFIED-FULLMAP.rbxl",
+      "bytes": 2731800,
+      "sha256": "2583EBB5E967A75D8877EC19FC21B7D3DB8AF365549B18C866626A205524918B"
+    },
+    {
+      "path": "Forgotten-Dreamyard-006-UNIFIED-FULLMAP.rbxl.lock",
+      "bytes": 76,
+      "sha256": null
+    },
+    {
+      "path": "Place1.rbxl",
+      "bytes": 112391,
+      "sha256": "5B9D2D28990BEC878B8A49F15EF944C23EECB78B3CC0E5095CD3F688701E9845"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4742,
+      "sha256": "2E0FBDB45B9273ADBFE613D6732BCA591AB59F2A6A283392AB8E6D3B630D3FBC"
+    },
+    {
+      "path": "STEAL-A-NIGHTMARE-Prototype-001.rbxl",
+      "bytes": 99435,
+      "sha256": "1B8F04B8718BE7EC7B9EB7E0F1AC070666023C12AF6AECEBE812446AEF80C87C"
+    },
+    {
+      "path": "STEAL-A-NIGHTMARE-Prototype-002.1-Backup.rbxl",
+      "bytes": 99435,
+      "sha256": "1B8F04B8718BE7EC7B9EB7E0F1AC070666023C12AF6AECEBE812446AEF80C87C"
+    },
+    {
+      "path": "STEAL-A-NIGHTMARE-Prototype-003.1.rbxl",
+      "bytes": 109082,
+      "sha256": "E972429F11FCED3BB5641422C34D4737C637276B17E37390AB478AFEAB8E5C26"
+    },
+    {
+      "path": "STEAL-A-NIGHTMARE-Prototype-003.1A.rbxl",
+      "bytes": 109712,
+      "sha256": "CDD448AC4B860E83957DF1EB4E281BCB7EB55E5B83229D00D1DA8C5E4E3157FC"
+    },
+    {
+      "path": "STEAL-A-NIGHTMARE-Tucklet-v003-LocalImport-Test.rbxl",
+      "bytes": 109712,
+      "sha256": "CDD448AC4B860E83957DF1EB4E281BCB7EB55E5B83229D00D1DA8C5E4E3157FC"
+    },
+    {
+      "path": "STEAL-A-NIGHTMARE-Tucklet-v003-Test.rbxl",
+      "bytes": 109712,
+      "sha256": "CDD448AC4B860E83957DF1EB4E281BCB7EB55E5B83229D00D1DA8C5E4E3157FC"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/Detail.png",
+      "bytes": 962791,
+      "sha256": "D074BE6442DE2E836C7E604C4AD3604425A7E0E9EBA11774EEF2E964B8DCB44C"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/Front.png",
+      "bytes": 726909,
+      "sha256": "B3A7E3610506D18FA27C4945EBF2CB03ACDADAB044BCF8B47600684D486E6720"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/Icon48.png",
+      "bytes": 4336,
+      "sha256": "9594287F8BE0605479474D059377C1DEFF4792B27E230570B5F97DAA1566E183"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/Nightmare_Egg_v001_Cotton.png",
+      "bytes": 41978,
+      "sha256": "B7DF288F6AB3DC2C88CEA673D36046A3AEF7CDBD4075A63AF38D73E7311BA847"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/Presentation.png",
+      "bytes": 683725,
+      "sha256": "328267604D65D838848A08933E7B0D480AED7A0162EFBDC892A556D421C57417"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/Quarter.png",
+      "bytes": 701120,
+      "sha256": "A11FDC7F19C4A56F662E6F15A011D457EF1AD4C4F4D6F02F7B8CDBC243AC0A37"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/Side.png",
+      "bytes": 658746,
+      "sha256": "9045FAE90C0DCCC8F5AE7CADB7706FD6FB8DBE1E6C05A6F2264D8D3817B6FE61"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/Verification.json",
+      "bytes": 407,
+      "sha256": "323570DC3574AF83D5051764BD225AD8DD628389C4EF5D27C95701D5E4AE9888"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Detail.png",
+      "bytes": 787737,
+      "sha256": "8D9AA4839F86A8B500548F52712EA7D8F160BCA7C4AF689DD3ED978ED9442804"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Front.png",
+      "bytes": 589564,
+      "sha256": "B496214FEAFFD7580216945F18B84C38F74EA5F980DA982F54E641A51CDA4666"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Icon48.png",
+      "bytes": 2991,
+      "sha256": "80DAD9D0426C4A10AC9F3120B8366C7C2E18DA131F17AC0E05CEFBF6A2E0E6BE"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Nightmare_Egg_v001_Cotton.png",
+      "bytes": 5385,
+      "sha256": "6E53F224C8C4C5E5D48CFEBBBD703572D42575BE562F8EE0FCCE363C856042E3"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Nightmare_Egg_v001.blend",
+      "bytes": 294021,
+      "sha256": "3896846D56B40D1D0D53B82073445E49DDF869B06496114ABF5B68866FC7737F"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Nightmare_Egg_v001.fbx",
+      "bytes": 55692,
+      "sha256": "D61849E86BFBDBA48961C03533BBA15EA0EE44CEFD6AAC5DD32E0458F62996FC"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Nightmare_Egg_v001.py",
+      "bytes": 7063,
+      "sha256": "D5F73A5736704C299145BDB0127EBB03E2885DD8C3238CF630744CB73F41042C"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Presentation.png",
+      "bytes": 562226,
+      "sha256": "261E8F785AAAF051550A9AA39BC4A504671582352E656EDDCC13A215B36E071E"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Quarter.png",
+      "bytes": 574297,
+      "sha256": "0ABA98BC846402AA923386F9C9B3081CAAD932476E275F7C97B257ED6DA57069"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Side.png",
+      "bytes": 595595,
+      "sha256": "797A1B91E88F6C87BAC8B691BF375FCFE736888F9CA8A04ECA2F3304C91D4FD2"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/sidecar.png",
+      "bytes": 5385,
+      "sha256": "6E53F224C8C4C5E5D48CFEBBBD703572D42575BE562F8EE0FCCE363C856042E3"
+    },
+    {
+      "path": "assets/eggs/Nightmare_Egg_v001/FirstPass/Verification.json",
+      "bytes": 407,
+      "sha256": "1213180CF2766787F0FF5CB9892AEED6D81A1F5460863A3915ECBD7068A7FD23"
+    },
+    {
+      "path": "assets/monsters/NM001_Tucklet_v001/NM001_Tucklet_v001.png",
+      "bytes": 256218,
+      "sha256": "00532C37D387929EB47255DB7B34F48BEF5718C2BDD983E51B5096F99B4498E0"
+    },
+    {
+      "path": "assets/monsters/NM001_Tucklet_v002/NM001_Tucklet_v002.png",
+      "bytes": 256218,
+      "sha256": "00532C37D387929EB47255DB7B34F48BEF5718C2BDD983E51B5096F99B4498E0"
+    },
+    {
+      "path": "assets/monsters/NM001_Tucklet_v003/Front.png",
+      "bytes": 453715,
+      "sha256": "9505D37B25C73286F1D94F3C542585CC620A98D633F9AC5A10E7AEE7D49A4B91"
+    },
+    {
+      "path": "assets/monsters/NM001_Tucklet_v003/NM001_Tucklet_v003.png",
+      "bytes": 256218,
+      "sha256": "00532C37D387929EB47255DB7B34F48BEF5718C2BDD983E51B5096F99B4498E0"
+    },
+    {
+      "path": "assets/monsters/NM001_Tucklet_v003/Portrait.png",
+      "bytes": 485032,
+      "sha256": "983ECDFD9586807A7F1F206F87C2FF4AB519EF19F7146A1BCBC04F6F2DF21282"
+    },
+    {
+      "path": "assets/monsters/NM001_Tucklet_v003/Viewport.png",
+      "bytes": 381218,
+      "sha256": "0A2719CBD0A276F6FCFB6155BF9832957A9CF1E817FF0410E8E66AAE1A1ABF81"
+    },
+    {
+      "path": "Assignment006-Isolated/default.project.json",
+      "bytes": 910,
+      "sha256": "3C6580E0255740EEE71DE9CF8B174F32B7E604006BAAB66631E2EA89AC863EF1"
+    },
+    {
+      "path": "Assignment006-Isolated/evidence/EggLocal.png",
+      "bytes": 117001,
+      "sha256": "127B9C1E012D2BA788B589562581A143CA86DDE1D5C9CB376E5367C5467D3D9A"
+    },
+    {
+      "path": "Assignment006-Isolated/evidence/FreshEdit.jpg",
+      "bytes": 94365,
+      "sha256": "C79EA148D5379737B0F2C74279E7BB5CD8A0E985233128591533C956D78EEAEE"
+    },
+    {
+      "path": "Assignment006-Isolated/evidence/FullEditRestored.jpg",
+      "bytes": 352108,
+      "sha256": "ADD8D009431119C7E917EDF6A3E65FEA674ED60EB93AC6BF7526294112846512"
+    },
+    {
+      "path": "Assignment006-Isolated/evidence/FullMapEgg.jpg",
+      "bytes": 423069,
+      "sha256": "263E9486D62E23C585FE1493E783DDBA5459E4C1D0CEFB96E6B7DE6AB5E30A41"
+    },
+    {
+      "path": "Assignment006-Isolated/evidence/FullMapHatched.jpg",
+      "bytes": 425451,
+      "sha256": "F3F3044F8205E4B939474A21A69A5315832B36D5B304764C623E5F03EA2E97ED"
+    },
+    {
+      "path": "Assignment006-Isolated/evidence/FullMapTucklet.jpg",
+      "bytes": 369242,
+      "sha256": "42CC82B6998D8AB316DA5A61C1932AE0F74BEEC24887452266854E9CD24A0492"
+    },
+    {
+      "path": "Assignment006-Isolated/evidence/FullPedestal.jpg",
+      "bytes": 345436,
+      "sha256": "B53B7A548B4F3C3BE9B0EA973A65504AAED555E5288A444B07525D0FBB8DF2B3"
+    },
+    {
+      "path": "Assignment006-Isolated/evidence/Hatched.jpg",
+      "bytes": 145832,
+      "sha256": "234FA1FC88D2A6A940C40906A5757CFBC3FB62159F2E5D281D8546904C09EA12"
+    },
+    {
+      "path": "Assignment006-Isolated/evidence/LocalFront.jpg",
+      "bytes": 52369,
+      "sha256": "DD97175F3A9BB4206A765A3C63E38DDB601E0D4E0B674C108492E25206FB9742"
+    },
+    {
+      "path": "Assignment006-Isolated/evidence/Pedestal1.jpg",
+      "bytes": 172564,
+      "sha256": "736E0D14AC803247D36A10469DEF5C8771350ED3F11329BB723DCE26E20F2E5F"
+    },
+    {
+      "path": "Assignment006-Isolated/evidence/PlayCheck.json",
+      "bytes": 7348,
+      "sha256": "BECE34CCF9E0CC2D3E1524D684C06F64993E0C630D759A80BA9AD38476B51DCD"
+    },
+    {
+      "path": "Assignment006-Isolated/evidence/StarterEgg.jpg",
+      "bytes": 148392,
+      "sha256": "73536DB37EC4919B71594DA6DC1EA4880755FECB0431FDB8376F360CDD87F873"
+    },
+    {
+      "path": "Assignment006-Isolated/evidence/TuckletLocal.png",
+      "bytes": 143950,
+      "sha256": "1D5633327D2CD96F64109CA33C77B29199FA75958A4F4776A82A0D9058ED4B71"
+    },
+    {
+      "path": "Assignment006-Isolated/evidence/TuckletPlay.jpg",
+      "bytes": 210117,
+      "sha256": "54F70B6DFF7D0E9F0691509E97B5A55DC6D228598E25DFF848006496C0ECF04A"
+    },
+    {
+      "path": "Assignment006-Isolated/evidence/UnifiedPlayCheck.json",
+      "bytes": 10573,
+      "sha256": "E3D8D92CE6AE07FE61D5EB538067A3757F2128FD8435DB8B20CFEC3144E351B1"
+    },
+    {
+      "path": "Assignment006-Isolated/Recovery0061I/INVARIANTS.md",
+      "bytes": 3782,
+      "sha256": "8FD8A3418438720D6715DF888A71CFD03385BD4FB07743F41E41786FE97C3E77"
+    },
+    {
+      "path": "Assignment006-Isolated/Recovery0061I/src/server/ProfileService.lua",
+      "bytes": 14792,
+      "sha256": "C66E95CA122ABD123C9C676B587EDE1362C8465DA4792EE9BFE92FAE72DEBF26"
+    },
+    {
+      "path": "Assignment006-Isolated/src/client/NightmareClient.client.lua",
+      "bytes": 10748,
+      "sha256": "07C91DDC09EC31ECA3E1EB9A75E2F4F45EF7496086AC1A9578280C2E70D0A10A"
+    },
+    {
+      "path": "Assignment006-Isolated/src/server/CollectionService.lua",
+      "bytes": 15280,
+      "sha256": "A6AEBA550D524B9C59488065085B1FE8F31BCB3E1110603E00654964ED5740A9"
+    },
+    {
+      "path": "Assignment006-Isolated/src/server/CreatureModel.lua",
+      "bytes": 1052,
+      "sha256": "7F43CB394F40330C0699A064C1B04C19CC9C507B0E13A66E08EAA203BFF32B70"
+    },
+    {
+      "path": "Assignment006-Isolated/src/server/DataStoreAdapter.lua",
+      "bytes": 3904,
+      "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+    },
+    {
+      "path": "Assignment006-Isolated/src/server/MockPersistence.lua",
+      "bytes": 4061,
+      "sha256": "895CEE3B4C0609B3FEBB4E9E950CE9580CCE20B26FCCDEA2AAF910C037C79709"
+    },
+    {
+      "path": "Assignment006-Isolated/src/server/NightmareServer.server.lua",
+      "bytes": 155,
+      "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+    },
+    {
+      "path": "Assignment006-Isolated/src/server/ProfileService.lua",
+      "bytes": 10208,
+      "sha256": "DE6D61FA3A9AE5FC25FB4C5B6B8C0488960BDEFE3EA477B79DBEBA967E333076"
+    },
+    {
+      "path": "Assignment006-Isolated/src/server/StorageConfig.lua",
+      "bytes": 398,
+      "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+    },
+    {
+      "path": "Assignment006-Isolated/src/shared/CreatureDefinitions.lua",
+      "bytes": 239,
+      "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+    },
+    {
+      "path": "Assignment006-Isolated/src/shared/GameConfig.lua",
+      "bytes": 243,
+      "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+    },
+    {
+      "path": "Assignment006_2/Dreamyard-006_2-QA.rbxl",
+      "bytes": 2731167,
+      "sha256": "4190F8C0FE47D2AA98F78B235F7CDA9DE123DB5612034C98D22805E905687666"
+    },
+    {
+      "path": "Assignment006_2/Dreamyard-006_2-QA.rbxl.lock",
+      "bytes": 77,
+      "sha256": null
+    },
+    {
+      "path": "Assignment006_2/evidence/01-Spawn.jpg",
+      "bytes": 34202,
+      "sha256": "8B00E8678FBCDF1ED22C83D0F76161999B5854BC48F8A9F39AC460CA932180D7"
+    },
+    {
+      "path": "Assignment006_2/evidence/02-Before.jpg",
+      "bytes": 32431,
+      "sha256": "3539E51192C18D12DA2E0145829086A5411BD0847966075CCF9B2AFD40FCB0E6"
+    },
+    {
+      "path": "Assignment006_2/evidence/03-Egg.jpg",
+      "bytes": 33222,
+      "sha256": "29854DFF238900C2C396829E85C4422AEA743BD97BA914B2D03C60A2755C02DE"
+    },
+    {
+      "path": "Assignment006_2/evidence/04-Hatched.jpg",
+      "bytes": 32340,
+      "sha256": "90AD3194D8E359E0797B55319DCA06C50C424FDB30D6DCD921E7A663E6587BA5"
+    },
+    {
+      "path": "Assignment006_2/evidence/05-Tucklet.jpg",
+      "bytes": 32428,
+      "sha256": "41A72EEEED0AD1FFAF73549DBE93339AF0357B5EC8C5BA14DBF7A296763A08B6"
+    },
+    {
+      "path": "Assignment006_2/evidence/006_2R/01-OwnerPlay-Before.jpg",
+      "bytes": 372373,
+      "sha256": "DFE590469E268B5655ACB8C2AF2CEE39BC9601BE17A832D13FE59F81061A3CCD"
+    },
+    {
+      "path": "backups/assignment007-20261229/Economy-0061-Isolated_AutoRecovery_0.rbxl",
+      "bytes": 2732368,
+      "sha256": "111AE49FBAF7588C427FF7E4B8B3B232738AA1430C505997391A247E23665919"
+    },
+    {
+      "path": "backups/assignment007-20261229/Economy-0061-Isolated.rbxl",
+      "bytes": 2733402,
+      "sha256": "29DEC9209DF6D0E3A80484D94E22901C743D3F6C8CB07EEB799EF309DCB105DC"
+    },
+    {
+      "path": "backups/assignment007-20261229/preservation-manifest.json",
+      "bytes": 958,
+      "sha256": "AEABF88CB8CF9D2B57E35572EEE6A8CE45BB466BFE58D3ABB5B0660045898994"
+    },
+    {
+      "path": "backups/assignment007-20261229/README.md",
+      "bytes": 1418,
+      "sha256": "0653C3A0E48D7315BF314110736AB2787A1AE43229108DD561544AF1F65AF103"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/Audit.json",
+      "bytes": 6430,
+      "sha256": "055BC56ED4A718A075A17FEE1B7FBD26EFD07E5E9DABDE69FB0655E42AF8C48D"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/Build.py",
+      "bytes": 13066,
+      "sha256": "7BF0787F3A643B7EF03127C0E6634D0F98310C5D07A873729B9AB4859D9E4D99"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/Deliver.py",
+      "bytes": 2261,
+      "sha256": "0A214FBF65A0E16FBEC07DF2B9A6283FD89188505593E603899BA757D185D695"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/Forgotten_Dreamyard_Review.blend",
+      "bytes": 5886668,
+      "sha256": "88A2EA3A930B7CEC6A61E4213DADA07A81EDCAA0CC7D9F0141A3420A272CD173"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/Forgotten_Dreamyard.blend",
+      "bytes": 6250955,
+      "sha256": "DDF447191264DC64F8A7FD3B994F9699768920194736379659DBF5009FE644DE"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/Inventory.json",
+      "bytes": 3903,
+      "sha256": "A9BCE0176479ADFE759DB8F474E8645D871766EE5B46BC9A105692F271FD2B80"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/Render.py",
+      "bytes": 1351,
+      "sha256": "C3A41D5C0EB8ADCAFB46B197AACEBEEF95BE1884F11D599143E7E81BE971A7B8"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/Review.py",
+      "bytes": 1877,
+      "sha256": "E6DF92A37332020A29D73AB831F67E3BF02B5EB56754EA4EEC08E61C4D3CEAB2"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/architecture/AbbeyWall.blend",
+      "bytes": 2492473,
+      "sha256": "E2A6687D35C2CB009A74F223A3BE6E5918A1F54D9A1FB584BD58D11BCEAC0430"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/architecture/BrokenArch.blend",
+      "bytes": 2509593,
+      "sha256": "FA73AB8B87358E268111A1D939B03A910E0366F944C68FD9979625A6873504AC"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/architecture/Pillar.blend",
+      "bytes": 2483609,
+      "sha256": "24E0565229B9FB4DB8C9519FE0D04F7088274AED65030605C927B00F9F077059"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/architecture/Rubble.blend",
+      "bytes": 2483161,
+      "sha256": "B1035E91DACD733527FB5A7EFC56824EE9A06CAD0BE5137BD0145F23F9FF9DC8"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/architecture/SanctuaryGate.blend",
+      "bytes": 2560322,
+      "sha256": "99C36A94E4527A0044DF097C4D1A317D450A9D24396ABC45D822EF847B8D8665"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/decorations/Birdbath.blend",
+      "bytes": 2471609,
+      "sha256": "7853D5C3EAB401D382217B8D992680D343E276B86F879500EC56E12396694CE3"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/decorations/Chain.blend",
+      "bytes": 2512921,
+      "sha256": "465C2B56BC54D3924487CBC8D6AFDACDDB242C71D7DA707ABAB612462F48B0AF"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/decorations/Lamplighter.blend",
+      "bytes": 2512738,
+      "sha256": "5BB01EE108C01FD171626F4160410B06E8AF44D004CB383DFE83F3605AE5B89E"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/decorations/Pendant.blend",
+      "bytes": 2504674,
+      "sha256": "418EC8AB82F01543AA0CCE85A9C4BC5DBB0313D34ACD534EC46620D99B483177"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/decorations/Shard.blend",
+      "bytes": 2470069,
+      "sha256": "56672DF09AF8E898A2D0BFFAF411C109289459B7584D280B856FF45B1C787F90"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/decorations/Sign.blend",
+      "bytes": 2472729,
+      "sha256": "F4DB0ADA352FB68994894A7CF6A4434CDA0F60268B6A2968CE8E6B93D4DA936D"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/decorations/Watcher.blend",
+      "bytes": 2495273,
+      "sha256": "45FF0DDA5D89BA48B014BC31DCADBFD9EBAB454DA6799B60DF9F0A1CE9D62BD1"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/landmarks/Elder.blend",
+      "bytes": 2732354,
+      "sha256": "A9972D121090C065CBDEBA8F6B151F8D2DED0687A193DFDD6AF70A094B2A783B"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/landmarks/Inlay.blend",
+      "bytes": 2626018,
+      "sha256": "83B07F919D30EC4C6FE8E3764F9C9996F93D49F52563BBB2D2D092D76A1B6A65"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/landmarks/Skywell.blend",
+      "bytes": 2653202,
+      "sha256": "091C2F9C189056278E6BD5E99ECA7BC9F6A9B9F9737467F776BF6BE2AE31A18E"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/plots/Seal01.blend",
+      "bytes": 2513922,
+      "sha256": "1941A27A971A696ABD7391603A837E61EB7E7D1054278FC7364B3C28263C6808"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/plots/Seal02.blend",
+      "bytes": 2516610,
+      "sha256": "812DDACDA8E39F71F949C1F370669E13FB1D4DCBD8CCC36889A0677AF2442EAF"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/plots/Seal03.blend",
+      "bytes": 2519298,
+      "sha256": "CD78B3691845430D835C87B3904CA0BAC1B9F038A8375157AAC049D8970B50EF"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/plots/Seal04.blend",
+      "bytes": 2521986,
+      "sha256": "1CD892A08F2DAB6022F48C0DF4EAB48AF64C0E780BC86540D2CAC2551396ADCC"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/plots/Seal05.blend",
+      "bytes": 2524674,
+      "sha256": "92B9F0E76F67F0DF91CE66467FA541706D735ED41D9B116C990CA0CB469D8E9C"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/plots/Seal06.blend",
+      "bytes": 2527362,
+      "sha256": "BF35FE9E96CDA5A5E58D4663486AC4F7BC91CC12D0CD623FD6893F3B9535992F"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/plots/Terrace.blend",
+      "bytes": 2616633,
+      "sha256": "1C9E1BC8530BEAD8A1A300DE5C1A6BC41A4B608BE7ED54C3EA9DD7C2283EF9B5"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/terrain/Bank.blend",
+      "bytes": 2477209,
+      "sha256": "34A60C81C95A4C3ECBB9F66BEAB69604FF5F082B9DC279628E3E80880F5FA2B1"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/terrain/Court.blend",
+      "bytes": 2778041,
+      "sha256": "EA4315B9641B552056D6D50B37546A2338F2D5B090F63CECA6FA2659745AC889"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/terrain/Curb.blend",
+      "bytes": 2473849,
+      "sha256": "7C43657BB6D0DF07D720B64CDCD899E6CFF1C6B24798CBE10C98804A11F2659D"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/terrain/Moss.blend",
+      "bytes": 2480057,
+      "sha256": "AE36BE993CD0DC57A747688684E183D8BAE1AE9DBF90E7E8EA6BF4928DF2A1CD"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/terrain/Scree.blend",
+      "bytes": 2476953,
+      "sha256": "39C27BF42EC69B0E4A6709BD894FCCC0289E6BBEBACC5F3A8DBDCBFB6C3459F3"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/terrain/Underlay.blend",
+      "bytes": 2467641,
+      "sha256": "31F88218F21C023CA97EBC45132D14B3A0228EED903B9D56436C43B3FEDDC4FD"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/terrain/Walk26.blend",
+      "bytes": 2598009,
+      "sha256": "8E6D9F71BD4465A5EF8017D6B5D16513329BB5332D3828FD3FF5EC6D87F68F9B"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/terrain/WalkShort.blend",
+      "bytes": 2576281,
+      "sha256": "57534920FEAD019C1EC6DB2A4756C4C5FCA411328AD13E79A07E86A221EEF9B2"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/vegetation/Caps.blend",
+      "bytes": 2481481,
+      "sha256": "B55395F036BED2D3018B788B7A4876F85C74EBDEA4B3E7CD3D17AFA5F000525E"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/vegetation/DreamBloom.blend",
+      "bytes": 2519842,
+      "sha256": "6AE9051996C6C488C8E00DB2475D1DC9D55E7D5CDBDDE16AB0CBCD5C5942B17B"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/vegetation/Fern.blend",
+      "bytes": 2524009,
+      "sha256": "804308A583CEE93AA43FB6C3092BDE9594445B92F74C7D4C6EED2E4813E65EB9"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/vegetation/Grove.blend",
+      "bytes": 2658777,
+      "sha256": "88B566C9702C83938CACEC4CE5E47C02D9CDD7946BF961F1FB59E25171389BD8"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/vegetation/Hedge.blend",
+      "bytes": 2492473,
+      "sha256": "1791EB45FAB6BD7F4BFE0FEACA712CB3BE429B0F1B3CCDE8202B90992086AF08"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/vegetation/Root.blend",
+      "bytes": 2468201,
+      "sha256": "2587380A5FEF62DD447226BA2EE2907A1B9A8C724CCB68DBE5D36860577429E2"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/vegetation/Sedge.blend",
+      "bytes": 2483049,
+      "sha256": "018052E3D82B431C2814F40FCDDC1641946C94C02535C1D677105CC643673487"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/assets/vegetation/Snag.blend",
+      "bytes": 2474713,
+      "sha256": "DB8CD6271014C8976C86262BD6AC1DF82E2A41D10EB910181E0CE4D0DC46465C"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/architecture/AbbeyWall.fbx",
+      "bytes": 27724,
+      "sha256": "DF889F4B95D5EBA641F09974BF5177B8A565473E6E39DA6F46B342935C96E226"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/architecture/BrokenArch.fbx",
+      "bytes": 33116,
+      "sha256": "1A04245D6A786631424F81218A4697F934DA7727FDCC469D8E70CA10797E7543"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/architecture/Pillar.fbx",
+      "bytes": 26012,
+      "sha256": "37DBE063F8387C92F21B381F4A1D98A9FD5C4ECCCF457DF12ABA7C199B532F6E"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/architecture/Rubble.fbx",
+      "bytes": 27692,
+      "sha256": "F9834795327B41B13C5506683F7CD5F7F244EF6083F26A6FC4E4FC8B349C6732"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/architecture/SanctuaryGate.fbx",
+      "bytes": 43420,
+      "sha256": "FC4F4A98871F02FA1DFE6BE7E75BCF09FE11FAB4580E1712AED92CFBEBDE971F"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/decorations/Birdbath.fbx",
+      "bytes": 22508,
+      "sha256": "2CC366C08654D1A8D8F9C95C04F5E41B4BB6A9C53FCA4CB2D31EAA4B8377EF84"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/decorations/Chain.fbx",
+      "bytes": 40556,
+      "sha256": "EF2847A43386683C2E457CA46D857C41488941FD984FD9BF682C500375F4A07F"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/decorations/Lamplighter.fbx",
+      "bytes": 29356,
+      "sha256": "3B5BBBB7B36B4EABDA1C9C8644E0D761894D31FA0AACCD8A9D1F3666D34019A1"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/decorations/Pendant.fbx",
+      "bytes": 25228,
+      "sha256": "17C1C31E57992CEF57C981216C9FC602BAF3396839A437237B3AFB095AAA11FA"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/decorations/Shard.fbx",
+      "bytes": 22796,
+      "sha256": "6B5C583AA1E625A35F719F3626D521F0027BDB842544C7E123FFF9F53CB83CC5"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/decorations/Sign.fbx",
+      "bytes": 22364,
+      "sha256": "65A142D46BF9CA076A5A5A1C02D8CB21C3A451F92DC75A4069450546CFA8E58E"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/decorations/Watcher.fbx",
+      "bytes": 36508,
+      "sha256": "257D7BF8677F88D954590C9028DC8AEFB7C0290F49C3A680F6F5BFE655E62165"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/landmarks/Elder.fbx",
+      "bytes": 158172,
+      "sha256": "BDD396FA06882FB57BAF7716E2F7C02EF3F2F4AC51EA423AE09318D124F888C2"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/landmarks/Inlay.fbx",
+      "bytes": 58588,
+      "sha256": "44006506BA5CA4CD277E89ECC47A4FC358A5084E3C15F62051C5AD7BA4FD04C2"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/landmarks/Skywell.fbx",
+      "bytes": 79564,
+      "sha256": "A5644E3FFB6D5F7A9AB0DB16BBF2D189BCE600520D59A92AC5DF7F5EA6E6024A"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/plots/Seal01.fbx",
+      "bytes": 29148,
+      "sha256": "E81ABDE6C85463777A42E465D657E6FBB44FDD58125E67AE000968AD452B4D1B"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/plots/Seal02.fbx",
+      "bytes": 30572,
+      "sha256": "D40849ADE0E1BB1670163E2A48BB313CBBF3ED59B22C80BF485AA7D8563444FD"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/plots/Seal03.fbx",
+      "bytes": 32060,
+      "sha256": "3AD24274286A03738287116EA364ECFA64CD1CCE84C9741554F830FBB46C7088"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/plots/Seal04.fbx",
+      "bytes": 33436,
+      "sha256": "FADD8AD2CA8D9BDEACF1EB6F8F7B63518DBA79975712F73FD9BF1DC7F588E587"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/plots/Seal05.fbx",
+      "bytes": 34796,
+      "sha256": "FC71D7AA2D514FEAF9F24BA238B54EBB3158ADA5F2E01F09764DB5C4EE2BD834"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/plots/Seal06.fbx",
+      "bytes": 36060,
+      "sha256": "EDB8A1387752FF62E49116646D653FB5A1C63E768CDAEABBA58134BE6285EB8C"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/plots/Terrace.fbx",
+      "bytes": 59804,
+      "sha256": "75CE24A708D198E11600D19D229FB4F51A1D25D75CDA13E7E17DBB5EB38FF8D0"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/terrain/Bank.fbx",
+      "bytes": 26764,
+      "sha256": "5076E67B368A4AF70A6CCC001AEC2569A1D6D24759B8EE83D19838284A0ECAFE"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/terrain/Court.fbx",
+      "bytes": 100300,
+      "sha256": "60AEAE8ECFA4B370867F2E1363C8E601F3190E7DCA46CDCD432C16C78DF79F6A"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/terrain/Curb.fbx",
+      "bytes": 22524,
+      "sha256": "191B4C9B66ED05F495FBBB1CE2ABA552F7008C80840753AA8942C166CC53AEB1"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/terrain/Moss.fbx",
+      "bytes": 24412,
+      "sha256": "11FD44FCECF0DCB710184DF3FE2EE099236D1F53952F4ABF707FB46180183C7C"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/terrain/Scree.fbx",
+      "bytes": 26780,
+      "sha256": "8B86307EB231FBF2DAE023B4C372EE62ACC3B3489D3522C04F98FAC5303B610B"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/terrain/Underlay.fbx",
+      "bytes": 20572,
+      "sha256": "E235E542E2617BAE8F3F94444101E23AACB14A3016C0541983166F31D9FE52C9"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/terrain/Walk26.fbx",
+      "bytes": 55132,
+      "sha256": "D305F498202164EC34A2E6625C0A0E022A42F22F5616BECB7B87D83EDED7633C"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/terrain/WalkShort.fbx",
+      "bytes": 49164,
+      "sha256": "9A713CAD69AAFC2E281DBBFAD43301C37E386E58EDA598BF7FC2F181CDCC08B8"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/vegetation/Caps.fbx",
+      "bytes": 27980,
+      "sha256": "1A94372077253713644317D493A82B148C10CB1E0B7ECA625B5AD0483DC64518"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/vegetation/DreamBloom.fbx",
+      "bytes": 35804,
+      "sha256": "C21C1E27249040D7B1F821408C76C61F69F89D2C78B427D91933599A81A54615"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/vegetation/Fern.fbx",
+      "bytes": 53436,
+      "sha256": "1434340067CA9C07E80C0F684F0DD18DCE132A2BDE2843E1D791CF06DC746BC8"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/vegetation/Grove.fbx",
+      "bytes": 140044,
+      "sha256": "711BFF4908BE8C87E9A148064CFE72895B901159A8DE56982002E3CB4DA5DE8C"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/vegetation/Hedge.fbx",
+      "bytes": 35516,
+      "sha256": "D3E16BF6A0F7414A9B3E5C0EA415946FDFC6A437BC439593240783C4916398CA"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/vegetation/Root.fbx",
+      "bytes": 21868,
+      "sha256": "C434357DBC71379EC777FCEC490602D87228527568E4D81F34152C342A575B69"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/vegetation/Sedge.fbx",
+      "bytes": 31020,
+      "sha256": "539B4220E7E7A4301B38F0CEB6376136A11BB59398993881A84DD940AD88858B"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/exports/vegetation/Snag.fbx",
+      "bytes": 25660,
+      "sha256": "272C06D7DC4074A9CC80E3A40090BA1D900777D9F39E15D2D8404258F5F13679"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/AbbeyWall_asset.png",
+      "bytes": 106911,
+      "sha256": "95B32836CF334ED4D4D3281E4935784D14EA5F153A5461416830E0EFA1DB37A7"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Bank_asset.png",
+      "bytes": 107276,
+      "sha256": "F1E5E3A1285B4D085D95AC77F8F815B5487EC9971B65FD24B4027FE63811C188"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Birdbath_asset.png",
+      "bytes": 117858,
+      "sha256": "B5F9AC4716F507F9B4F150FBAFF1DC54D0CE88336F014A4FB671C3A8EDA516E6"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/BrokenArch_asset.png",
+      "bytes": 113671,
+      "sha256": "3552C916F90202B5EA4980DB1C80FC7E931005CF1D2A020B56F53DA2389CB6B6"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Caps_asset.png",
+      "bytes": 114478,
+      "sha256": "E5E66381DD95069D0C44C378D2134A4E230D0DCCDBE2539982889C00B23F6887"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Chain_asset.png",
+      "bytes": 88815,
+      "sha256": "5520CD5EF5D8F5B6FA826222E9C371798011A09B3E7554FD615DF9780DEFE13A"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Court_asset.png",
+      "bytes": 129604,
+      "sha256": "99129878FE809A9632841235805DC2DF564C90C4CC5B037968B24BEEB6959E20"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Curb_asset.png",
+      "bytes": 93657,
+      "sha256": "508A8059C473A7AF673459B53AEF683946461348218E9C93CD72000C837C7A4E"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Details.png",
+      "bytes": 1698226,
+      "sha256": "1EBE3B4CB896ADE283F905ED887C9E2502768C996912B3481949C07F230D8F19"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/DetailSheet.png",
+      "bytes": 458436,
+      "sha256": "CA2B77FCC70B430961459D7C43865CAB97A2112F50915874068CD08987F4FD6A"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/DreamBloom_asset.png",
+      "bytes": 100639,
+      "sha256": "E380A766479F57AE487F3BB4EFDEF4D702F74402AB9FE7B1D62C983B01042EB6"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Elder_asset.png",
+      "bytes": 135896,
+      "sha256": "5681AF06318E4D0A684D3CAC2C46F32AAED46025731936CD2AB0E4B2622F1C3B"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Fern_asset.png",
+      "bytes": 109385,
+      "sha256": "8A4CCC8B9A935FFEA2C6665A864B359D5EE28EEC0981340A977F7A98F6FADC0E"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Gate.png",
+      "bytes": 1505551,
+      "sha256": "FFD292925FC6271D73AAB4EBBC81A29D76E2BE32CEF9E94A45863A9E85132F73"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Grove_asset.png",
+      "bytes": 136355,
+      "sha256": "1BF924F854653E06D786162D248D0C9E061E215AF9622BE15E144FEE497C5347"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Hedge_asset.png",
+      "bytes": 112892,
+      "sha256": "18272E4E9610D9755DB0F65814F3C52762AED9888C5116C80738AB826CBC98CF"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Inlay_asset.png",
+      "bytes": 95092,
+      "sha256": "00A5A6AFD8225CC57249B7D03F9D61D2086C88E2DD1AF2CCC3C10E3E5046AF12"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Lamplighter_asset.png",
+      "bytes": 92163,
+      "sha256": "C9D8262C3DD8590BCDD5EC5E2EA1995FE6E5B3E60D84A2B2BD9F88DD560B89AF"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Moss_asset.png",
+      "bytes": 124991,
+      "sha256": "D6E9C1F7F56C9517F5C0C491C719BC618CEC621514FA54DA8426F4E1FC38D0E9"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Overview.png",
+      "bytes": 1822716,
+      "sha256": "BBC9E41F6234922E8EE99CE6088F121FAC7509AD5DD323322B2ECED59A280E55"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Pendant_asset.png",
+      "bytes": 116296,
+      "sha256": "3EA346DC16B21D8D7008553AF0D9DAE33CDEEF982DC54BCE95AB82BB788DCDB7"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Pillar_asset.png",
+      "bytes": 111249,
+      "sha256": "F1281B540602AC6A03497388B0E6632F530C2BD9C51872FBF1D395229CD763CC"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Player.png",
+      "bytes": 1383496,
+      "sha256": "B3E958C859F78982772B198B7FD5F94ED05C339E7A3DE7A696B5323FE3D53562"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Root_asset.png",
+      "bytes": 93089,
+      "sha256": "4484BC677A11EBE43FF4567A3CB3C9858D2895122C35FB1239D69F8EDFD548F3"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Route.png",
+      "bytes": 1425439,
+      "sha256": "BCD059F73E4E464CE2908EF46780707EB608DF9CFDC71BBBA39224B1697E970D"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Rubble_asset.png",
+      "bytes": 101307,
+      "sha256": "0145A3E54AE4C6C3149D4B26EA8D335BF23BA865C79D096F376646B2CF637609"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/SanctuaryGate_asset.png",
+      "bytes": 102085,
+      "sha256": "1848CDCB6176A85384EC57E341D1C3A8F9508A1B5B2CB857BE3FEEB397B061E8"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Scree_asset.png",
+      "bytes": 107947,
+      "sha256": "531D10FA63068DBD3C9EA7AB803FFA9962C16D6D0074BA68B731DBD8D9EE1723"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Seal01_asset.png",
+      "bytes": 108306,
+      "sha256": "2B8B28439F4ACDFF952B75253E09307F6936CE318CEAAAA597CD140E37096C26"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Seal02_asset.png",
+      "bytes": 108543,
+      "sha256": "1C3B60B81DB22FFFBBBD49C5B5E39BF0DCE2CED685CA3342B02BDBEDB3AD84DA"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Seal03_asset.png",
+      "bytes": 109027,
+      "sha256": "FE20C29E677905270202A56B8C1D53B89DED1D4DC8C69E4B89D70B7E2BB5B8FF"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Seal04_asset.png",
+      "bytes": 109416,
+      "sha256": "6DA554A9041431713E234DACE9536141A19D7C5B498C1AE0614C0A12EB262B7D"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Seal05_asset.png",
+      "bytes": 109674,
+      "sha256": "CBA706292D732A8D31E76E717B6186C7113489BDAA45BC070B113387A2DDF832"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Seal06_asset.png",
+      "bytes": 109990,
+      "sha256": "4F7B5DB58F21F7D634D0085FA113E618954DEEB7DF8300B1A4F1A846A7AAAEB6"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Sedge_asset.png",
+      "bytes": 107896,
+      "sha256": "1E1AB7265D54D6BD08F6DC2E9FD835EE70B30A0ED929EA82B4A0512CEA50DA33"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Shard_asset.png",
+      "bytes": 97627,
+      "sha256": "A95C913778BCD690983AA8A5BB0FC7EE3F8A5C0C075DF6C5C76F7EA4D703EACD"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Sign_asset.png",
+      "bytes": 115437,
+      "sha256": "51BADAB5F9757DAE34E8F4DA91100BA79C4CA0B2564D3A648BE99F25082BF295"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Skywell_asset.png",
+      "bytes": 121513,
+      "sha256": "EA3C104CBF0A1B524A9E86ECE1CA36BB709EF4A83FDF95D9FFEA4B85338062D3"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Skywell.png",
+      "bytes": 1572322,
+      "sha256": "EB76F681A896C546FAAA9406F2D0F1A1614818A878D46F9618EF09039BD48853"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Snag_asset.png",
+      "bytes": 94847,
+      "sha256": "89A8CFDB4B59191369A9BBA0AB86D0D2597FF19AAB2904D2C9AA3730E3003243"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Terrace_asset.png",
+      "bytes": 114502,
+      "sha256": "4BD93F4094B850293D193A7F793E4B50EF0234603E7D8E3C60723FD307511076"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Territory.png",
+      "bytes": 1801282,
+      "sha256": "1DE0C3A8DE7AB21D1B89DA8CA54CD85B89E1EAC8A478FD84CE54AA993584BF2F"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/ThirdPerson.png",
+      "bytes": 1221914,
+      "sha256": "B5FB08A790711809C67249B1063F35A698BE703F25B563C58811A8B2BBE1FA3A"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Twilight.png",
+      "bytes": 1606552,
+      "sha256": "D734C744DA211F7C2B783A26F8061BC648CD919E574C6E7187E28D4A8AA3068D"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Underlay_asset.png",
+      "bytes": 117066,
+      "sha256": "43E2EE2FE5186FACCD2CDF1FF222C76CC52D0BA710C6B1A4F82D5F28CA15AD88"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Walk26_asset.png",
+      "bytes": 110114,
+      "sha256": "1CEA4D5ACEA3A73E9CAC6DF4429FE7B942D506B9C0E864196A081090E44EEEB8"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/WalkShort_asset.png",
+      "bytes": 114467,
+      "sha256": "534FE62FDAA7EBE1BDAF0FC3C53AF5CEDA4B437304E8EA434222C9ED03862FE7"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/Watcher_asset.png",
+      "bytes": 120934,
+      "sha256": "49D5C870B7CE8854E888F22C37243C187B35F93A80D0067EF9B7F4E8CBE3B112"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Arch.png",
+      "bytes": 1749359,
+      "sha256": "A003877B72DB3228C3F7836D3137E682A7587E4A219C41F49ED18423F687AB2F"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Details.png",
+      "bytes": 2566368,
+      "sha256": "7B0CD877C1B9B48571CC2AC3B3A336B72750825379322AC1AA05639DFDD9DE8E"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Elder.png",
+      "bytes": 1834882,
+      "sha256": "3560E8C140739A58B7BA8544D3544BB4459F19706A11494C3419BA5F7525E813"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/FBX.json",
+      "bytes": 11242,
+      "sha256": "DAA9010DBC0FE53F5B467F15ECA7E42CD1E2F7C362E0A8F87D2B4B074935A244"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Garden.png",
+      "bytes": 2104479,
+      "sha256": "0E1EA73530279F62DC5D7563C3DD7962E86009167755A4377C73185AD54EF62D"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Grove.png",
+      "bytes": 1952885,
+      "sha256": "561BDBAB3A6649EF2BE822473E97B0C2A21F15C1C841E185E890DAEB69265D5E"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Overview.png",
+      "bytes": 2317419,
+      "sha256": "5912B6B4512B788E8C35B60697BB93B3E723E39052FF6E019DA6A6DEB97DB907"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Plaza.png",
+      "bytes": 1576842,
+      "sha256": "B05F2BD51ABBCCEA2065C497EC2AC1B2E05AE9964907AE2B4E17B2402637455E"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Plot.png",
+      "bytes": 2309143,
+      "sha256": "A26640F8A2C404B3D936B1E9C99810EB327D699DB435FB7A170CFBD10D9F3494"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Ruins.png",
+      "bytes": 2115886,
+      "sha256": "A18C99FF9D2BAC3F2A6D769CD332D2DC5D0C9AE7CC2FFEBCF5E0A6D1D5B4EF47"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Scene.json",
+      "bytes": 3885,
+      "sha256": "CDA53488BE50F63D2445C68BA5DED7CC4D1685565372BA33785A3CED55EA892B"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Twilight.png",
+      "bytes": 1934019,
+      "sha256": "865798CC0DF42CCC874B7AE0F9B58B1582A82D7CB904E6FFAEC953F3D54F1E69"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/textures/Garden.png",
+      "bytes": 1161920,
+      "sha256": "C44D90234A3F7C7E30D6675206F36698F1083A2298D458B3110CDBEACBD02FC9"
+    },
+    {
+      "path": "blender/environment/Forgotten_Dreamyard/textures/Roughness.png",
+      "bytes": 1086188,
+      "sha256": "311B6EC8E826E046843C73486ABBBD71EE48788A805D0222F7C32E787D9201DD"
+    },
+    {
+      "path": "blender/exports/Nightmare_Egg_v001.fbx",
+      "bytes": 92300,
+      "sha256": "4D7F53E863F7C3D8686893E8150B0C7270A17A4BE9EDC7080E04B862E80201C7"
+    },
+    {
+      "path": "blender/exports/NM001_Tucklet_v003.fbx",
+      "bytes": 379004,
+      "sha256": "4F9B5195281E3BECD6DA49B367D87E4EE41B2D050BE9D11C3BB8B652CAE057C9"
+    },
+    {
+      "path": "blender/exports/Nightmare_Egg_v001.fbm/Nightmare_Egg_v001_Cotton.png",
+      "bytes": 41978,
+      "sha256": "B7DF288F6AB3DC2C88CEA673D36046A3AEF7CDBD4075A63AF38D73E7311BA847"
+    },
+    {
+      "path": "blender/models/Nightmare_Egg_v001.blend",
+      "bytes": 330614,
+      "sha256": "FD3A05785CB4E5D549B06CC99CC3EFA4ECC77A5A6F24018EFE0328733750040E"
+    },
+    {
+      "path": "blender/models/NM001_Tucklet_v003.blend",
+      "bytes": 680257,
+      "sha256": "E1403DB8AA9D81BE546354AD9811719024DAB59879335FC1C57E6A2847E6320F"
+    },
+    {
+      "path": "blender/models/Tucklet.blend",
+      "bytes": 757029,
+      "sha256": "330FD3515A608655FF0C035CA33E379C96F574E2AE2F25EF39E8B8CCF7E9BE8F"
+    },
+    {
+      "path": "blender/scripts/Nightmare_Egg_v001.py",
+      "bytes": 7063,
+      "sha256": "7A49D7A0EEA02CDECB3528938E155BD15E3D49F9B53E0E557E7D75549579DD3C"
+    },
+    {
+      "path": "blender/scripts/NM001_Tucklet_v001.py",
+      "bytes": 7647,
+      "sha256": "7426ED05CB7A49C37DC2C62203D5E18824B40016D985128F9C5521B4A32BEA6A"
+    },
+    {
+      "path": "blender/scripts/NM001_Tucklet_v002.py",
+      "bytes": 7736,
+      "sha256": "24C72C6AC148AAB98952955F5CDE5B44EA1F6506161CCE40876CAB343F91DD8F"
+    },
+    {
+      "path": "blender/scripts/NM001_Tucklet_v003.py",
+      "bytes": 7786,
+      "sha256": "3B315FED14CF62EFE5D4C09B483C8CED36FF8A33BDF7F9B3DDB9FDA45FBCDA23"
+    },
+    {
+      "path": "docs/ART_DIRECTION.md",
+      "bytes": 6271,
+      "sha256": "58FFE93F55F98223F6158BB30AA39CE04BC8B8E260B8ED95F123E52A6E53EEB7"
+    },
+    {
+      "path": "docs/ASSET_PRODUCTION_LOG.md",
+      "bytes": 8976,
+      "sha256": "FC5885E05A9AD12C98A2275B1B11356D8470B04ECF3FEABF0367F221D55218FF"
+    },
+    {
+      "path": "docs/ASSIGNMENT_006_1_ECONOMY_AUDIT.md",
+      "bytes": 9114,
+      "sha256": "0DBE796A07D2794F42C650A71196BDADC236392CC89E02AF37A3A97286B3680D"
+    },
+    {
+      "path": "docs/ASSIGNMENT_006_1R_FINAL_COMPLETION.md",
+      "bytes": 3966,
+      "sha256": "29624053F455917159BABA593BBB0829675B89810B69FED0011ACC0FE33BFD03"
+    },
+    {
+      "path": "docs/ASSIGNMENT_006_1R_HARNESS_INVESTIGATION.md",
+      "bytes": 19565,
+      "sha256": "562A0C03ED0D1545B95100C456436BE9DB5447CE618697F9281A1F35B141B417"
+    },
+    {
+      "path": "docs/ASSIGNMENT_006_1R_I_TRANSACTION_RECOVERY.md",
+      "bytes": 26997,
+      "sha256": "1482FF7E0E701F718DA06B5731C73B0247E9821733912BA96E853728FA11918E"
+    },
+    {
+      "path": "docs/ASSIGNMENT_006_1R_J_INTEGRATION_READINESS.md",
+      "bytes": 47415,
+      "sha256": "6E92F0D8DF00037CF9C9ECAABD052D24F519B3124D3867E88EF1173F65B55DB4"
+    },
+    {
+      "path": "docs/ASSIGNMENT_006_1R_REFUND_REPAIR.md",
+      "bytes": 4194,
+      "sha256": "8DEB052FD5540CF183039E96F139322A87024262F709EA563260318F16A9BB5B"
+    },
+    {
+      "path": "docs/ASSIGNMENT_006_2_VISUAL_QA_REPORT.md",
+      "bytes": 5547,
+      "sha256": "C640AFDDBAB9900C06435B645B72AABA5736217AEA3C974991B870136DCF34BB"
+    },
+    {
+      "path": "docs/ASSIGNMENT_006_2R_ASSET_INTEGRATION_REPORT.md",
+      "bytes": 4783,
+      "sha256": "8EE068C9BD74C8640F397CB0B016F1DBFC00F1E3830E1EE9FE9F33C1B1E89DBE"
+    },
+    {
+      "path": "docs/ASSIGNMENT_006_EGG_TUCKLET_INTEGRATION_REPORT.md",
+      "bytes": 9877,
+      "sha256": "38EBFB1A09BFBF6B432EE06D9A18B42D0EFD46978C556121F333B6BBD8BA67B4"
+    },
+    {
+      "path": "docs/ASSIGNMENT_007_PROJECT_CONSOLIDATION_REPORT.md",
+      "bytes": 28979,
+      "sha256": "09A2D70C50C323692B67AFB695BFF6959EE03F7DC8E381E22BFE083A01C1EC89"
+    },
+    {
+      "path": "docs/DECISION_LOG.md",
+      "bytes": 15414,
+      "sha256": "BA33184E47D87D9DC37E5F453BD55096045EBC67E4929090D79F84CA41376992"
+    },
+    {
+      "path": "docs/DEVELOPMENT_ROADMAP.md",
+      "bytes": 15691,
+      "sha256": "ABD608A2609F64B9834C7CA06ABD11875E21C0A90C521D4E93872C557D61D9BF"
+    },
+    {
+      "path": "docs/EGG_ASSET_INTEGRATION_REPORT.md",
+      "bytes": 3953,
+      "sha256": "FCEC1CB6F0E7897F38F14F6100082779BDE61A8DD8883C1FDDAE07F128523E77"
+    },
+    {
+      "path": "docs/FORGOTTEN_DREAMYARD_005_1_COLLISION_REPORT.md",
+      "bytes": 6360,
+      "sha256": "F9BE8DF439CD88DD6338955BE067B729D6C64BD4BDF1344591BBAC16FFC32B05"
+    },
+    {
+      "path": "docs/FORGOTTEN_DREAMYARD_005_2_PERFORMANCE_AUDIT.md",
+      "bytes": 20094,
+      "sha256": "87D31C81E075D9BCEC0DE833968E3D9DB44EDB7D9D51CBF17A73CA75A17A8DCC"
+    },
+    {
+      "path": "docs/FORGOTTEN_DREAMYARD_PRODUCTION_REPORT.md",
+      "bytes": 26036,
+      "sha256": "B298222297EB931CEB6B84BABB9C60031B259F04BA2F1B2DCE6D93564E9D9168"
+    },
+    {
+      "path": "docs/FORGOTTEN_DREAMYARD_ROBLOX_INTEGRATION_REPORT.md",
+      "bytes": 20079,
+      "sha256": "24D87B242A7B30FE90B407A32BAF0CA820F95021380266CA7AA0B44139074CFF"
+    },
+    {
+      "path": "docs/GAME_DESIGN_DOCUMENT.md",
+      "bytes": 10510,
+      "sha256": "4DC4EFECE900F2AF52270559BEE7851FDDBE8777820DBF34E1F3F510FF48AD64"
+    },
+    {
+      "path": "docs/GAMEPLAY_SYSTEMS.md",
+      "bytes": 16286,
+      "sha256": "7D550142EB5423F2F7155006063A0217E70A5EF4D12F00D4718B6AE161D9B81E"
+    },
+    {
+      "path": "docs/MILESTONE_003_1A_VALIDATION_REPORT.md",
+      "bytes": 11437,
+      "sha256": "C9668F222579157CF01FC959B221457C621BB98B95F4A027FB15150DE1C14EDD"
+    },
+    {
+      "path": "docs/MILESTONE_003_2_IMPLEMENTATION_PLAN.md",
+      "bytes": 19505,
+      "sha256": "3EA92F4AEFB2A3C708687A642432C1A98893EAB01079A3ADA4453E542E5B9A99"
+    },
+    {
+      "path": "docs/MONSTER_DATABASE.md",
+      "bytes": 5880,
+      "sha256": "1C6B44157883F2C7AC137ED9D5516B313DA14EA59BD67473F661F32D98B02CE3"
+    },
+    {
+      "path": "docs/NIGHTMARE_EGG_ASSET_SPECIFICATION.md",
+      "bytes": 7320,
+      "sha256": "B607E83D5DCF675C7DB5EE0175A814B1DBC5210FDBF5DC964D35ED626076D93B"
+    },
+    {
+      "path": "docs/NIGHTMARE_EGG_V001_ROBLOX_INTEGRATION_REPORT.md",
+      "bytes": 6524,
+      "sha256": "2EB7C99048C24467C5E7D6DC66A976C8EF16CB670FA400AA6BED3C6C057BF7D1"
+    },
+    {
+      "path": "docs/PROTOTYPE_001_SPECIFICATION.md",
+      "bytes": 14500,
+      "sha256": "A983E0A80D204BE48E79817B144A554DA047B52BB89D4580C5EC8697B5D16F90"
+    },
+    {
+      "path": "docs/TECHNICAL_ARCHITECTURE.md",
+      "bytes": 20954,
+      "sha256": "0D8D20A7B84D7D8073E2103714A59B5FD480A987E473D43A751AF2F1B7A0F926"
+    },
+    {
+      "path": "docs/TUCKLET_V003_COMPATIBILITY_CHECKLIST.md",
+      "bytes": 8135,
+      "sha256": "1173BB27B6A538D6FD18D81C5A6D833D690F13581891396638B8B8D758F8F2BD"
+    },
+    {
+      "path": "docs/TUCKLET_V003_ROBLOX_INTEGRATION_REPORT.md",
+      "bytes": 16855,
+      "sha256": "02B63AC5F78023BB7987040A610D00289CFCC3D86A049DD10D9D3804106EDC7C"
+    },
+    {
+      "path": "docs/UI_UX_DESIGN.md",
+      "bytes": 6951,
+      "sha256": "FB1BCACA660C0D7797DF373A16155D337636648CC7C90E18AE77F90356BEFEB4"
+    },
+    {
+      "path": "docs/evidence/assignment0061h-ambiguity-comparison.json",
+      "bytes": 474,
+      "sha256": "9E486D7305524D69B0E00DB9F8C352EBDE0E375BC83F3A88FCFE2E2BE5A01321"
+    },
+    {
+      "path": "docs/evidence/assignment0061h-integrity.json",
+      "bytes": 6700,
+      "sha256": "7CD6E424716E4BAE76F9FBB2B63359338BD46C581CFA620829DDE178C05E65A1"
+    },
+    {
+      "path": "docs/evidence/assignment0061h-manifest.json",
+      "bytes": 786,
+      "sha256": "2AA5043156A0227DD87430E1F1F1ACC71BC351382DCE6D2B7D81CA644F15B81B"
+    },
+    {
+      "path": "docs/evidence/assignment0061h-run1-output.txt",
+      "bytes": 2544,
+      "sha256": "CCC298B8CEAF2A944B4AC76F666D93A7B9476FEA09B8A8D559A24168087B1D3A"
+    },
+    {
+      "path": "docs/evidence/assignment0061h-run1.json",
+      "bytes": 54580,
+      "sha256": "F82B89A3CE9CA3CD4C248B318059DACE2DB80E83C33E2655440A8A978EE0EDC4"
+    },
+    {
+      "path": "docs/evidence/assignment0061h-run2-output.txt",
+      "bytes": 2691,
+      "sha256": "75A2DD56DE81ADE2649C8C669D45976AC1FA13ACDDA53EBCCF76372231F97277"
+    },
+    {
+      "path": "docs/evidence/assignment0061h-run2.json",
+      "bytes": 67270,
+      "sha256": "A845DF7254EC8F49FA314B79A24910DCDD497C038F28CA6DB3D2440BC5AEC58E"
+    },
+    {
+      "path": "docs/evidence/assignment0061i-artifact-hashes.json",
+      "bytes": 3450,
+      "sha256": "050ED68398B7DEFFBF281D304E8033874283CC5A82701197F3D87355866FB095"
+    },
+    {
+      "path": "docs/evidence/assignment0061i-baseline.json",
+      "bytes": 14217,
+      "sha256": "07F90BCEF7890AF96011395F06F9DE4B4504F7DF5854292DBA5934A7066025E6"
+    },
+    {
+      "path": "docs/evidence/assignment0061i-case-results.txt",
+      "bytes": 6303,
+      "sha256": "C868F50197CDF53A48A475BDAB6506CDA8309A08B904CB84B2FFBE3F2F039961"
+    },
+    {
+      "path": "docs/evidence/assignment0061i-development-manifest.json",
+      "bytes": 1992,
+      "sha256": "199B514A2184820203A041F6422A99CFA8D9FCE523DB610A681DE53F0E791753"
+    },
+    {
+      "path": "docs/evidence/assignment0061i-development-run.json",
+      "bytes": 228595,
+      "sha256": "87027A916B1EF2D95A18492BE5A53E9C9F5FC3B5A02FE6CDBC790564C7BA2AB6"
+    },
+    {
+      "path": "docs/evidence/assignment0061i-final-manifest.json",
+      "bytes": 1992,
+      "sha256": "04C7B9C7207D8CF10B077B6BCF0FB07C935E29F7490220A6C8DBC8991A31A2C9"
+    },
+    {
+      "path": "docs/evidence/assignment0061i-final-output.json",
+      "bytes": 17800,
+      "sha256": "F27E6F7F5A1CDB5C5D85C2B8CDB92C20B5C6F5AAC01363A30463558FB22E2BD2"
+    },
+    {
+      "path": "docs/evidence/assignment0061i-final-run.json",
+      "bytes": 260754,
+      "sha256": "5BE3404498CFD5165DD2FDEF280EA283C33E9D4FD1CCFFB890B66315AA21B325"
+    },
+    {
+      "path": "docs/evidence/assignment0061i-historical21.json",
+      "bytes": 67270,
+      "sha256": "F6DBBF21BDF740BA33578EB92BCC4DA6AA40DB47E9F8267908DB1E968758CF6A"
+    },
+    {
+      "path": "docs/evidence/assignment0061i-integrity.json",
+      "bytes": 27430,
+      "sha256": "14B4491E6F55D9CE20BE1AED56D0BB1C9EC61EA5092118FD8C1162CE2B568021"
+    },
+    {
+      "path": "docs/evidence/assignment0061i-repeat-output.json",
+      "bytes": 17820,
+      "sha256": "3B64C5B18B027B934EABEC8F370F46892EBFACA115C0CC581766874F4CD7B8C0"
+    },
+    {
+      "path": "docs/evidence/assignment0061i-repeat-run.json",
+      "bytes": 260754,
+      "sha256": "1D183482C1BC4A5A7DACE557C1780E125A973BECE4651D4A9F8A81A01D551DEA"
+    },
+    {
+      "path": "docs/evidence/assignment0061j-artifact-hashes.json",
+      "bytes": 2323,
+      "sha256": "E0152D736FFD65E41F6640B1382D08BE34A05D0EB0AC96774E34F9CFFF56A33B"
+    },
+    {
+      "path": "docs/evidence/assignment0061j-baseline.json",
+      "bytes": 16930,
+      "sha256": "5F99FE908E447B0717B5CA79D3006C80BCFE2F3B2E5F6649998FB046DB8F3A67"
+    },
+    {
+      "path": "docs/evidence/assignment0061j-case-results.txt",
+      "bytes": 1125,
+      "sha256": "E01C9841D0D3456BF3D5CD566BE05F78418B288F82DC6BFEC46D22D91010065E"
+    },
+    {
+      "path": "docs/evidence/assignment0061j-integrity.json",
+      "bytes": 27652,
+      "sha256": "F01A29D889B574E0C2C4253005833608E0866F0C5896BEC080DC366733247DF3"
+    },
+    {
+      "path": "docs/evidence/assignment0061j-platform-references.json",
+      "bytes": 14703,
+      "sha256": "75C7F94D3B4B35EAF5B2D1B6EBD5536A7A8B046D67D4BE7B1D7C5E0EE26F0854"
+    },
+    {
+      "path": "docs/evidence/assignment0061j-repeat-output.json",
+      "bytes": 2778,
+      "sha256": "6C69A7F78EA4A4D34E317764827E4A0D1827A8422C5FFB8274AE5A415D2822FA"
+    },
+    {
+      "path": "docs/evidence/assignment0061j-review-output.json",
+      "bytes": 2397,
+      "sha256": "668A3BF9CED0426E537202FC971D07679CCC9F8A4A221C4391315163E349329E"
+    },
+    {
+      "path": "docs/evidence/assignment0061j-review-repeat.json",
+      "bytes": 17285,
+      "sha256": "53F9D27933942347F2D6A511B1CFA505B7E8272F88D5C9C46C9D30B015F6FFD3"
+    },
+    {
+      "path": "docs/evidence/assignment0061j-review-run.json",
+      "bytes": 17285,
+      "sha256": "88FB97AE3506B5CCAAD65E212CB9787B42B8EC3ED0D9A9F41702AAB21668EDA9"
+    },
+    {
+      "path": "docs/evidence/assignment0061j-test-manifest.json",
+      "bytes": 4205,
+      "sha256": "DD82568B9E52200B60C81F322AEB9A9E0702CF5EDC9B4863CBEDB71FFB49FA95"
+    },
+    {
+      "path": "docs/evidence/assignment007-baseline.json",
+      "bytes": 217066,
+      "sha256": "FCF7B250DDFD17777F981750EE677CCD73DF1CC53745A372AEAF7D25B900B9A1"
+    },
+    {
+      "path": "docs/evidence/assignment007-duplicates.json",
+      "bytes": 15723,
+      "sha256": "4A23EC0CBDF1EC6EBD45AC1FD2EE3898E0960E026AADA21E3A5DBAF707B2A94E"
+    },
+    {
+      "path": "docs/evidence/assignment007-git-audit.json",
+      "bytes": 1950,
+      "sha256": "E5BD59797A6D8C347FA2032DC4B8603C41016BE6A4A3F8FD9B6425CB565EAC76"
+    },
+    {
+      "path": "docs/evidence/assignment007-inventory.csv",
+      "bytes": 326985,
+      "sha256": "0FAD4007E2E82DA52543CBD24AD0E68E66311F9294C30CE96EEDA197A419DE9F"
+    },
+    {
+      "path": "docs/evidence/assignment007-places.csv",
+      "bytes": 35482,
+      "sha256": "91A5B55A02BAC42016CF77C1A37E1EC9B51ED253B52D665D1211DD6CDCAA03EC"
+    },
+    {
+      "path": "docs/evidence/assignment007-places.md",
+      "bytes": 14464,
+      "sha256": "188663394DB38A1463CCE8C9B6DDBA8FE37C9FB3B51D4A2F0FF0FAC91A6515AF"
+    },
+    {
+      "path": "docs/evidence/assignment007-process-audit.json",
+      "bytes": 1612,
+      "sha256": "9CD0622586F20590F7FC1AABC505F33B717D66A36B325514315A38E84994E5D9"
+    },
+    {
+      "path": "docs/evidence/assignment007-script-comparison.json",
+      "bytes": 9228,
+      "sha256": "ED4E8502881A39C0B9F7427039D4A71796F7C4DC71964E74F25D7CB7C634D051"
+    },
+    {
+      "path": "docs/evidence/assignment007-storage.json",
+      "bytes": 2753,
+      "sha256": "6CFE064A3FE89906FDDFD4C5487C8BFC09F49CF8AC5B2E31BF09982DAC5B3A99"
+    },
+    {
+      "path": "docs/evidence/assignment007-studio-audit.json",
+      "bytes": 911,
+      "sha256": "4D3C57DE46CE493670C7BE3790D3B2C555441490EF60C0E5EC9EC9AAB19FEF46"
+    },
+    {
+      "path": "docs/evidence/assignment007-studio-edit-captures.json",
+      "bytes": 114750,
+      "sha256": "CA8F281688715E05D79D9005C5E54609437E4C16FA9BE1EEC37595B835617F2B"
+    },
+    {
+      "path": "docs/evidence/assignment007-verification.json",
+      "bytes": 199968,
+      "sha256": "7EE8A654059F5C8B0FBA4CFA5C342921D6523510B487FF4ACF019D301AA0B70A"
+    },
+    {
+      "path": "docs/evidence/006/Dreamyard006Baseline.jpg",
+      "bytes": 238096,
+      "sha256": "A9DDF41C867DB2041430530BE52F2F67C6B293E568979C7ECE64486F26F5AD85"
+    },
+    {
+      "path": "references/screenshots/Dreamyard005/Approach.jpg",
+      "bytes": 296245,
+      "sha256": "D89452A970CFE4CAC867ADBCD3D1FF91B77B4E4A701D0F04FC33F473D80E01DF"
+    },
+    {
+      "path": "references/screenshots/Dreamyard005/Basin.jpg",
+      "bytes": 299961,
+      "sha256": "3EB78293D99788F16E635D165D7D8D803CEDC331F2EF67336E0EA3E4A5BF57BD"
+    },
+    {
+      "path": "references/screenshots/Dreamyard005/Courtyard.jpg",
+      "bytes": 277032,
+      "sha256": "8BFE360483A4D584596CFCC4B83ADD7138967F00791D75BFCD3C82A008B7FAAE"
+    },
+    {
+      "path": "references/screenshots/Dreamyard005/Inlay.jpg",
+      "bytes": 321470,
+      "sha256": "723AAC9918827F86993E320E05E66C96D86DDBF22329BAC02BEF4DF0A2F20E2C"
+    },
+    {
+      "path": "references/screenshots/Dreamyard005/Junction.jpg",
+      "bytes": 241877,
+      "sha256": "698E80E60C897911A9D3F8C18E1BA1C21C132277CC4465EDB42BC51A7A462056"
+    },
+    {
+      "path": "references/screenshots/Dreamyard005/Landmark.jpg",
+      "bytes": 291045,
+      "sha256": "467FB3BCA38E9F0B613677767B4092788091E778D72F626A3250E4124EFB9935"
+    },
+    {
+      "path": "references/screenshots/Dreamyard005/Layout.jpg",
+      "bytes": 283859,
+      "sha256": "AE09466BAAEECA21DA5DCFE556BA9965EFCCE1DD6B19B204E8D022283C9A57C8"
+    },
+    {
+      "path": "references/screenshots/Dreamyard005/Phone.jpg",
+      "bytes": 80890,
+      "sha256": "F4E31FB2272EEF33CEFE815F674E35B43EAFD0293D7E255E700D039A0D1600CA"
+    },
+    {
+      "path": "references/screenshots/Dreamyard005/PhoneHub.jpg",
+      "bytes": 78343,
+      "sha256": "9EABB7821F76982E28B15312382D715EDCB148B73297420726D79E7A4CFAF636"
+    },
+    {
+      "path": "references/screenshots/Dreamyard005/Seam.jpg",
+      "bytes": 245892,
+      "sha256": "6539D38A66EC1F7565981A115A24F77504B203E8B91EDAEB09D3059189BF08E3"
+    },
+    {
+      "path": "references/screenshots/Dreamyard005_1/Junction02.jpg",
+      "bytes": 230316,
+      "sha256": "5518BF21751EE9C2D73B09DE1178ACBB618B50CF12839281F51E1573CFC60400"
+    },
+    {
+      "path": "references/screenshots/Dreamyard005_1/Measurements.json",
+      "bytes": 13764,
+      "sha256": "BEB10AED008C04BAC83BE4AF5A6C07AB9AFF360C4F61B9453CECF57C2AD89EC5"
+    },
+    {
+      "path": "src/client/NightmareClient.client.lua",
+      "bytes": 9342,
+      "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+    },
+    {
+      "path": "src/server/CollectionService.lua",
+      "bytes": 15483,
+      "sha256": "1F968C91FA6E5F8832E268922F8E16AB6AFE81AE01025A9F5F61E1F0A770CD8B"
+    },
+    {
+      "path": "src/server/CreatureModel.lua",
+      "bytes": 1380,
+      "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+    },
+    {
+      "path": "src/server/DataStoreAdapter.lua",
+      "bytes": 3904,
+      "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+    },
+    {
+      "path": "src/server/MockPersistence.lua",
+      "bytes": 2684,
+      "sha256": "1C7C7A8DA69C97673499FB3AC8A497F6D043DB0565AD2850CE376D24932D2E0E"
+    },
+    {
+      "path": "src/server/NightmareServer.server.lua",
+      "bytes": 155,
+      "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+    },
+    {
+      "path": "src/server/ProfileService.lua",
+      "bytes": 9217,
+      "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+    },
+    {
+      "path": "src/server/StorageConfig.lua",
+      "bytes": 398,
+      "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+    },
+    {
+      "path": "src/shared/CreatureDefinitions.lua",
+      "bytes": 239,
+      "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+    },
+    {
+      "path": "src/shared/GameConfig.lua",
+      "bytes": 243,
+      "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+    },
+    {
+      "path": "tests/manual_multiplayer.md",
+      "bytes": 1459,
+      "sha256": "DF9677E1A150556BE6E0AB284FD75FB5A8742B9170D4F2B65EB197B2F4EF7CB3"
+    },
+    {
+      "path": "tests/persistence_smoke.server.lua",
+      "bytes": 3098,
+      "sha256": "0B58EAFC020F4A079D45366B3BDC52A5C5A7FC9EEFA78D84D9F4A4D225098B38"
+    },
+    {
+      "path": "tests/economy-harness/BarrierAdapter.lua",
+      "bytes": 4462,
+      "sha256": "8605F4AF7A50E6CFC00AA1D4819E17ECF2F6286B91E2CBE3115EA37EF9188B96"
+    },
+    {
+      "path": "tests/economy-harness/BuildHarness.ps1",
+      "bytes": 3706,
+      "sha256": "1BA7E265B6AAD936240421E3DFA1A8103E44C004EDEA8AFD3A28FD17D598F111"
+    },
+    {
+      "path": "tests/economy-harness/Fixture.lua",
+      "bytes": 3407,
+      "sha256": "BCD2B6C269F1D3AB3B3FF389AB181D4368D5D67CC32243C9B453492266E983D9"
+    },
+    {
+      "path": "tests/economy-harness/ProfileService_Test.lua",
+      "bytes": 12812,
+      "sha256": "20824C4CCF25680C3A8E6A421D4663D87D67C5C566B6F0B1A1B6981DB6DC8D1B"
+    },
+    {
+      "path": "tests/economy-harness/README.md",
+      "bytes": 5060,
+      "sha256": "8FD1FBD684A678669DE129A2DA1B5B8CA7511660FCA00DC1DFFEF35634B2087D"
+    },
+    {
+      "path": "tests/economy-harness/RunUnitTest.lua",
+      "bytes": 3877,
+      "sha256": "E99AA26FAAAA15D57C6346CC354E1B61C1E632F1EAEC16DED8D579D9D559783D"
+    },
+    {
+      "path": "tests/economy-readiness/BuildHarness.ps1",
+      "bytes": 5510,
+      "sha256": "F756EFD17C4BE4E2BACCDE6614C9333FAAA7662FC2E622A968C27826D041AC07"
+    },
+    {
+      "path": "tests/economy-readiness/FakeStore.lua",
+      "bytes": 1399,
+      "sha256": "6C78A7F4BB495DDCE06251056543B9AF48A559A665875081146E601F5341628F"
+    },
+    {
+      "path": "tests/economy-readiness/README.md",
+      "bytes": 3727,
+      "sha256": "FC59EFFD88C027F840032D807E473E829963C5A708E4207706D350B7D246127A"
+    },
+    {
+      "path": "tests/economy-readiness/Review_Test.lua",
+      "bytes": 5629,
+      "sha256": "DC6FE2C2E9D4BC64C654072B4DD226FEBEE3F8D614DB21E378AB277454B32A85"
+    },
+    {
+      "path": "tests/economy-recovery/BarrierAdapter.lua",
+      "bytes": 7366,
+      "sha256": "599286D961A0AFACFFAD445FDD100CF2D56B626ABD7D076AF2B136202F80FFD1"
+    },
+    {
+      "path": "tests/economy-recovery/BuildHarness.ps1",
+      "bytes": 3916,
+      "sha256": "7C02ECDC15A96209E2D15F846FE904FE324CC5CACE925CE83F0AAC1BCE56AF0A"
+    },
+    {
+      "path": "tests/economy-recovery/Fixture.lua",
+      "bytes": 3662,
+      "sha256": "FA2C73B1F03EF93A977A78D664B46B80D57548C36315D242B57E5375C0307A69"
+    },
+    {
+      "path": "tests/economy-recovery/ProfileService_Test.lua",
+      "bytes": 12666,
+      "sha256": "9A2D338F62FF74453218B49856D1B3995A808CB338CCC8E298181E0BDB9FD33E"
+    },
+    {
+      "path": "tests/economy-recovery/README.md",
+      "bytes": 5854,
+      "sha256": "2AB313948DE3451F9D5C93AC8355314840BEA068C072358B76ABD7C6DCE5EE22"
+    },
+    {
+      "path": "tests/economy-recovery/RunUnitTest.lua",
+      "bytes": 4842,
+      "sha256": "FA597D47164159C850B66EFF89DC91E12A2196944FE1C03D48BB1E54E26D2A9F"
+    },
+    {
+      "path": "tests/economy-recovery/TransactionRecovery_Test.lua",
+      "bytes": 19544,
+      "sha256": "8E222CB04393B3446499C2E2B1F6A4E78E4FDC957400FE1140935F1E96B4E911"
+    },
+    {
+      "path": "tests/tucklet-v003-import/NM001_Tucklet_v003.fbx",
+      "bytes": 379004,
+      "sha256": "4F9B5195281E3BECD6DA49B367D87E4EE41B2D050BE9D11C3BB8B652CAE057C9"
+    },
+    {
+      "path": "tests/tucklet-v003-import/NM001_Tucklet_v003.fbm/NM001_Tucklet_v003.png",
+      "bytes": 256218,
+      "sha256": "00532C37D387929EB47255DB7B34F48BEF5718C2BDD983E51B5096F99B4498E0"
+    },
+    {
+      "path": "tools/Export-ProjectInventory.ps1",
+      "bytes": 8212,
+      "sha256": "807AF9CB900A61953CADE4381738C47A887597A1AAF163F78C766FE98E4BC4C9"
+    },
+    {
+      "path": "tools/Measure-ProjectConsolidation.ps1",
+      "bytes": 4214,
+      "sha256": "4A5A6E8A1D2F0CFEBDBEC3AA12DB51CDCA366376D3B2C539CA297EA68D78D910"
+    },
+    {
+      "path": "tools/Test-ProjectConsolidation.ps1",
+      "bytes": 6298,
+      "sha256": "F6008B02BC6933896497E5761AA1F0D7C4A0D329A2F92A756DC0A9D85D249542"
+    }
+  ],
+  "workspaceBytes": 192637079.0,
+  "gitBytes": 76056.0,
+  "status": [
+    " M AGENTS.md",
+    " M README.md",
+    " M docs/DECISION_LOG.md",
+    " M docs/DEVELOPMENT_ROADMAP.md",
+    " M docs/GAMEPLAY_SYSTEMS.md",
+    " M docs/PROTOTYPE_001_SPECIFICATION.md",
+    " M docs/TECHNICAL_ARCHITECTURE.md",
+    " D src/client/.gitkeep",
+    " D src/server/.gitkeep",
+    " D src/shared/.gitkeep",
+    "?? .gitignore",
+    "?? Assignment006-Isolated/Recovery0061I/INVARIANTS.md",
+    "?? Assignment006-Isolated/Recovery0061I/src/server/ProfileService.lua",
+    "?? Assignment006-Isolated/default.project.json",
+    "?? Assignment006-Isolated/evidence/EggLocal.png",
+    "?? Assignment006-Isolated/evidence/FreshEdit.jpg",
+    "?? Assignment006-Isolated/evidence/FullEditRestored.jpg",
+    "?? Assignment006-Isolated/evidence/FullMapEgg.jpg",
+    "?? Assignment006-Isolated/evidence/FullMapHatched.jpg",
+    "?? Assignment006-Isolated/evidence/FullMapTucklet.jpg",
+    "?? Assignment006-Isolated/evidence/FullPedestal.jpg",
+    "?? Assignment006-Isolated/evidence/Hatched.jpg",
+    "?? Assignment006-Isolated/evidence/LocalFront.jpg",
+    "?? Assignment006-Isolated/evidence/Pedestal1.jpg",
+    "?? Assignment006-Isolated/evidence/PlayCheck.json",
+    "?? Assignment006-Isolated/evidence/StarterEgg.jpg",
+    "?? Assignment006-Isolated/evidence/TuckletLocal.png",
+    "?? Assignment006-Isolated/evidence/TuckletPlay.jpg",
+    "?? Assignment006-Isolated/evidence/UnifiedPlayCheck.json",
+    "?? Assignment006-Isolated/src/client/NightmareClient.client.lua",
+    "?? Assignment006-Isolated/src/server/CollectionService.lua",
+    "?? Assignment006-Isolated/src/server/CreatureModel.lua",
+    "?? Assignment006-Isolated/src/server/DataStoreAdapter.lua",
+    "?? Assignment006-Isolated/src/server/MockPersistence.lua",
+    "?? Assignment006-Isolated/src/server/NightmareServer.server.lua",
+    "?? Assignment006-Isolated/src/server/ProfileService.lua",
+    "?? Assignment006-Isolated/src/server/StorageConfig.lua",
+    "?? Assignment006-Isolated/src/shared/CreatureDefinitions.lua",
+    "?? Assignment006-Isolated/src/shared/GameConfig.lua",
+    "?? Assignment006_2/Dreamyard-006_2-QA.rbxl",
+    "?? Assignment006_2/evidence/006_2R/01-OwnerPlay-Before.jpg",
+    "?? Assignment006_2/evidence/01-Spawn.jpg",
+    "?? Assignment006_2/evidence/02-Before.jpg",
+    "?? Assignment006_2/evidence/03-Egg.jpg",
+    "?? Assignment006_2/evidence/04-Hatched.jpg",
+    "?? Assignment006_2/evidence/05-Tucklet.jpg",
+    "?? Forgotten-Dreamyard-005-Isolated.rbxl",
+    "?? Forgotten-Dreamyard-005.1-Collision.rbxl",
+    "?? Forgotten-Dreamyard-006-Egg-Tucklet-Integration.rbxl",
+    "?? Forgotten-Dreamyard-006-UNIFIED-FULLMAP.rbxl",
+    "?? Place1.rbxl",
+    "?? STEAL-A-NIGHTMARE-Prototype-001.rbxl",
+    "?? STEAL-A-NIGHTMARE-Prototype-002.1-Backup.rbxl",
+    "?? STEAL-A-NIGHTMARE-Prototype-003.1.rbxl",
+    "?? STEAL-A-NIGHTMARE-Prototype-003.1A.rbxl",
+    "?? STEAL-A-NIGHTMARE-Tucklet-v003-LocalImport-Test.rbxl",
+    "?? STEAL-A-NIGHTMARE-Tucklet-v003-Test.rbxl",
+    "?? assets/eggs/Nightmare_Egg_v001/Detail.png",
+    "?? assets/eggs/Nightmare_Egg_v001/FirstPass/Detail.png",
+    "?? assets/eggs/Nightmare_Egg_v001/FirstPass/Front.png",
+    "?? assets/eggs/Nightmare_Egg_v001/FirstPass/Icon48.png",
+    "?? assets/eggs/Nightmare_Egg_v001/FirstPass/Nightmare_Egg_v001.blend",
+    "?? assets/eggs/Nightmare_Egg_v001/FirstPass/Nightmare_Egg_v001.fbx",
+    "?? assets/eggs/Nightmare_Egg_v001/FirstPass/Nightmare_Egg_v001.py",
+    "?? assets/eggs/Nightmare_Egg_v001/FirstPass/Nightmare_Egg_v001_Cotton.png",
+    "?? assets/eggs/Nightmare_Egg_v001/FirstPass/Presentation.png",
+    "?? assets/eggs/Nightmare_Egg_v001/FirstPass/Quarter.png",
+    "?? assets/eggs/Nightmare_Egg_v001/FirstPass/Side.png",
+    "?? assets/eggs/Nightmare_Egg_v001/FirstPass/Verification.json",
+    "?? assets/eggs/Nightmare_Egg_v001/FirstPass/sidecar.png",
+    "?? assets/eggs/Nightmare_Egg_v001/Front.png",
+    "?? assets/eggs/Nightmare_Egg_v001/Icon48.png",
+    "?? assets/eggs/Nightmare_Egg_v001/Nightmare_Egg_v001_Cotton.png",
+    "?? assets/eggs/Nightmare_Egg_v001/Presentation.png",
+    "?? assets/eggs/Nightmare_Egg_v001/Quarter.png",
+    "?? assets/eggs/Nightmare_Egg_v001/Side.png",
+    "?? assets/eggs/Nightmare_Egg_v001/Verification.json",
+    "?? assets/monsters/NM001_Tucklet_v001/NM001_Tucklet_v001.png",
+    "?? assets/monsters/NM001_Tucklet_v002/NM001_Tucklet_v002.png",
+    "?? assets/monsters/NM001_Tucklet_v003/Front.png",
+    "?? assets/monsters/NM001_Tucklet_v003/NM001_Tucklet_v003.png",
+    "?? assets/monsters/NM001_Tucklet_v003/Portrait.png",
+    "?? assets/monsters/NM001_Tucklet_v003/Viewport.png",
+    "?? backups/assignment007-20261229/Economy-0061-Isolated.rbxl",
+    "?? backups/assignment007-20261229/Economy-0061-Isolated_AutoRecovery_0.rbxl",
+    "?? backups/assignment007-20261229/README.md",
+    "?? backups/assignment007-20261229/preservation-manifest.json",
+    "?? blender/environment/Forgotten_Dreamyard/Audit.json",
+    "?? blender/environment/Forgotten_Dreamyard/Build.py",
+    "?? blender/environment/Forgotten_Dreamyard/Deliver.py",
+    "?? blender/environment/Forgotten_Dreamyard/Forgotten_Dreamyard.blend",
+    "?? blender/environment/Forgotten_Dreamyard/Forgotten_Dreamyard_Review.blend",
+    "?? blender/environment/Forgotten_Dreamyard/Inventory.json",
+    "?? blender/environment/Forgotten_Dreamyard/Render.py",
+    "?? blender/environment/Forgotten_Dreamyard/Review.py",
+    "?? blender/environment/Forgotten_Dreamyard/assets/architecture/AbbeyWall.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/architecture/BrokenArch.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/architecture/Pillar.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/architecture/Rubble.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/architecture/SanctuaryGate.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/decorations/Birdbath.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/decorations/Chain.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/decorations/Lamplighter.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/decorations/Pendant.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/decorations/Shard.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/decorations/Sign.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/decorations/Watcher.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/landmarks/Elder.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/landmarks/Inlay.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/landmarks/Skywell.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/plots/Seal01.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/plots/Seal02.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/plots/Seal03.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/plots/Seal04.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/plots/Seal05.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/plots/Seal06.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/plots/Terrace.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/terrain/Bank.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/terrain/Court.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/terrain/Curb.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/terrain/Moss.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/terrain/Scree.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/terrain/Underlay.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/terrain/Walk26.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/terrain/WalkShort.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/vegetation/Caps.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/vegetation/DreamBloom.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/vegetation/Fern.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/vegetation/Grove.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/vegetation/Hedge.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/vegetation/Root.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/vegetation/Sedge.blend",
+    "?? blender/environment/Forgotten_Dreamyard/assets/vegetation/Snag.blend",
+    "?? blender/environment/Forgotten_Dreamyard/exports/architecture/AbbeyWall.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/architecture/BrokenArch.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/architecture/Pillar.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/architecture/Rubble.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/architecture/SanctuaryGate.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/decorations/Birdbath.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/decorations/Chain.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/decorations/Lamplighter.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/decorations/Pendant.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/decorations/Shard.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/decorations/Sign.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/decorations/Watcher.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/landmarks/Elder.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/landmarks/Inlay.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/landmarks/Skywell.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/plots/Seal01.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/plots/Seal02.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/plots/Seal03.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/plots/Seal04.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/plots/Seal05.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/plots/Seal06.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/plots/Terrace.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/terrain/Bank.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/terrain/Court.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/terrain/Curb.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/terrain/Moss.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/terrain/Scree.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/terrain/Underlay.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/terrain/Walk26.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/terrain/WalkShort.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/vegetation/Caps.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/vegetation/DreamBloom.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/vegetation/Fern.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/vegetation/Grove.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/vegetation/Hedge.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/vegetation/Root.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/vegetation/Sedge.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/exports/vegetation/Snag.fbx",
+    "?? blender/environment/Forgotten_Dreamyard/previews/AbbeyWall_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Bank_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Birdbath_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/BrokenArch_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Caps_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Chain_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Court_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Curb_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/DetailSheet.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Details.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/DreamBloom_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Elder_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Fern_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Arch.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Details.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Elder.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/FinalAudit/FBX.json",
+    "?? blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Garden.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Grove.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Overview.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Plaza.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Plot.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Ruins.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Scene.json",
+    "?? blender/environment/Forgotten_Dreamyard/previews/FinalAudit/Twilight.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Gate.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Grove_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Hedge_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Inlay_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Lamplighter_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Moss_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Overview.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Pendant_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Pillar_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Player.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Root_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Route.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Rubble_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/SanctuaryGate_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Scree_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Seal01_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Seal02_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Seal03_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Seal04_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Seal05_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Seal06_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Sedge_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Shard_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Sign_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Skywell.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Skywell_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Snag_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Terrace_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Territory.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/ThirdPerson.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Twilight.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Underlay_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Walk26_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/WalkShort_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/previews/Watcher_asset.png",
+    "?? blender/environment/Forgotten_Dreamyard/textures/Garden.png",
+    "?? blender/environment/Forgotten_Dreamyard/textures/Roughness.png",
+    "?? blender/exports/NM001_Tucklet_v003.fbx",
+    "?? blender/exports/Nightmare_Egg_v001.fbm/Nightmare_Egg_v001_Cotton.png",
+    "?? blender/exports/Nightmare_Egg_v001.fbx",
+    "?? blender/models/NM001_Tucklet_v003.blend",
+    "?? blender/models/Nightmare_Egg_v001.blend",
+    "?? blender/models/Tucklet.blend",
+    "?? blender/scripts/NM001_Tucklet_v001.py",
+    "?? blender/scripts/NM001_Tucklet_v002.py",
+    "?? blender/scripts/NM001_Tucklet_v003.py",
+    "?? blender/scripts/Nightmare_Egg_v001.py",
+    "?? docs/ASSET_PRODUCTION_LOG.md",
+    "?? docs/ASSIGNMENT_006_1R_FINAL_COMPLETION.md",
+    "?? docs/ASSIGNMENT_006_1R_HARNESS_INVESTIGATION.md",
+    "?? docs/ASSIGNMENT_006_1R_I_TRANSACTION_RECOVERY.md",
+    "?? docs/ASSIGNMENT_006_1R_J_INTEGRATION_READINESS.md",
+    "?? docs/ASSIGNMENT_006_1R_REFUND_REPAIR.md",
+    "?? docs/ASSIGNMENT_006_1_ECONOMY_AUDIT.md",
+    "?? docs/ASSIGNMENT_006_2R_ASSET_INTEGRATION_REPORT.md",
+    "?? docs/ASSIGNMENT_006_2_VISUAL_QA_REPORT.md",
+    "?? docs/ASSIGNMENT_006_EGG_TUCKLET_INTEGRATION_REPORT.md",
+    "?? docs/ASSIGNMENT_007_PROJECT_CONSOLIDATION_REPORT.md",
+    "?? docs/EGG_ASSET_INTEGRATION_REPORT.md",
+    "?? docs/FORGOTTEN_DREAMYARD_005_1_COLLISION_REPORT.md",
+    "?? docs/FORGOTTEN_DREAMYARD_005_2_PERFORMANCE_AUDIT.md",
+    "?? docs/FORGOTTEN_DREAMYARD_PRODUCTION_REPORT.md",
+    "?? docs/FORGOTTEN_DREAMYARD_ROBLOX_INTEGRATION_REPORT.md",
+    "?? docs/MILESTONE_003_1A_VALIDATION_REPORT.md",
+    "?? docs/MILESTONE_003_2_IMPLEMENTATION_PLAN.md",
+    "?? docs/NIGHTMARE_EGG_ASSET_SPECIFICATION.md",
+    "?? docs/NIGHTMARE_EGG_V001_ROBLOX_INTEGRATION_REPORT.md",
+    "?? docs/TUCKLET_V003_COMPATIBILITY_CHECKLIST.md",
+    "?? docs/TUCKLET_V003_ROBLOX_INTEGRATION_REPORT.md",
+    "?? docs/evidence/006/Dreamyard006Baseline.jpg",
+    "?? docs/evidence/assignment0061h-ambiguity-comparison.json",
+    "?? docs/evidence/assignment0061h-integrity.json",
+    "?? docs/evidence/assignment0061h-manifest.json",
+    "?? docs/evidence/assignment0061h-run1-output.txt",
+    "?? docs/evidence/assignment0061h-run1.json",
+    "?? docs/evidence/assignment0061h-run2-output.txt",
+    "?? docs/evidence/assignment0061h-run2.json",
+    "?? docs/evidence/assignment0061i-artifact-hashes.json",
+    "?? docs/evidence/assignment0061i-baseline.json",
+    "?? docs/evidence/assignment0061i-case-results.txt",
+    "?? docs/evidence/assignment0061i-development-manifest.json",
+    "?? docs/evidence/assignment0061i-development-run.json",
+    "?? docs/evidence/assignment0061i-final-manifest.json",
+    "?? docs/evidence/assignment0061i-final-output.json",
+    "?? docs/evidence/assignment0061i-final-run.json",
+    "?? docs/evidence/assignment0061i-historical21.json",
+    "?? docs/evidence/assignment0061i-integrity.json",
+    "?? docs/evidence/assignment0061i-repeat-output.json",
+    "?? docs/evidence/assignment0061i-repeat-run.json",
+    "?? docs/evidence/assignment0061j-artifact-hashes.json",
+    "?? docs/evidence/assignment0061j-baseline.json",
+    "?? docs/evidence/assignment0061j-case-results.txt",
+    "?? docs/evidence/assignment0061j-integrity.json",
+    "?? docs/evidence/assignment0061j-platform-references.json",
+    "?? docs/evidence/assignment0061j-repeat-output.json",
+    "?? docs/evidence/assignment0061j-review-output.json",
+    "?? docs/evidence/assignment0061j-review-repeat.json",
+    "?? docs/evidence/assignment0061j-review-run.json",
+    "?? docs/evidence/assignment0061j-test-manifest.json",
+    "?? docs/evidence/assignment007-baseline.json",
+    "?? docs/evidence/assignment007-duplicates.json",
+    "?? docs/evidence/assignment007-git-audit.json",
+    "?? docs/evidence/assignment007-inventory.csv",
+    "?? docs/evidence/assignment007-places.csv",
+    "?? docs/evidence/assignment007-places.md",
+    "?? docs/evidence/assignment007-process-audit.json",
+    "?? docs/evidence/assignment007-script-comparison.json",
+    "?? docs/evidence/assignment007-storage.json",
+    "?? docs/evidence/assignment007-studio-audit.json",
+    "?? docs/evidence/assignment007-studio-edit-captures.json",
+    "?? docs/evidence/assignment007-verification.json",
+    "?? references/screenshots/Dreamyard005/Approach.jpg",
+    "?? references/screenshots/Dreamyard005/Basin.jpg",
+    "?? references/screenshots/Dreamyard005/Courtyard.jpg",
+    "?? references/screenshots/Dreamyard005/Inlay.jpg",
+    "?? references/screenshots/Dreamyard005/Junction.jpg",
+    "?? references/screenshots/Dreamyard005/Landmark.jpg",
+    "?? references/screenshots/Dreamyard005/Layout.jpg",
+    "?? references/screenshots/Dreamyard005/Phone.jpg",
+    "?? references/screenshots/Dreamyard005/PhoneHub.jpg",
+    "?? references/screenshots/Dreamyard005/Seam.jpg",
+    "?? references/screenshots/Dreamyard005_1/Junction02.jpg",
+    "?? references/screenshots/Dreamyard005_1/Measurements.json",
+    "?? src/client/NightmareClient.client.lua",
+    "?? src/server/CollectionService.lua",
+    "?? src/server/CreatureModel.lua",
+    "?? src/server/DataStoreAdapter.lua",
+    "?? src/server/MockPersistence.lua",
+    "?? src/server/NightmareServer.server.lua",
+    "?? src/server/ProfileService.lua",
+    "?? src/server/StorageConfig.lua",
+    "?? src/shared/CreatureDefinitions.lua",
+    "?? src/shared/GameConfig.lua",
+    "?? tests/economy-harness/BarrierAdapter.lua",
+    "?? tests/economy-harness/BuildHarness.ps1",
+    "?? tests/economy-harness/Fixture.lua",
+    "?? tests/economy-harness/ProfileService_Test.lua",
+    "?? tests/economy-harness/README.md",
+    "?? tests/economy-harness/RunUnitTest.lua",
+    "?? tests/economy-readiness/BuildHarness.ps1",
+    "?? tests/economy-readiness/FakeStore.lua",
+    "?? tests/economy-readiness/README.md",
+    "?? tests/economy-readiness/Review_Test.lua",
+    "?? tests/economy-recovery/BarrierAdapter.lua",
+    "?? tests/economy-recovery/BuildHarness.ps1",
+    "?? tests/economy-recovery/Fixture.lua",
+    "?? tests/economy-recovery/ProfileService_Test.lua",
+    "?? tests/economy-recovery/README.md",
+    "?? tests/economy-recovery/RunUnitTest.lua",
+    "?? tests/economy-recovery/TransactionRecovery_Test.lua",
+    "?? tests/manual_multiplayer.md",
+    "?? tests/persistence_smoke.server.lua",
+    "?? tests/tucklet-v003-import/NM001_Tucklet_v003.fbm/NM001_Tucklet_v003.png",
+    "?? tests/tucklet-v003-import/NM001_Tucklet_v003.fbx",
+    "?? tools/Export-ProjectInventory.ps1",
+    "?? tools/Measure-ProjectConsolidation.ps1",
+    "?? tools/Test-ProjectConsolidation.ps1"
+  ]
+}

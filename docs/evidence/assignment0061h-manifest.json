@@ -1,0 +1,18 @@
+{
+  "subjectFiles": [
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Assignment006-Isolated\\src\\server\\ProfileService.lua",
+      "sha256": "DE6D61FA3A9AE5FC25FB4C5B6B8C0488960BDEFE3EA477B79DBEBA967E333076"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\src\\server\\ProfileService.lua",
+      "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Assignment006-Isolated\\src\\server\\MockPersistence.lua",
+      "sha256": "895CEE3B4C0609B3FEBB4E9E950CE9580CCE20B26FCCDEA2AAF910C037C79709"
+    }
+  ],
+  "output": "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061H-d8faa6fdba124ad79adfc3af507c77f3",
+  "builtAt": "2026-12-29T14:21:38.3917950+08:00"
+}

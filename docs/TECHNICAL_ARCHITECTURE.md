@@ -1,6 +1,6 @@
 # Technical architecture
 
-**Revision 0.2 · Local [Rojo configuration](../default.project.json) prepared. No live sync, game code or API changes.**
+**Revision 0.7 · Milestone 003.2 persistence source review. Mock adapter is active. Multi-client and durable persistence remain unverified.**
 
 ## Platform evidence
 
@@ -31,6 +31,10 @@ The local project maps only the three folders below and preserves unknown instan
 
 Propose a dedicated ReplicatedStorage folder for remotes, ServerStorage for private templates and Workspace for authored room anchors and runtime displays. Keep authored map objects, asset imports and Studio settings outside the initial Rojo mount roots. Review mappings in a test copy before the first sync. Shared modules and replicated attributes are visible to clients. Keep private state and all economic writes server-side.
 
+### Milestone 002 live Workspace graybox
+
+The inspected Edit-session hierarchy is documented in the [Prototype 001 specification](PROTOTYPE_001_SPECIFICATION.md). It is rooted at Workspace.SAN_Prototype001_GrayboxCourtyard and contains three folders for the central market and spawn, six radial pathways, and six plots. The plot ring radius is 78 studs. Each base platform is 56 × 40 × 2 studs, each path is 14 × 36 studs, the courtyard is 70 × 70, the market footprint is 40 × 40, and the safe-zone marker is 30 × 30. Each plot has three pedestal-position markers and space for a future upgrade. No stands, return mats, gameplay scripts or runtime interactions were added. The existing SpawnLocation was moved to the safe zone. Baseplate geometry and the three Rojo-owned service folders were preserved. The graybox is not mapped by Rojo. It exists in the current unpublished Studio session and has not been saved to a local place file.
+
 ## Responsibilities and dependencies
 
 | Owner | Sole responsibility | Collaborators |
@@ -48,7 +52,7 @@ Propose a dedicated ReplicatedStorage folder for remotes, ServerStorage for priv
 | DisplayService | Rebuild public stand, carrier and alarm descriptions from authoritative state | No inventory writes |
 | Network gateway | Request decoding, quotas, routing, scoped replies and snapshots | Calls service operations through a narrow interface |
 
-These are logical boundaries. For 001, group closely related rules in small modules, omit ProgressionService and avoid a framework or a script per stand. Keep the transfer coordinator separately testable. Disable Store for the starter, Release for everyone and Upgrade for everyone in 001. Initialize storage and catalogs first, then dependent services, then expose the gateway. Let one coordinator own each operation. Domain modules compute changes inside the coordinator's transaction. Publish effects only after the state change succeeds. Keep callbacks from invoking each other recursively.
+These are logical boundaries. The Milestone 003 local slice currently implements `CollectionService`, `CreatureModel`, `MockPersistence`, shared `GameConfig` and `CreatureDefinitions`, plus `NightmareClient`. `CollectionService` stores live profiles in server tables and is the only current persistence caller. `MockPersistence` clones records in a module-local table keyed by numeric user ID, returns a missing-record signal and exposes Studio-only test controls. It resets when the server process ends. It is unsuitable for durable rejoin acceptance. The [Milestone 003.2 plan](MILESTONE_003_2_IMPLEMENTATION_PLAN.md) proposes a ProfileService boundary, conditional leases, per-profile ordered writes, migration, idempotency receipts and an isolated DataStore adapter. No DataStore adapter or calls have been implemented. No approved isolated cloud test target is in scope. Store, upgrades, raids and transfers remain disabled.
 
 ## Network contract
 
@@ -89,6 +93,8 @@ Use RemoteEvents for commands and separate results, plus a versioned state strea
 
 ## Profile lifecycle and recovery
 
+The detailed proposed durable-persistence schema, current mutation inventory, failure semantics, fixture isolation and acceptance gates are in the [Milestone 003.2 implementation plan](MILESTONE_003_2_IMPLEMENTATION_PLAN.md). The following lifecycle and transfer sections remain architectural proposals. They are not evidence of an implementation or approval to access DataStoreService.
+
 Propose one versioned record per numeric user ID under a fixed key such as `User_12345`. Preserve associated user IDs on writes. Agree on deletion and retention procedures before production. Keep diagnostic logs free of personal text.
 
 | Persistent group | Fields and invariants |
@@ -110,3 +116,17 @@ Propose one versioned record per numeric user ID under a fixed key such as `User
 ## Scale and observability
 
 At the proposed cap, six rooms have 18 pedestal positions and up to three concurrent disjoint raids. Move the representation between stand and carrier. Avoid extra moving physics rigs. Recompute rates on change, drive expiries from a shared scheduler, interpolate counters locally and send corrections on meaningful changes. Limit distant effects and idle animation. Record aggregate service latency, queue depth, save outcomes, rejection reasons, frame time, memory and network traffic during tests. See the [roadmap](DEVELOPMENT_ROADMAP.md) for acceptance gates.
+
+## Milestone 003.1 validation record
+
+The slot-1 guard regression was corrected in Milestone 003.1. For 003.1A, `CollectionService` gained Studio-guarded fixture/profile hooks and `MockPersistence` gained Studio failure injection. The methods are server-only and are not exposed through `NightmareRemotes`. One fixture ID and owner were observed, with no coin change. A reset test profile verified the 100-coin initial balance, one 100-coin hatch, duplicate rejection, invalid creature ID rejection and bound starter placement. The two-client and full ordinary placement/removal matrix remain unexecuted. See the [003.1A validation report](MILESTONE_003_1A_VALIDATION_REPORT.md).
+
+The shared income loop is one scheduler, not a loop per creature. It iterates loaded player profiles once per second and calls the adapter per active player. PlayerAdded and PlayerRemoving use service-level connections. No per-player event connections are created. Character respawns are not handled specially. Plot teardown clears three possible displays and owner attributes. Same-server reconnect with module-memory state was not tested. Test-only fixture cleanup exists as a server-module hook and test profiles must be restored before ending a run.
+
+## Milestone 003.2 status
+
+Planning only. Persistence remains the session-memory `MockPersistence` adapter. DataStoreService is unused. Durable schema migration, leases, retries, ambiguous-result reconciliation, shutdown draining, and restart/multiplayer persistence tests are not implemented or accepted. The implementation plan identifies the current one-second income write cadence and hatch idempotency as required redesigns before durable persistence.
+
+## Workspace graybox as built · Milestone 002.1
+
+The live courtyard is under Workspace.SAN_Prototype001_GrayboxCourtyard, outside Rojo-managed paths. It contains six radial routes, six plot folders, 18 pedestal markers, six centered 20-stud entrance openings and a central market/spawn zone. The root Baseplate is preserved. Route widths are 14 studs, with lengths 26 studs for plots 01 and 04 and approximately 20.59 studs for the remaining plots. Sign parts are positioned off the route centerlines. The Milestone 002.1 snapshot is `STEAL-A-NIGHTMARE-Prototype-001.rbxl`. The current Studio place with Milestone 003 scripts is `Place1.rbxl`.

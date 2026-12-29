@@ -1,0 +1,23 @@
+# Studio lifecycle files, keep the actual place and all recovery snapshots eligible.
+*.rbxl.lock
+*.rbxlx.lock
+
+# Reproducible interpreter caches and desktop metadata.
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+
+# Assignment 008+ disposable output only. Preserve useful evidence before cleanup.
+/scratch/
+/logs/
+
+# Credentials and local-only environment configuration must never be published.
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+/local/

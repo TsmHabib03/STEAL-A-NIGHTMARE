@@ -1,0 +1,5280 @@
+[
+  {
+    "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Forgotten-Dreamyard-005-Isolated.rbxl",
+    "bytes": 2690273,
+    "sha256": "0E9A79686BBF26C69C10019F5327A8F513EEE0E04CD1118B09818E40999DFD4D",
+    "classification": "Historical milestone",
+    "purpose": "Environment integration snapshot or reopen/check evidence",
+    "instances": 2278,
+    "scripts": 1,
+    "meshParts": 715,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 58,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "MeshPart": 715,
+      "Model": 640,
+      "ModuleScript": 1,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "Part": 79,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "PointLight": 12,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 46,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceAppearance": 625,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ServerStorage.DreamyardReview",
+        "sha256": "401CB7CA2F9C6D2D637CF5A7E575E7628EF1DED51CC0B0BCF8054B410CE6ADEE"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Forgotten-Dreamyard-005.1-Collision.rbxl",
+    "bytes": 2690654,
+    "sha256": "7B9782AF4EDC4A8420FAA95EF001741A158847AA8CCD9055ECDCC71BCD11159E",
+    "classification": "Historical milestone",
+    "purpose": "Collision snapshot or performance/import audit recovery material",
+    "instances": 2283,
+    "scripts": 1,
+    "meshParts": 715,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 59,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "MeshPart": 715,
+      "Model": 640,
+      "ModuleScript": 1,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "Part": 83,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "PointLight": 12,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 46,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceAppearance": 625,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ServerStorage.DreamyardReview",
+        "sha256": "401CB7CA2F9C6D2D637CF5A7E575E7628EF1DED51CC0B0BCF8054B410CE6ADEE"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Forgotten-Dreamyard-006-Egg-Tucklet-Integration.rbxl",
+    "bytes": 2731614,
+    "sha256": "7D9D1F1FE7ABECC092BADE90F571C53FA16CC3CE33DEB5F0C99BDF19895E9E25",
+    "classification": "Historical milestone",
+    "purpose": "Asset integration snapshot, composition or merge verification material",
+    "instances": 2916,
+    "scripts": 11,
+    "meshParts": 717,
+    "classes": {
+      "AnimationController": 1,
+      "AnimationFromVideoCreatorService": 1,
+      "Animator": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "Bone": 5,
+      "BubbleChatConfiguration": 1,
+      "CFrameValue": 21,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 64,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Keyframe": 97,
+      "KeyframeSequence": 1,
+      "Lighting": 1,
+      "LocalScript": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "MeshPart": 717,
+      "Model": 643,
+      "ModuleScript": 9,
+      "NonReplicatedCSGDictionaryService": 1,
+      "ObjectValue": 2,
+      "Packages": 1,
+      "Part": 83,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "PointLight": 12,
+      "Pose": 485,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "Script": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 46,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceAppearance": 625,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "A6AEBA550D524B9C59488065085B1FE8F31BCB3E1110603E00654964ED5740A9"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "7F43CB394F40330C0699A064C1B04C19CC9C507B0E13A66E08EAA203BFF32B70"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "895CEE3B4C0609B3FEBB4E9E950CE9580CCE20B26FCCDEA2AAF910C037C79709"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "DE6D61FA3A9AE5FC25FB4C5B6B8C0488960BDEFE3EA477B79DBEBA967E333076"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "ServerStorage.DreamyardReview",
+        "sha256": "401CB7CA2F9C6D2D637CF5A7E575E7628EF1DED51CC0B0BCF8054B410CE6ADEE"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "07C91DDC09EC31ECA3E1EB9A75E2F4F45EF7496086AC1A9578280C2E70D0A10A"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Forgotten-Dreamyard-006-UNIFIED-FULLMAP.rbxl",
+    "bytes": 2731800,
+    "sha256": "2583EBB5E967A75D8877EC19FC21B7D3DB8AF365549B18C866626A205524918B",
+    "classification": "Authoritative",
+    "purpose": "Authoritative playable baseline named in Assignment 007",
+    "instances": 2918,
+    "scripts": 13,
+    "meshParts": 717,
+    "classes": {
+      "AnimationController": 1,
+      "AnimationFromVideoCreatorService": 1,
+      "Animator": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "Bone": 5,
+      "BubbleChatConfiguration": 1,
+      "CFrameValue": 21,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 64,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Keyframe": 97,
+      "KeyframeSequence": 1,
+      "Lighting": 1,
+      "LocalScript": 2,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "MeshPart": 717,
+      "Model": 643,
+      "ModuleScript": 9,
+      "NonReplicatedCSGDictionaryService": 1,
+      "ObjectValue": 2,
+      "Packages": 1,
+      "Part": 83,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "PointLight": 12,
+      "Pose": 485,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "Script": 2,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 46,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceAppearance": 625,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.DreamyardLocalArt",
+        "sha256": "9DB9086B0E6BEA823F7BFCCF8D85D860D1A8A41B5C37C63BF0A6BB9926C9A5EE"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "A6AEBA550D524B9C59488065085B1FE8F31BCB3E1110603E00654964ED5740A9"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "7F43CB394F40330C0699A064C1B04C19CC9C507B0E13A66E08EAA203BFF32B70"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "895CEE3B4C0609B3FEBB4E9E950CE9580CCE20B26FCCDEA2AAF910C037C79709"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "DE6D61FA3A9AE5FC25FB4C5B6B8C0488960BDEFE3EA477B79DBEBA967E333076"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "ServerStorage.DreamyardReview",
+        "sha256": "FFE8B0BFE3641003A3B5791D18A4F3B526A1BD5E5BD47E7FA99410E1E3FFE81F"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.DreamyardLocalArt",
+        "sha256": "405D93725727FA5CA5775392469EE063952CB8AA1882283D86746B68D5673BCA"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "07C91DDC09EC31ECA3E1EB9A75E2F4F45EF7496086AC1A9578280C2E70D0A10A"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Place1.rbxl",
+    "bytes": 112391,
+    "sha256": "5B9D2D28990BEC878B8A49F15EF944C23EECB78B3CC0E5095CD3F688701E9845",
+    "classification": "Historical milestone",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 211,
+    "scripts": 10,
+    "meshParts": 0,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 19,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalScript": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "ModuleScript": 8,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "Part": 79,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "Script": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 1,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "C9A7D1390AEEBFDEACA6FE5B70C8090BBB22AF183045D6344C52D163C2B50576"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "1C7C7A8DA69C97673499FB3AC8A497F6D043DB0565AD2850CE376D24932D2E0E"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\STEAL-A-NIGHTMARE-Prototype-001.rbxl",
+    "bytes": 99435,
+    "sha256": "1B8F04B8718BE7EC7B9EB7E0F1AC070666023C12AF6AECEBE812446AEF80C87C",
+    "classification": "Historical milestone",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 201,
+    "scripts": 0,
+    "meshParts": 0,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 19,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "Part": 79,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 1,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\STEAL-A-NIGHTMARE-Prototype-002.1-Backup.rbxl",
+    "bytes": 99435,
+    "sha256": "1B8F04B8718BE7EC7B9EB7E0F1AC070666023C12AF6AECEBE812446AEF80C87C",
+    "classification": "Historical milestone",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 201,
+    "scripts": 0,
+    "meshParts": 0,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 19,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "Part": 79,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 1,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\STEAL-A-NIGHTMARE-Prototype-003.1.rbxl",
+    "bytes": 109082,
+    "sha256": "E972429F11FCED3BB5641422C34D4737C637276B17E37390AB478AFEAB8E5C26",
+    "classification": "Historical milestone",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 208,
+    "scripts": 7,
+    "meshParts": 0,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 19,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalScript": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "ModuleScript": 5,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "Part": 79,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "Script": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 1,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "6C2751D98D90C0485B5900BBA9CEE26C3C2F2E40E2338E66DEA5006BAC0175C1"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "EEB06FF4A287CF9607D8414FA970EF77A76A36C900FC909AD7AED17BF3D50707"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "35C02A230AA9EF2AE83048ABE1BE416058F34B208F4931BCD8FF25D6702510C4"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\STEAL-A-NIGHTMARE-Prototype-003.1A.rbxl",
+    "bytes": 109712,
+    "sha256": "CDD448AC4B860E83957DF1EB4E281BCB7EB55E5B83229D00D1DA8C5E4E3157FC",
+    "classification": "Historical milestone",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 208,
+    "scripts": 7,
+    "meshParts": 0,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 19,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalScript": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "ModuleScript": 5,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "Part": 79,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "Script": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 1,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "73940AF7F5E947A1BA606103EA9E94512A4C58E3DF751E16254F0B99D575B7E2"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "AB83E2AE83EDA6E16A4D33F47496970DC98117DDF991082915EDDB05C4F06769"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "35C02A230AA9EF2AE83048ABE1BE416058F34B208F4931BCD8FF25D6702510C4"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\STEAL-A-NIGHTMARE-Tucklet-v003-LocalImport-Test.rbxl",
+    "bytes": 109712,
+    "sha256": "CDD448AC4B860E83957DF1EB4E281BCB7EB55E5B83229D00D1DA8C5E4E3157FC",
+    "classification": "Historical milestone",
+    "purpose": "Tucklet source, export, atlas, import fixture or historical snapshot",
+    "instances": 208,
+    "scripts": 7,
+    "meshParts": 0,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 19,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalScript": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "ModuleScript": 5,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "Part": 79,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "Script": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 1,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "73940AF7F5E947A1BA606103EA9E94512A4C58E3DF751E16254F0B99D575B7E2"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "AB83E2AE83EDA6E16A4D33F47496970DC98117DDF991082915EDDB05C4F06769"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "35C02A230AA9EF2AE83048ABE1BE416058F34B208F4931BCD8FF25D6702510C4"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\STEAL-A-NIGHTMARE-Tucklet-v003-Test.rbxl",
+    "bytes": 109712,
+    "sha256": "CDD448AC4B860E83957DF1EB4E281BCB7EB55E5B83229D00D1DA8C5E4E3157FC",
+    "classification": "Historical milestone",
+    "purpose": "Tucklet source, export, atlas, import fixture or historical snapshot",
+    "instances": 208,
+    "scripts": 7,
+    "meshParts": 0,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 19,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalScript": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "ModuleScript": 5,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "Part": 79,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "Script": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 1,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "73940AF7F5E947A1BA606103EA9E94512A4C58E3DF751E16254F0B99D575B7E2"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "AB83E2AE83EDA6E16A4D33F47496970DC98117DDF991082915EDDB05C4F06769"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "35C02A230AA9EF2AE83048ABE1BE416058F34B208F4931BCD8FF25D6702510C4"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Assignment006_2\\Dreamyard-006_2-QA.rbxl",
+    "bytes": 2731167,
+    "sha256": "4190F8C0FE47D2AA98F78B235F7CDA9DE123DB5612034C98D22805E905687666",
+    "classification": "Required reproducibility",
+    "purpose": "Visual QA copy or evidence, live Edit divergence documented",
+    "instances": 2918,
+    "scripts": 13,
+    "meshParts": 717,
+    "classes": {
+      "AnimationController": 1,
+      "AnimationFromVideoCreatorService": 1,
+      "Animator": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "Bone": 5,
+      "BubbleChatConfiguration": 1,
+      "CFrameValue": 21,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 64,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Keyframe": 97,
+      "KeyframeSequence": 1,
+      "Lighting": 1,
+      "LocalScript": 2,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "MeshPart": 717,
+      "Model": 643,
+      "ModuleScript": 9,
+      "NonReplicatedCSGDictionaryService": 1,
+      "ObjectValue": 2,
+      "Packages": 1,
+      "Part": 83,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "PointLight": 12,
+      "Pose": 485,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "Script": 2,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 46,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceAppearance": 625,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.DreamyardLocalArt",
+        "sha256": "9DB9086B0E6BEA823F7BFCCF8D85D860D1A8A41B5C37C63BF0A6BB9926C9A5EE"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "A6AEBA550D524B9C59488065085B1FE8F31BCB3E1110603E00654964ED5740A9"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "7F43CB394F40330C0699A064C1B04C19CC9C507B0E13A66E08EAA203BFF32B70"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "1C7C7A8DA69C97673499FB3AC8A497F6D043DB0565AD2850CE376D24932D2E0E"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "ServerStorage.DreamyardReview",
+        "sha256": "FFE8B0BFE3641003A3B5791D18A4F3B526A1BD5E5BD47E7FA99410E1E3FFE81F"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.DreamyardLocalArt",
+        "sha256": "405D93725727FA5CA5775392469EE063952CB8AA1882283D86746B68D5673BCA"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "07C91DDC09EC31ECA3E1EB9A75E2F4F45EF7496086AC1A9578280C2E70D0A10A"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Roblox\\RobloxStudio\\AutoSaves\\Archived\\STEAL-A-NIGHTMARE-Tucklet-v003-Test_AutoRecovery_0_20261228_180523.rbxl",
+    "bytes": 112460,
+    "sha256": "E186585760B5504B382F406CCAEE85BA7D2B7469E3F1FC7F7F18D1AD14392868",
+    "classification": "Required recovery",
+    "purpose": "Tucklet source, export, atlas, import fixture or historical snapshot",
+    "instances": 211,
+    "scripts": 10,
+    "meshParts": 0,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 19,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalScript": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "ModuleScript": 8,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "Part": 79,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "Script": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 1,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "C9A7D1390AEEBFDEACA6FE5B70C8090BBB22AF183045D6344C52D163C2B50576"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "1C7C7A8DA69C97673499FB3AC8A497F6D043DB0565AD2850CE376D24932D2E0E"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Roblox\\RobloxStudio\\AutoSaves\\Archived\\Template_95206881_AutoRecovery_0_20261228_140644.rbxl",
+    "bytes": 90524,
+    "sha256": "910E03ED345A70EFFBAAD7E6945E29C5B7C283C6575EE736791CE019588737A4",
+    "classification": "Required recovery",
+    "purpose": "Studio archived recovery, project association uncertain for Template name",
+    "instances": 88,
+    "scripts": 0,
+    "meshParts": 0,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "Part": 1,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 1,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Roblox\\RobloxStudio\\AutoSaves\\Economy-0061-Isolated_AutoRecovery_0.rbxl",
+    "bytes": 2732368,
+    "sha256": "111AE49FBAF7588C427FF7E4B8B3B232738AA1430C505997391A247E23665919",
+    "classification": "Required recovery",
+    "purpose": "Newer auto-recovery state, correctness unverified",
+    "instances": 2921,
+    "scripts": 13,
+    "meshParts": 717,
+    "classes": {
+      "AnimationController": 1,
+      "AnimationFromVideoCreatorService": 1,
+      "Animator": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "Bone": 5,
+      "BubbleChatConfiguration": 1,
+      "CFrameValue": 21,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 65,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Keyframe": 97,
+      "KeyframeSequence": 1,
+      "Lighting": 1,
+      "LocalScript": 2,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "MeshPart": 717,
+      "Model": 643,
+      "ModuleScript": 9,
+      "NonReplicatedCSGDictionaryService": 1,
+      "ObjectValue": 2,
+      "Packages": 1,
+      "Part": 83,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "PointLight": 12,
+      "Pose": 485,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "RemoteEvent": 1,
+      "RemoteFunction": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "Script": 2,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 46,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceAppearance": 625,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.DreamyardLocalArt",
+        "sha256": "9DB9086B0E6BEA823F7BFCCF8D85D860D1A8A41B5C37C63BF0A6BB9926C9A5EE"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "C9A7D1390AEEBFDEACA6FE5B70C8090BBB22AF183045D6344C52D163C2B50576"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "1C7C7A8DA69C97673499FB3AC8A497F6D043DB0565AD2850CE376D24932D2E0E"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "ServerStorage.DreamyardReview",
+        "sha256": "FFE8B0BFE3641003A3B5791D18A4F3B526A1BD5E5BD47E7FA99410E1E3FFE81F"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.DreamyardLocalArt",
+        "sha256": "405D93725727FA5CA5775392469EE063952CB8AA1882283D86746B68D5673BCA"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard-0052-Audit\\Audit-Inspection-0052.rbxl",
+    "bytes": 2690654,
+    "sha256": "7B9782AF4EDC4A8420FAA95EF001741A158847AA8CCD9055ECDCC71BCD11159E",
+    "classification": "Required reproducibility",
+    "purpose": "Collision snapshot or performance/import audit recovery material",
+    "instances": 2283,
+    "scripts": 1,
+    "meshParts": 715,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 59,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "MeshPart": 715,
+      "Model": 640,
+      "ModuleScript": 1,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "Part": 83,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "PointLight": 12,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 46,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceAppearance": 625,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ServerStorage.DreamyardReview",
+        "sha256": "401CB7CA2F9C6D2D637CF5A7E575E7628EF1DED51CC0B0BCF8054B410CE6ADEE"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard-0052-Audit\\Dreamyard-0052-Audit.rbxl",
+    "bytes": 2690654,
+    "sha256": "7B9782AF4EDC4A8420FAA95EF001741A158847AA8CCD9055ECDCC71BCD11159E",
+    "classification": "Required reproducibility",
+    "purpose": "Collision snapshot or performance/import audit recovery material",
+    "instances": 2283,
+    "scripts": 1,
+    "meshParts": 715,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 59,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "MeshPart": 715,
+      "Model": 640,
+      "ModuleScript": 1,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "Part": 83,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "PointLight": 12,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 46,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceAppearance": 625,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ServerStorage.DreamyardReview",
+        "sha256": "401CB7CA2F9C6D2D637CF5A7E575E7628EF1DED51CC0B0BCF8054B410CE6ADEE"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard-Economy-ee7d4ccd\\Economy-0061-Isolated.rbxl",
+    "bytes": 2733402,
+    "sha256": "29DEC9209DF6D0E3A80484D94E22901C743D3F6C8CB07EEB799EF309DCB105DC",
+    "classification": "Required recovery",
+    "purpose": "Owner-identified latest working economy test place, currently open",
+    "instances": 2921,
+    "scripts": 13,
+    "meshParts": 717,
+    "classes": {
+      "AnimationController": 1,
+      "AnimationFromVideoCreatorService": 1,
+      "Animator": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "Bone": 5,
+      "BubbleChatConfiguration": 1,
+      "CFrameValue": 21,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 65,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Keyframe": 97,
+      "KeyframeSequence": 1,
+      "Lighting": 1,
+      "LocalScript": 2,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "MeshPart": 717,
+      "Model": 643,
+      "ModuleScript": 9,
+      "NonReplicatedCSGDictionaryService": 1,
+      "ObjectValue": 2,
+      "Packages": 1,
+      "Part": 83,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "PointLight": 12,
+      "Pose": 485,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "RemoteEvent": 1,
+      "RemoteFunction": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "Script": 2,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 46,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceAppearance": 625,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.DreamyardLocalArt",
+        "sha256": "9DB9086B0E6BEA823F7BFCCF8D85D860D1A8A41B5C37C63BF0A6BB9926C9A5EE"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "F989B88BD61DE2EC504ED68A0A9693BE68E661089AF980AB02EFDBB03AAED0BE"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "7F43CB394F40330C0699A064C1B04C19CC9C507B0E13A66E08EAA203BFF32B70"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "5025086820CA82236D0610C8523FCA9373DCE430110C1614B14BAFF559AD239A"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "668B217856A4826B483C755DD86563DFBAC367A2E2471497D4E64F6133001A7E"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "ServerStorage.DreamyardReview",
+        "sha256": "FFE8B0BFE3641003A3B5791D18A4F3B526A1BD5E5BD47E7FA99410E1E3FFE81F"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.DreamyardLocalArt",
+        "sha256": "405D93725727FA5CA5775392469EE063952CB8AA1882283D86746B68D5673BCA"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "07C91DDC09EC31ECA3E1EB9A75E2F4F45EF7496086AC1A9578280C2E70D0A10A"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard005-1848\\Final005.rbxl",
+    "bytes": 2690273,
+    "sha256": "0E9A79686BBF26C69C10019F5327A8F513EEE0E04CD1118B09818E40999DFD4D",
+    "classification": "Duplicate",
+    "purpose": "Environment integration snapshot or reopen/check evidence",
+    "instances": 2278,
+    "scripts": 1,
+    "meshParts": 715,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 58,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "MeshPart": 715,
+      "Model": 640,
+      "ModuleScript": 1,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "Part": 79,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "PointLight": 12,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 46,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceAppearance": 625,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ServerStorage.DreamyardReview",
+        "sha256": "401CB7CA2F9C6D2D637CF5A7E575E7628EF1DED51CC0B0BCF8054B410CE6ADEE"
+      }
+    ],
+    "action": "Retain pending final cleanup manifest"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard005-1848\\Reopen005.rbxl",
+    "bytes": 2690468,
+    "sha256": "5C2D4C0B662BBC9BAE45A5C9BD386B0BB2BF0C3E807F5F2853286DE7A396013E",
+    "classification": "Required reproducibility",
+    "purpose": "Environment integration snapshot or reopen/check evidence",
+    "instances": 2278,
+    "scripts": 1,
+    "meshParts": 715,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 58,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "MeshPart": 715,
+      "Model": 640,
+      "ModuleScript": 1,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "Part": 79,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "PointLight": 12,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 46,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceAppearance": 625,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ServerStorage.DreamyardReview",
+        "sha256": "401CB7CA2F9C6D2D637CF5A7E575E7628EF1DED51CC0B0BCF8054B410CE6ADEE"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard005-1848\\ReviewCheck.rbxl",
+    "bytes": 2690273,
+    "sha256": "0E9A79686BBF26C69C10019F5327A8F513EEE0E04CD1118B09818E40999DFD4D",
+    "classification": "Duplicate",
+    "purpose": "Environment integration snapshot or reopen/check evidence",
+    "instances": 2278,
+    "scripts": 1,
+    "meshParts": 715,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 58,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "MeshPart": 715,
+      "Model": 640,
+      "ModuleScript": 1,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "Part": 79,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "PointLight": 12,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 46,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceAppearance": 625,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ServerStorage.DreamyardReview",
+        "sha256": "401CB7CA2F9C6D2D637CF5A7E575E7628EF1DED51CC0B0BCF8054B410CE6ADEE"
+      }
+    ],
+    "action": "Retain pending final cleanup manifest"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\Economy-0061-SourceCheck.rbxlx",
+    "bytes": 49537,
+    "sha256": "5BA82419D0F033310AA96EBF3226E83D2220137EF8F26856793767A7D5F683A6",
+    "classification": "Required reproducibility",
+    "purpose": "Existing project material, preserve context",
+    "instances": 17,
+    "scripts": 10,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 8,
+      "ServerScriptService": 1,
+      "Script": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "A6AEBA550D524B9C59488065085B1FE8F31BCB3E1110603E00654964ED5740A9"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "7F43CB394F40330C0699A064C1B04C19CC9C507B0E13A66E08EAA203BFF32B70"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "895CEE3B4C0609B3FEBB4E9E950CE9580CCE20B26FCCDEA2AAF910C037C79709"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "DE6D61FA3A9AE5FC25FB4C5B6B8C0488960BDEFE3EA477B79DBEBA967E333076"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "07C91DDC09EC31ECA3E1EB9A75E2F4F45EF7496086AC1A9578280C2E70D0A10A"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\Rojo006-a7bb5c95-dbb6-4312-9d7a-4d48e2f40801.rbxlx",
+    "bytes": 47169,
+    "sha256": "E01D7660DB121A1BEEFE60868B4ADF59E47F803152815D4AC82D47DD142914AA",
+    "classification": "Required reproducibility",
+    "purpose": "Asset integration snapshot, composition or merge verification material",
+    "instances": 17,
+    "scripts": 10,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 8,
+      "ServerScriptService": 1,
+      "Script": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "A6AEBA550D524B9C59488065085B1FE8F31BCB3E1110603E00654964ED5740A9"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "7F43CB394F40330C0699A064C1B04C19CC9C507B0E13A66E08EAA203BFF32B70"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "1C7C7A8DA69C97673499FB3AC8A497F6D043DB0565AD2850CE376D24932D2E0E"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "07C91DDC09EC31ECA3E1EB9A75E2F4F45EF7496086AC1A9578280C2E70D0A10A"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-0031-verify.rbxlx",
+    "bytes": 28058,
+    "sha256": "D01C6729D0E2BE71805358F1519CB256C8ED09A6EBCAC296301E2273A0B2897F",
+    "classification": "Required reproducibility",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 14,
+    "scripts": 7,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 5,
+      "ServerScriptService": 1,
+      "Script": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "6C2751D98D90C0485B5900BBA9CEE26C3C2F2E40E2338E66DEA5006BAC0175C1"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "EEB06FF4A287CF9607D8414FA970EF77A76A36C900FC909AD7AED17BF3D50707"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "35C02A230AA9EF2AE83048ABE1BE416058F34B208F4931BCD8FF25D6702510C4"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-0031a-check.rbxlx",
+    "bytes": 30741,
+    "sha256": "9E2A95158E982D720A92ECB5064B52C41C2B2D0E499F9066470B80244D797609",
+    "classification": "Required reproducibility",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 14,
+    "scripts": 7,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 5,
+      "ServerScriptService": 1,
+      "Script": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "6BC826F0958694AEEA439B13090E10C02CF96B613AC2E68DD3A40F92C6BD1176"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "AB83E2AE83EDA6E16A4D33F47496970DC98117DDF991082915EDDB05C4F06769"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "35C02A230AA9EF2AE83048ABE1BE416058F34B208F4931BCD8FF25D6702510C4"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-0031a-final.rbxlx",
+    "bytes": 31310,
+    "sha256": "9181D3949772AE6EFF0F8A21529B5823B6883275B25BA32BEAAEA9118B91AE52",
+    "classification": "Required reproducibility",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 14,
+    "scripts": 7,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 5,
+      "ServerScriptService": 1,
+      "Script": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "73940AF7F5E947A1BA606103EA9E94512A4C58E3DF751E16254F0B99D575B7E2"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "AB83E2AE83EDA6E16A4D33F47496970DC98117DDF991082915EDDB05C4F06769"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "35C02A230AA9EF2AE83048ABE1BE416058F34B208F4931BCD8FF25D6702510C4"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-0032a-check.rbxlx",
+    "bytes": 48077,
+    "sha256": "312987B23AF6184F0D3E2507574A273C2C779243B0CF73EE43941EBA591F407F",
+    "classification": "Required reproducibility",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 17,
+    "scripts": 10,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 8,
+      "ServerScriptService": 1,
+      "Script": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "C409517B9C71C02FFAC209F3E7771F4671B16E8A0897EB8F03DAA7CAD8BC5762"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "830ABB7CB47C3E4A58EF1FCEDED0018107501786D95A1CBEBA17073F80A25861"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "5164365726842BC865FDCB4FE67D7CF6A0A2B840A6C88D6F4AD98F0C33446B57"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "EE48867C07A5AA42F17D37091C64F11476622505BB1900669DDE9407F7E49E3B"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-0032a-debug.rbxlx",
+    "bytes": 57651,
+    "sha256": "F3EE25DA6E1E33D69098FAEDFF5CBB4C8DA5BA2513CBB1FCACF284519267C5C5",
+    "classification": "Required reproducibility",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 18,
+    "scripts": 11,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 8,
+      "ServerScriptService": 1,
+      "Script": 2,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "4A190F71B88AFBE3545754FD0FF9B2F892025AC20E900F17D6554D0141CCB2B6"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "5CDB322281A2AA2D599897339F10AA37438B201E17DF4D6BE20B9BA880F1F53D"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "E9E6E9772F4091E29A0DF8500CE3076ED02E94CC56D3DAD042491C09DB06B5D3"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.TestRunner",
+        "sha256": "34CAE1F9143705BB5FCAED6DECC50FE62FD1F1E8897BF392231DB5CCB7146DAB"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-0032a-final.rbxlx",
+    "bytes": 56248,
+    "sha256": "BF3E71E0CD397DCDBED5208677235E8898E46F2CE9F3DA43B36056D2475E7B17",
+    "classification": "Required reproducibility",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 18,
+    "scripts": 11,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 8,
+      "ServerScriptService": 1,
+      "Script": 2,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "26E210E7265169E62579A093AE96AAA957EEBE7B965CD85EE95133B765D309AB"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "A0A4D99625A5816271C311F1DE8C4AA60B30F34F479080729F5DDB7B485D1218"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "4AD7D4DBDCFC57B22B4E9866D7B5AA9E9E2E5654884F4671A61093F31FA83075"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.TestRunner",
+        "sha256": "D1A6393BBA106402856AB2174E316E6C41A7A3BD543BC35EEF1D6349F713FBE8"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-0032a-test.rbxlx",
+    "bytes": 56352,
+    "sha256": "CADC1E8E9C5CC695250DA54CE17FEDABCA71B7D02BF2AA79DC28515AE34DF8EE",
+    "classification": "Required reproducibility",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 18,
+    "scripts": 11,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 8,
+      "ServerScriptService": 1,
+      "Script": 2,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "26E210E7265169E62579A093AE96AAA957EEBE7B965CD85EE95133B765D309AB"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "A0A4D99625A5816271C311F1DE8C4AA60B30F34F479080729F5DDB7B485D1218"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "4C5DFB543F4A9DA8E5CA7D1AF4EDB123FBD1B01D125082031D14C8B541D06084"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.TestRunner",
+        "sha256": "F8C056BD8BAAC05C89A23F6326C5D54CC34907382B92CCFEE8D820DB4837001E"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-0032a-test2.rbxlx",
+    "bytes": 56325,
+    "sha256": "6AF661E3AD0307B2F1B56F3E55DBA564EE746812D4159B9AC154BD2FFE39D9C5",
+    "classification": "Required reproducibility",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 18,
+    "scripts": 11,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 8,
+      "ServerScriptService": 1,
+      "Script": 2,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "26E210E7265169E62579A093AE96AAA957EEBE7B965CD85EE95133B765D309AB"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "A0A4D99625A5816271C311F1DE8C4AA60B30F34F479080729F5DDB7B485D1218"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "4C5DFB543F4A9DA8E5CA7D1AF4EDB123FBD1B01D125082031D14C8B541D06084"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.TestRunner",
+        "sha256": "2826142A8C76EDE428E47116824AF09B041923C978F16F8C7338E72164DCD472"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-0032a-test3.rbxlx",
+    "bytes": 56398,
+    "sha256": "800E9314FA4FAA07F87E2C03A5344B948207DA072C0E0DDCE7F62194BE42E12E",
+    "classification": "Required reproducibility",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 18,
+    "scripts": 11,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 8,
+      "ServerScriptService": 1,
+      "Script": 2,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "9191EA0B60758E3148B24A6089BFFE9BBE768AE2464F117E11C762FDD286E466"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "A0A4D99625A5816271C311F1DE8C4AA60B30F34F479080729F5DDB7B485D1218"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "0F147077FFE681A1FBC20A497DFC372BC6410E2B0DCCA989BC0CCAAB3B7EA1A3"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.TestRunner",
+        "sha256": "2826142A8C76EDE428E47116824AF09B041923C978F16F8C7338E72164DCD472"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-0032a-test4.rbxlx",
+    "bytes": 56711,
+    "sha256": "1F2F260FA543736FFF296FDAD5AFECBFE6F45D7316145BD63D24A589503D1F3A",
+    "classification": "Required reproducibility",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 18,
+    "scripts": 11,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 8,
+      "ServerScriptService": 1,
+      "Script": 2,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "9191EA0B60758E3148B24A6089BFFE9BBE768AE2464F117E11C762FDD286E466"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "A0A4D99625A5816271C311F1DE8C4AA60B30F34F479080729F5DDB7B485D1218"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "0F147077FFE681A1FBC20A497DFC372BC6410E2B0DCCA989BC0CCAAB3B7EA1A3"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.TestRunner",
+        "sha256": "2A06B679D37725FC8491F63B5D453E16883806564EB6E601AB3821FD4D01E394"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-0032a-test5.rbxlx",
+    "bytes": 56941,
+    "sha256": "7FEB63337C19979F234FF64DD9C7B4BDE8ADCE04B7B9290B9928CBBAA94D95E9",
+    "classification": "Required reproducibility",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 18,
+    "scripts": 11,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 8,
+      "ServerScriptService": 1,
+      "Script": 2,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "9191EA0B60758E3148B24A6089BFFE9BBE768AE2464F117E11C762FDD286E466"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "A0A4D99625A5816271C311F1DE8C4AA60B30F34F479080729F5DDB7B485D1218"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "B57745D537D170B6A1B5768E7F056B6E37CB3273885D29FC07547D9D1D059F11"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.TestRunner",
+        "sha256": "2A06B679D37725FC8491F63B5D453E16883806564EB6E601AB3821FD4D01E394"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-0032a-test6.rbxlx",
+    "bytes": 56930,
+    "sha256": "45DC6F4E50FE919B13E25E3854622B3F11D8DE193EE8CA47E9F68CE9B09545DE",
+    "classification": "Required reproducibility",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 18,
+    "scripts": 11,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 8,
+      "ServerScriptService": 1,
+      "Script": 2,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "9191EA0B60758E3148B24A6089BFFE9BBE768AE2464F117E11C762FDD286E466"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "A0A4D99625A5816271C311F1DE8C4AA60B30F34F479080729F5DDB7B485D1218"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "B57745D537D170B6A1B5768E7F056B6E37CB3273885D29FC07547D9D1D059F11"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.TestRunner",
+        "sha256": "E075ADDE040F2C56E547237114B481C59A91A74DE57C07AF7FD4B1916D2B14D4"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-0032a-test7.rbxlx",
+    "bytes": 56987,
+    "sha256": "C4A88EE7D1F1B9126DFDC72DF5A6D1B40B54BA9EDC7020355244AE6731946919",
+    "classification": "Required reproducibility",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 18,
+    "scripts": 11,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 8,
+      "ServerScriptService": 1,
+      "Script": 2,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "9191EA0B60758E3148B24A6089BFFE9BBE768AE2464F117E11C762FDD286E466"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "A0A4D99625A5816271C311F1DE8C4AA60B30F34F479080729F5DDB7B485D1218"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "DD2CA15EE539EEDBFA1837FF25296DFE8112EFB937F8E20F06D0962F0A00AA8A"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.TestRunner",
+        "sha256": "E075ADDE040F2C56E547237114B481C59A91A74DE57C07AF7FD4B1916D2B14D4"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-0032a-test8.rbxlx",
+    "bytes": 57148,
+    "sha256": "5F44076FE13684D75614C9E81A3ADCDF0F05250D60353AD59B39E5A0C4A74C8F",
+    "classification": "Required reproducibility",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 18,
+    "scripts": 11,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 8,
+      "ServerScriptService": 1,
+      "Script": 2,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "9191EA0B60758E3148B24A6089BFFE9BBE768AE2464F117E11C762FDD286E466"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "5CDB322281A2AA2D599897339F10AA37438B201E17DF4D6BE20B9BA880F1F53D"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "DD2CA15EE539EEDBFA1837FF25296DFE8112EFB937F8E20F06D0962F0A00AA8A"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.TestRunner",
+        "sha256": "E075ADDE040F2C56E547237114B481C59A91A74DE57C07AF7FD4B1916D2B14D4"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-0032a.rbxlx",
+    "bytes": 55945,
+    "sha256": "4617BEACB1A834E40B7E5C8F235D7E4FD6D154EA37F1C8789253B64BDC6965DF",
+    "classification": "Required reproducibility",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 18,
+    "scripts": 11,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 8,
+      "ServerScriptService": 1,
+      "Script": 2,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "26E210E7265169E62579A093AE96AAA957EEBE7B965CD85EE95133B765D309AB"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "D77895DB01DBDE85219B895FF51703A81D8D6B603233D0299D4106DB1C712BF2"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "A0A4D99625A5816271C311F1DE8C4AA60B30F34F479080729F5DDB7B485D1218"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "4AD7D4DBDCFC57B22B4E9866D7B5AA9E9E2E5654884F4671A61093F31FA83075"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.TestRunner",
+        "sha256": "221F4FEDB68A207A9486CBD9CCC4A71B45E070E39490D524E95FE3A35CE88851"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-006-93ca8563c015467b944a19617360ba64\\Forgotten-Dreamyard-005.1-Collision.rbxl",
+    "bytes": 2690654,
+    "sha256": "7B9782AF4EDC4A8420FAA95EF001741A158847AA8CCD9055ECDCC71BCD11159E",
+    "classification": "Required reproducibility",
+    "purpose": "Collision snapshot or performance/import audit recovery material",
+    "instances": 2283,
+    "scripts": 1,
+    "meshParts": 715,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "Atmosphere": 1,
+      "AvatarAbilityRules": 1,
+      "AvatarAccessoryRules": 1,
+      "AvatarAnimationRules": 1,
+      "AvatarBodyRules": 1,
+      "AvatarClothingRules": 1,
+      "AvatarCollisionRules": 1,
+      "AvatarRules": 1,
+      "AvatarSettings": 1,
+      "BloomEffect": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "DataStoreService": 1,
+      "Debris": 1,
+      "Decal": 1,
+      "DepthOfFieldEffect": 1,
+      "Folder": 59,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "ImageLabel": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "MeshPart": 715,
+      "Model": 640,
+      "ModuleScript": 1,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "Part": 83,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "PointLight": 12,
+      "ProcessInstancePhysicsService": 1,
+      "ProximityPromptService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "Sky": 1,
+      "SoundService": 1,
+      "SpawnLocation": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 46,
+      "StudioData": 1,
+      "SunRaysEffect": 1,
+      "SurfaceAppearance": 625,
+      "SurfaceGui": 8,
+      "Teams": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TextLabel": 8,
+      "Texture": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "UGCAvatarService": 1,
+      "UICorner": 1,
+      "UIGradient": 1,
+      "UIPadding": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "VoiceChatService": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ServerStorage.DreamyardReview",
+        "sha256": "401CB7CA2F9C6D2D637CF5A7E575E7628EF1DED51CC0B0BCF8054B410CE6ADEE"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-006-93ca8563c015467b944a19617360ba64\\Source.rbxlx",
+    "bytes": 45951,
+    "sha256": "BE45988992146534D3EE22FA351F2715C729BDC9FAB0D45B81112D6C10EEBC37",
+    "classification": "Required reproducibility",
+    "purpose": "Asset integration snapshot, composition or merge verification material",
+    "instances": 17,
+    "scripts": 10,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 8,
+      "ServerScriptService": 1,
+      "Script": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "C9A7D1390AEEBFDEACA6FE5B70C8090BBB22AF183045D6344C52D163C2B50576"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "1C7C7A8DA69C97673499FB3AC8A497F6D043DB0565AD2850CE376D24932D2E0E"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061H-59378c9a4fcf44ae9c5bb3fad0c2eef8\\Harness.rbxl",
+    "bytes": 66051,
+    "sha256": "1A5F205F4A831FEAB8277C209DE561AE9C0DC94242AB8510449116FD9E5999F3",
+    "classification": "Required reproducibility",
+    "purpose": "Isolated proposal, harness, generated input or reproducibility evidence",
+    "instances": 87,
+    "scripts": 18,
+    "meshParts": 0,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "AvatarSettings": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "Debris": 1,
+      "Folder": 6,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "ModuleScript": 17,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "ProcessInstancePhysicsService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "Script": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "SoundService": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 1,
+      "StudioData": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.UnitTestRunner",
+        "sha256": "2B8DF5356E64506ECAC192EB4351D95037FE7FC8616CA13FEEA6C6C389C3EEC5"
+      },
+      {
+        "path": "ServerStorage.UnitTest.BarrierAdapter",
+        "sha256": "8605F4AF7A50E6CFC00AA1D4819E17ECF2F6286B91E2CBE3115EA37EF9188B96"
+      },
+      {
+        "path": "ServerStorage.UnitTest.Cases.ProfileService_Test",
+        "sha256": "20824C4CCF25680C3A8E6A421D4663D87D67C5C566B6F0B1A1B6981DB6DC8D1B"
+      },
+      {
+        "path": "ServerStorage.UnitTest.Fixture",
+        "sha256": "BCD2B6C269F1D3AB3B3FF389AB181D4368D5D67CC32243C9B453492266E983D9"
+      },
+      {
+        "path": "ServerStorage.UnitTest.LegacyTemplate.DataStoreAdapter",
+        "sha256": "E85BBD02D17F8B78388479FD35B83B28F41D75CA899A8E0A3F6650B8C8D82AD6"
+      },
+      {
+        "path": "ServerStorage.UnitTest.LegacyTemplate.MockPersistence",
+        "sha256": "895CEE3B4C0609B3FEBB4E9E950CE9580CCE20B26FCCDEA2AAF910C037C79709"
+      },
+      {
+        "path": "ServerStorage.UnitTest.LegacyTemplate.ProfileService",
+        "sha256": "DE6D61FA3A9AE5FC25FB4C5B6B8C0488960BDEFE3EA477B79DBEBA967E333076"
+      },
+      {
+        "path": "ServerStorage.UnitTest.LegacyTemplate.StorageConfig",
+        "sha256": "EBA22B0AEEC686A850E09B5E1ED79998D69C78E6851F6CCCB907E9F28B548EE1"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.DataStoreAdapter",
+        "sha256": "E85BBD02D17F8B78388479FD35B83B28F41D75CA899A8E0A3F6650B8C8D82AD6"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.MockPersistence",
+        "sha256": "D48A740AB1446F0C481BC55A7F5E11687F386D9CBCC9C8C34855A69CD12B8EF5"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.ProfileService",
+        "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.StorageConfig",
+        "sha256": "EBA22B0AEEC686A850E09B5E1ED79998D69C78E6851F6CCCB907E9F28B548EE1"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.DataStoreAdapter",
+        "sha256": "E85BBD02D17F8B78388479FD35B83B28F41D75CA899A8E0A3F6650B8C8D82AD6"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.MockPersistence",
+        "sha256": "D48A740AB1446F0C481BC55A7F5E11687F386D9CBCC9C8C34855A69CD12B8EF5"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.ProfileService",
+        "sha256": "DE6D61FA3A9AE5FC25FB4C5B6B8C0488960BDEFE3EA477B79DBEBA967E333076"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.StorageConfig",
+        "sha256": "EBA22B0AEEC686A850E09B5E1ED79998D69C78E6851F6CCCB907E9F28B548EE1"
+      },
+      {
+        "path": "ServerStorage.UnitTest.RunUnitTest",
+        "sha256": "E99AA26FAAAA15D57C6346CC354E1B61C1E632F1EAEC16DED8D579D9D559783D"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061H-7c8231a6a38745448ad1b57ad4d46e55\\Harness.rbxl",
+    "bytes": 65935,
+    "sha256": "3179243A68AF334C4DCD497620425C00AA50EF2C93659CC6E80BAD5BC17CC59A",
+    "classification": "Required reproducibility",
+    "purpose": "Isolated proposal, harness, generated input or reproducibility evidence",
+    "instances": 87,
+    "scripts": 18,
+    "meshParts": 0,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "AvatarSettings": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "Debris": 1,
+      "Folder": 6,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "ModuleScript": 17,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "ProcessInstancePhysicsService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "Script": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "SoundService": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 1,
+      "StudioData": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.UnitTestRunner",
+        "sha256": "2B8DF5356E64506ECAC192EB4351D95037FE7FC8616CA13FEEA6C6C389C3EEC5"
+      },
+      {
+        "path": "ServerStorage.UnitTest.BarrierAdapter",
+        "sha256": "8605F4AF7A50E6CFC00AA1D4819E17ECF2F6286B91E2CBE3115EA37EF9188B96"
+      },
+      {
+        "path": "ServerStorage.UnitTest.Cases.ProfileService_Test",
+        "sha256": "3E7EB29DFBAA11ACDC31D0BCD1F8B724532D1F85A11062BDE46629F2DEDB9080"
+      },
+      {
+        "path": "ServerStorage.UnitTest.Fixture",
+        "sha256": "62CC06B2EBE80E913C392AC6F2092A2DEF58B03BB27F55DFD1EE5824BC1F4E7A"
+      },
+      {
+        "path": "ServerStorage.UnitTest.LegacyTemplate.DataStoreAdapter",
+        "sha256": "E85BBD02D17F8B78388479FD35B83B28F41D75CA899A8E0A3F6650B8C8D82AD6"
+      },
+      {
+        "path": "ServerStorage.UnitTest.LegacyTemplate.MockPersistence",
+        "sha256": "895CEE3B4C0609B3FEBB4E9E950CE9580CCE20B26FCCDEA2AAF910C037C79709"
+      },
+      {
+        "path": "ServerStorage.UnitTest.LegacyTemplate.ProfileService",
+        "sha256": "DE6D61FA3A9AE5FC25FB4C5B6B8C0488960BDEFE3EA477B79DBEBA967E333076"
+      },
+      {
+        "path": "ServerStorage.UnitTest.LegacyTemplate.StorageConfig",
+        "sha256": "EBA22B0AEEC686A850E09B5E1ED79998D69C78E6851F6CCCB907E9F28B548EE1"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.DataStoreAdapter",
+        "sha256": "E85BBD02D17F8B78388479FD35B83B28F41D75CA899A8E0A3F6650B8C8D82AD6"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.MockPersistence",
+        "sha256": "D48A740AB1446F0C481BC55A7F5E11687F386D9CBCC9C8C34855A69CD12B8EF5"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.ProfileService",
+        "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.StorageConfig",
+        "sha256": "EBA22B0AEEC686A850E09B5E1ED79998D69C78E6851F6CCCB907E9F28B548EE1"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.DataStoreAdapter",
+        "sha256": "E85BBD02D17F8B78388479FD35B83B28F41D75CA899A8E0A3F6650B8C8D82AD6"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.MockPersistence",
+        "sha256": "D48A740AB1446F0C481BC55A7F5E11687F386D9CBCC9C8C34855A69CD12B8EF5"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.ProfileService",
+        "sha256": "DE6D61FA3A9AE5FC25FB4C5B6B8C0488960BDEFE3EA477B79DBEBA967E333076"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.StorageConfig",
+        "sha256": "EBA22B0AEEC686A850E09B5E1ED79998D69C78E6851F6CCCB907E9F28B548EE1"
+      },
+      {
+        "path": "ServerStorage.UnitTest.RunUnitTest",
+        "sha256": "E99AA26FAAAA15D57C6346CC354E1B61C1E632F1EAEC16DED8D579D9D559783D"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061H-d8faa6fdba124ad79adfc3af507c77f3\\Harness.rbxl",
+    "bytes": 66049,
+    "sha256": "CD77CDF8C30517628AA3B5E43E22C9DBFF695961E33A7F2931F8B7C36C9B1386",
+    "classification": "Required reproducibility",
+    "purpose": "Isolated proposal, harness, generated input or reproducibility evidence",
+    "instances": 87,
+    "scripts": 18,
+    "meshParts": 0,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "AvatarSettings": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "Debris": 1,
+      "Folder": 6,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "ModuleScript": 17,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "ProcessInstancePhysicsService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "Script": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "SoundService": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 1,
+      "StudioData": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.UnitTestRunner",
+        "sha256": "2B8DF5356E64506ECAC192EB4351D95037FE7FC8616CA13FEEA6C6C389C3EEC5"
+      },
+      {
+        "path": "ServerStorage.UnitTest.BarrierAdapter",
+        "sha256": "8605F4AF7A50E6CFC00AA1D4819E17ECF2F6286B91E2CBE3115EA37EF9188B96"
+      },
+      {
+        "path": "ServerStorage.UnitTest.Cases.ProfileService_Test",
+        "sha256": "20824C4CCF25680C3A8E6A421D4663D87D67C5C566B6F0B1A1B6981DB6DC8D1B"
+      },
+      {
+        "path": "ServerStorage.UnitTest.Fixture",
+        "sha256": "BCD2B6C269F1D3AB3B3FF389AB181D4368D5D67CC32243C9B453492266E983D9"
+      },
+      {
+        "path": "ServerStorage.UnitTest.LegacyTemplate.DataStoreAdapter",
+        "sha256": "E85BBD02D17F8B78388479FD35B83B28F41D75CA899A8E0A3F6650B8C8D82AD6"
+      },
+      {
+        "path": "ServerStorage.UnitTest.LegacyTemplate.MockPersistence",
+        "sha256": "895CEE3B4C0609B3FEBB4E9E950CE9580CCE20B26FCCDEA2AAF910C037C79709"
+      },
+      {
+        "path": "ServerStorage.UnitTest.LegacyTemplate.ProfileService",
+        "sha256": "DE6D61FA3A9AE5FC25FB4C5B6B8C0488960BDEFE3EA477B79DBEBA967E333076"
+      },
+      {
+        "path": "ServerStorage.UnitTest.LegacyTemplate.StorageConfig",
+        "sha256": "EBA22B0AEEC686A850E09B5E1ED79998D69C78E6851F6CCCB907E9F28B548EE1"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.DataStoreAdapter",
+        "sha256": "E85BBD02D17F8B78388479FD35B83B28F41D75CA899A8E0A3F6650B8C8D82AD6"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.MockPersistence",
+        "sha256": "D48A740AB1446F0C481BC55A7F5E11687F386D9CBCC9C8C34855A69CD12B8EF5"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.ProfileService",
+        "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.StorageConfig",
+        "sha256": "EBA22B0AEEC686A850E09B5E1ED79998D69C78E6851F6CCCB907E9F28B548EE1"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.DataStoreAdapter",
+        "sha256": "E85BBD02D17F8B78388479FD35B83B28F41D75CA899A8E0A3F6650B8C8D82AD6"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.MockPersistence",
+        "sha256": "D48A740AB1446F0C481BC55A7F5E11687F386D9CBCC9C8C34855A69CD12B8EF5"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.ProfileService",
+        "sha256": "DE6D61FA3A9AE5FC25FB4C5B6B8C0488960BDEFE3EA477B79DBEBA967E333076"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.StorageConfig",
+        "sha256": "EBA22B0AEEC686A850E09B5E1ED79998D69C78E6851F6CCCB907E9F28B548EE1"
+      },
+      {
+        "path": "ServerStorage.UnitTest.RunUnitTest",
+        "sha256": "E99AA26FAAAA15D57C6346CC354E1B61C1E632F1EAEC16DED8D579D9D559783D"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061I-477f1232557e4675a4190fb78736920f\\Harness.rbxl",
+    "bytes": 70885,
+    "sha256": "990744DCCB229503498FF9C0367F7B1EE4ACCB6D5A389DF7E704DA9893A18A36",
+    "classification": "Required reproducibility",
+    "purpose": "Isolated proposal, harness, generated input or reproducibility evidence",
+    "instances": 83,
+    "scripts": 15,
+    "meshParts": 0,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "AvatarSettings": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "Debris": 1,
+      "Folder": 5,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "ModuleScript": 14,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "ProcessInstancePhysicsService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "Script": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "SoundService": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 1,
+      "StudioData": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.UnitTestRunner",
+        "sha256": "2B8DF5356E64506ECAC192EB4351D95037FE7FC8616CA13FEEA6C6C389C3EEC5"
+      },
+      {
+        "path": "ServerStorage.UnitTest.BarrierAdapter",
+        "sha256": "85D179705C39FEE9AAD14669138CC37D80AD5671EF4F92B5967FA5224797FDB3"
+      },
+      {
+        "path": "ServerStorage.UnitTest.Cases.ProfileService_Test",
+        "sha256": "8BED7C77BD6C7584B4BF888019E75145D5BD7634CFEABBA4313250FE52603317"
+      },
+      {
+        "path": "ServerStorage.UnitTest.Cases.TransactionRecovery_Test",
+        "sha256": "8E222CB04393B3446499C2E2B1F6A4E78E4FDC957400FE1140935F1E96B4E911"
+      },
+      {
+        "path": "ServerStorage.UnitTest.Fixture",
+        "sha256": "999D9942E114D8A582FFEFC79D278A22EFAA882B7C0A340706D561CCE9AE7505"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.DataStoreAdapter",
+        "sha256": "199F7C95C857599B4342EA967B77211B5A465B18A444984F8B98E2DF3379FB17"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.MockPersistence",
+        "sha256": "D48A740AB1446F0C481BC55A7F5E11687F386D9CBCC9C8C34855A69CD12B8EF5"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.ProfileService",
+        "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.StorageConfig",
+        "sha256": "4D0E1541512862630A2040156506D1DB6C95E744204C6A459A4FF6B5B99F07F8"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.DataStoreAdapter",
+        "sha256": "199F7C95C857599B4342EA967B77211B5A465B18A444984F8B98E2DF3379FB17"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.MockPersistence",
+        "sha256": "D48A740AB1446F0C481BC55A7F5E11687F386D9CBCC9C8C34855A69CD12B8EF5"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.ProfileService",
+        "sha256": "628AF9F1005DA00282C5BDC7DE7379EB0F5C0A9001BBF55F812DC25AAA855319"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.StorageConfig",
+        "sha256": "4D0E1541512862630A2040156506D1DB6C95E744204C6A459A4FF6B5B99F07F8"
+      },
+      {
+        "path": "ServerStorage.UnitTest.RunUnitTest",
+        "sha256": "C48573EB20F2607E13910C27518E637D2360098A05AD308865297EE66CC1CF1F"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061I-65f1cd7f42724512b57aab70a952b44c\\Harness.rbxl",
+    "bytes": 69916,
+    "sha256": "25BE7C3CA3C5704FB84EB349C44A94264DC9F6A8451457435185CD86F39491E8",
+    "classification": "Required reproducibility",
+    "purpose": "Isolated proposal, harness, generated input or reproducibility evidence",
+    "instances": 83,
+    "scripts": 15,
+    "meshParts": 0,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "AvatarSettings": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "Debris": 1,
+      "Folder": 5,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "ModuleScript": 14,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "ProcessInstancePhysicsService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "Script": 1,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "SoundService": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 1,
+      "StudioData": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.UnitTestRunner",
+        "sha256": "2B8DF5356E64506ECAC192EB4351D95037FE7FC8616CA13FEEA6C6C389C3EEC5"
+      },
+      {
+        "path": "ServerStorage.UnitTest.BarrierAdapter",
+        "sha256": "85D179705C39FEE9AAD14669138CC37D80AD5671EF4F92B5967FA5224797FDB3"
+      },
+      {
+        "path": "ServerStorage.UnitTest.Cases.ProfileService_Test",
+        "sha256": "8BED7C77BD6C7584B4BF888019E75145D5BD7634CFEABBA4313250FE52603317"
+      },
+      {
+        "path": "ServerStorage.UnitTest.Cases.TransactionRecovery_Test",
+        "sha256": "0008424263727841A14D73F1F28BC6EE7010DB4E5D23ECC2BB29D175ACB0FD7E"
+      },
+      {
+        "path": "ServerStorage.UnitTest.Fixture",
+        "sha256": "999D9942E114D8A582FFEFC79D278A22EFAA882B7C0A340706D561CCE9AE7505"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.DataStoreAdapter",
+        "sha256": "199F7C95C857599B4342EA967B77211B5A465B18A444984F8B98E2DF3379FB17"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.MockPersistence",
+        "sha256": "D48A740AB1446F0C481BC55A7F5E11687F386D9CBCC9C8C34855A69CD12B8EF5"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.ProfileService",
+        "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProductionTemplate.StorageConfig",
+        "sha256": "4D0E1541512862630A2040156506D1DB6C95E744204C6A459A4FF6B5B99F07F8"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.DataStoreAdapter",
+        "sha256": "199F7C95C857599B4342EA967B77211B5A465B18A444984F8B98E2DF3379FB17"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.MockPersistence",
+        "sha256": "D48A740AB1446F0C481BC55A7F5E11687F386D9CBCC9C8C34855A69CD12B8EF5"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.ProfileService",
+        "sha256": "5AABCC7D10765D65DDD725D89860C154D1A6F6529A3491CD2C7344C766D5593A"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.StorageConfig",
+        "sha256": "4D0E1541512862630A2040156506D1DB6C95E744204C6A459A4FF6B5B99F07F8"
+      },
+      {
+        "path": "ServerStorage.UnitTest.RunUnitTest",
+        "sha256": "B97075C671FA8BF5313D853B83F286C9D72CE88E711FCACEE50FE8D6AC91E04B"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061J-795eedeb14804917966b6b09d01353f3\\Harness.rbxl",
+    "bytes": 76283,
+    "sha256": "FDE115235D0094638BEF62E785456707F1AC41E05DCF35614903B16A0A43C5F1",
+    "classification": "Required reproducibility",
+    "purpose": "Isolated proposal, harness, generated input or reproducibility evidence",
+    "instances": 100,
+    "scripts": 29,
+    "meshParts": 0,
+    "classes": {
+      "AnimationFromVideoCreatorService": 1,
+      "AssetService": 1,
+      "AvatarSettings": 1,
+      "BubbleChatConfiguration": 1,
+      "CSGDictionaryService": 1,
+      "Camera": 1,
+      "ChannelTabsConfiguration": 1,
+      "Chat": 1,
+      "ChatInputBarConfiguration": 1,
+      "ChatWindowConfiguration": 1,
+      "CollectionService": 1,
+      "ContextActionService": 1,
+      "CookiesService": 1,
+      "Debris": 1,
+      "Folder": 8,
+      "GamePassService": 1,
+      "GuidRegistryService": 1,
+      "HttpService": 1,
+      "InsertService": 1,
+      "Instance": 4,
+      "Lighting": 1,
+      "LocalScript": 1,
+      "LocalizationService": 1,
+      "LodDataService": 1,
+      "LuaWebService": 1,
+      "MaterialService": 1,
+      "ModuleScript": 26,
+      "NonReplicatedCSGDictionaryService": 1,
+      "Packages": 1,
+      "PermissionsService": 1,
+      "PhysicsService": 1,
+      "PlayerEmulatorService": 1,
+      "Players": 1,
+      "ProcessInstancePhysicsService": 1,
+      "ReplicatedFirst": 1,
+      "ReplicatedStorage": 1,
+      "Script": 2,
+      "ScriptService": 1,
+      "Selection": 1,
+      "SerializationService": 1,
+      "ServerScriptService": 1,
+      "ServerStorage": 1,
+      "ServiceVisibilityService": 1,
+      "SoundService": 1,
+      "StarterCharacterScripts": 1,
+      "StarterGui": 1,
+      "StarterPack": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "StringValue": 1,
+      "StudioData": 1,
+      "TeleportService": 1,
+      "Terrain": 1,
+      "TestService": 1,
+      "TextChatService": 1,
+      "TimerService": 1,
+      "TouchInputService": 1,
+      "TweenService": 1,
+      "VRService": 1,
+      "VideoCaptureService": 1,
+      "VideoScreenCaptureService": 1,
+      "VideoService": 1,
+      "VirtualInputManager": 1,
+      "Workspace": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "C9A7D1390AEEBFDEACA6FE5B70C8090BBB22AF183045D6344C52D163C2B50576"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "1C7C7A8DA69C97673499FB3AC8A497F6D043DB0565AD2850CE376D24932D2E0E"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "ServerScriptService.UnitTestRunner",
+        "sha256": "09E50362A7A1BBF5B9C8EC9AF929929F02860FCCE563CA5F486EE40D81606714"
+      },
+      {
+        "path": "ServerStorage.UnitTest.BarrierAdapter",
+        "sha256": "85D179705C39FEE9AAD14669138CC37D80AD5671EF4F92B5967FA5224797FDB3"
+      },
+      {
+        "path": "ServerStorage.UnitTest.Cases.Review_Test",
+        "sha256": "DC6FE2C2E9D4BC64C654072B4DD226FEBEE3F8D614DB21E378AB277454B32A85"
+      },
+      {
+        "path": "ServerStorage.UnitTest.Cases.TransactionRecovery_Test",
+        "sha256": "D525046D48383705295B64EB1276580ADFF59D9307534B24D5AF0BCA51673F65"
+      },
+      {
+        "path": "ServerStorage.UnitTest.Fixture",
+        "sha256": "999D9942E114D8A582FFEFC79D278A22EFAA882B7C0A340706D561CCE9AE7505"
+      },
+      {
+        "path": "ServerStorage.UnitTest.NativeTemplate.DataStoreAdapter",
+        "sha256": "1B94D9FDD2EAF7771B187805DB8B9354D02F2A6125AFA825B8989E7F229B6CF6"
+      },
+      {
+        "path": "ServerStorage.UnitTest.NativeTemplate.FakeStore",
+        "sha256": "6C78A7F4BB495DDCE06251056543B9AF48A559A665875081146E601F5341628F"
+      },
+      {
+        "path": "ServerStorage.UnitTest.NativeTemplate.MockPersistence",
+        "sha256": "ED1FAE0584A01D146469D58A79C373FDCD58766CBFDB1D7A715F025F674BD3C0"
+      },
+      {
+        "path": "ServerStorage.UnitTest.NativeTemplate.ProfileService",
+        "sha256": "628AF9F1005DA00282C5BDC7DE7379EB0F5C0A9001BBF55F812DC25AAA855319"
+      },
+      {
+        "path": "ServerStorage.UnitTest.NativeTemplate.StorageConfig",
+        "sha256": "0B3AA8324657228843A82CDB8F7632388CE01ADDBC8D093C14D194748E8AB6CF"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.DataStoreAdapter",
+        "sha256": "EAD563AFC76D36DAE0DF27671E3DEE6A1069221EF7178A922B3AB57EAEE90837"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.MockPersistence",
+        "sha256": "D48A740AB1446F0C481BC55A7F5E11687F386D9CBCC9C8C34855A69CD12B8EF5"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.ProfileService",
+        "sha256": "628AF9F1005DA00282C5BDC7DE7379EB0F5C0A9001BBF55F812DC25AAA855319"
+      },
+      {
+        "path": "ServerStorage.UnitTest.ProposalTemplate.StorageConfig",
+        "sha256": "0B3AA8324657228843A82CDB8F7632388CE01ADDBC8D093C14D194748E8AB6CF"
+      },
+      {
+        "path": "ServerStorage.UnitTest.RealMockTemplate.DataStoreAdapter",
+        "sha256": "EAD563AFC76D36DAE0DF27671E3DEE6A1069221EF7178A922B3AB57EAEE90837"
+      },
+      {
+        "path": "ServerStorage.UnitTest.RealMockTemplate.MockPersistence",
+        "sha256": "1C7C7A8DA69C97673499FB3AC8A497F6D043DB0565AD2850CE376D24932D2E0E"
+      },
+      {
+        "path": "ServerStorage.UnitTest.RealMockTemplate.ProfileService",
+        "sha256": "628AF9F1005DA00282C5BDC7DE7379EB0F5C0A9001BBF55F812DC25AAA855319"
+      },
+      {
+        "path": "ServerStorage.UnitTest.RealMockTemplate.StorageConfig",
+        "sha256": "0B3AA8324657228843A82CDB8F7632388CE01ADDBC8D093C14D194748E8AB6CF"
+      },
+      {
+        "path": "ServerStorage.UnitTest.RunUnitTest",
+        "sha256": "F01421F9A148DADB0EE75C413A2B982CE6C24CCE4B6B6E4A58D755E9DD5D3EE4"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-final-check.rbxlx",
+    "bytes": 45951,
+    "sha256": "BE45988992146534D3EE22FA351F2715C729BDC9FAB0D45B81112D6C10EEBC37",
+    "classification": "Duplicate",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 17,
+    "scripts": 10,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 8,
+      "ServerScriptService": 1,
+      "Script": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "C9A7D1390AEEBFDEACA6FE5B70C8090BBB22AF183045D6344C52D163C2B50576"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "1C7C7A8DA69C97673499FB3AC8A497F6D043DB0565AD2850CE376D24932D2E0E"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain pending final cleanup manifest"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-prototype-003-final.rbxlx",
+    "bytes": 28111,
+    "sha256": "CBA0AB11AE3FBBD8A0552F48385B3B6F2ACA7AAEC145599EC54001EA6E68547F",
+    "classification": "Required reproducibility",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 14,
+    "scripts": 7,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 5,
+      "ServerScriptService": 1,
+      "Script": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "140D3A44196309A75A0C93F88E22A3A33FBB805DED9B9B9BCA038E7138AA57DF"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "EEB06FF4A287CF9607D8414FA970EF77A76A36C900FC909AD7AED17BF3D50707"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "35C02A230AA9EF2AE83048ABE1BE416058F34B208F4931BCD8FF25D6702510C4"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-prototype-003.rbxlx",
+    "bytes": 27466,
+    "sha256": "7A093D8E9BE39B2470BFAC9DB5D78AF21E1CE9291538998EFC35048788585A85",
+    "classification": "Required reproducibility",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 14,
+    "scripts": 7,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 5,
+      "ServerScriptService": 1,
+      "Script": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "4671C59B7A9A0DE0A4BF48EACC4E2D6A633F7BD4249B64EE939DABF9E1656535"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "EEB06FF4A287CF9607D8414FA970EF77A76A36C900FC909AD7AED17BF3D50707"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "77CD312B22F6E66D4BEC02E9842D589D1CAFE2FD95E7BF54EDE55AA1FC813AA4"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-security-review.rbxlx",
+    "bytes": 32556,
+    "sha256": "6A65BE3E1BB0B37530FC67DF44D5B2206AE360756F34035F8F100E1FD5E6A68E",
+    "classification": "Required reproducibility",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 14,
+    "scripts": 7,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 5,
+      "ServerScriptService": 1,
+      "Script": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "2F6B368BEC1DEFFA5F33608E445410A1C8DD3F9DD32C28B30DE0BD2A19D78FDB"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "617559067D5FA4A08F273819E46214E6AFC47F119624EF942A9AF761A1211464"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "35C02A230AA9EF2AE83048ABE1BE416058F34B208F4931BCD8FF25D6702510C4"
+      }
+    ],
+    "action": "Retain"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\steal-nightmare-asset-check.rbxlx",
+    "bytes": 45951,
+    "sha256": "BE45988992146534D3EE22FA351F2715C729BDC9FAB0D45B81112D6C10EEBC37",
+    "classification": "Duplicate",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 17,
+    "scripts": 10,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 8,
+      "ServerScriptService": 1,
+      "Script": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "C9A7D1390AEEBFDEACA6FE5B70C8090BBB22AF183045D6344C52D163C2B50576"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "1C7C7A8DA69C97673499FB3AC8A497F6D043DB0565AD2850CE376D24932D2E0E"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain pending final cleanup manifest"
+  },
+  {
+    "path": "C:\\Users\\Habib\\AppData\\Local\\Temp\\steal-nightmare-check.rbxlx",
+    "bytes": 45951,
+    "sha256": "BE45988992146534D3EE22FA351F2715C729BDC9FAB0D45B81112D6C10EEBC37",
+    "classification": "Duplicate",
+    "purpose": "Historical milestone, source-check composition or backup, not current baseline",
+    "instances": 17,
+    "scripts": 10,
+    "meshParts": 0,
+    "classes": {
+      "ReplicatedStorage": 1,
+      "Folder": 3,
+      "ModuleScript": 8,
+      "ServerScriptService": 1,
+      "Script": 1,
+      "StarterPlayer": 1,
+      "StarterPlayerScripts": 1,
+      "LocalScript": 1
+    },
+    "scriptHashes": [
+      {
+        "path": "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+        "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+      },
+      {
+        "path": "ReplicatedStorage.NightmareShared.GameConfig",
+        "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "sha256": "C9A7D1390AEEBFDEACA6FE5B70C8090BBB22AF183045D6344C52D163C2B50576"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.DataStoreAdapter",
+        "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.MockPersistence",
+        "sha256": "1C7C7A8DA69C97673499FB3AC8A497F6D043DB0565AD2850CE376D24932D2E0E"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.NightmareServer",
+        "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+      },
+      {
+        "path": "ServerScriptService.NightmareServer.StorageConfig",
+        "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+      },
+      {
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+      }
+    ],
+    "action": "Retain pending final cleanup manifest"
+  }
+]

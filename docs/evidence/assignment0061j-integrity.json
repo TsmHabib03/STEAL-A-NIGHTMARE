@@ -1,0 +1,590 @@
+{
+  "checkedAt": "2026-12-29T15:07:39.1778894+08:00",
+  "files": [
+    {
+      "path": "assets\\eggs\\Nightmare_Egg_v001\\FirstPass\\Nightmare_Egg_v001.blend",
+      "before": "3896846D56B40D1D0D53B82073445E49DDF869B06496114ABF5B68866FC7737F",
+      "after": "3896846D56B40D1D0D53B82073445E49DDF869B06496114ABF5B68866FC7737F",
+      "unchanged": true
+    },
+    {
+      "path": "Assignment006_2\\Dreamyard-006_2-QA.rbxl",
+      "before": "4190F8C0FE47D2AA98F78B235F7CDA9DE123DB5612034C98D22805E905687666",
+      "after": "4190F8C0FE47D2AA98F78B235F7CDA9DE123DB5612034C98D22805E905687666",
+      "unchanged": true
+    },
+    {
+      "path": "Assignment006-Isolated\\default.project.json",
+      "before": "3C6580E0255740EEE71DE9CF8B174F32B7E604006BAAB66631E2EA89AC863EF1",
+      "after": "3C6580E0255740EEE71DE9CF8B174F32B7E604006BAAB66631E2EA89AC863EF1",
+      "unchanged": true
+    },
+    {
+      "path": "Assignment006-Isolated\\Recovery0061I\\INVARIANTS.md",
+      "before": "8FD8A3418438720D6715DF888A71CFD03385BD4FB07743F41E41786FE97C3E77",
+      "after": "8FD8A3418438720D6715DF888A71CFD03385BD4FB07743F41E41786FE97C3E77",
+      "unchanged": true
+    },
+    {
+      "path": "Assignment006-Isolated\\Recovery0061I\\src\\server\\ProfileService.lua",
+      "before": "C66E95CA122ABD123C9C676B587EDE1362C8465DA4792EE9BFE92FAE72DEBF26",
+      "after": "C66E95CA122ABD123C9C676B587EDE1362C8465DA4792EE9BFE92FAE72DEBF26",
+      "unchanged": true
+    },
+    {
+      "path": "Assignment006-Isolated\\src\\client\\NightmareClient.client.lua",
+      "before": "07C91DDC09EC31ECA3E1EB9A75E2F4F45EF7496086AC1A9578280C2E70D0A10A",
+      "after": "07C91DDC09EC31ECA3E1EB9A75E2F4F45EF7496086AC1A9578280C2E70D0A10A",
+      "unchanged": true
+    },
+    {
+      "path": "Assignment006-Isolated\\src\\server\\CollectionService.lua",
+      "before": "A6AEBA550D524B9C59488065085B1FE8F31BCB3E1110603E00654964ED5740A9",
+      "after": "A6AEBA550D524B9C59488065085B1FE8F31BCB3E1110603E00654964ED5740A9",
+      "unchanged": true
+    },
+    {
+      "path": "Assignment006-Isolated\\src\\server\\CreatureModel.lua",
+      "before": "7F43CB394F40330C0699A064C1B04C19CC9C507B0E13A66E08EAA203BFF32B70",
+      "after": "7F43CB394F40330C0699A064C1B04C19CC9C507B0E13A66E08EAA203BFF32B70",
+      "unchanged": true
+    },
+    {
+      "path": "Assignment006-Isolated\\src\\server\\DataStoreAdapter.lua",
+      "before": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8",
+      "after": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8",
+      "unchanged": true
+    },
+    {
+      "path": "Assignment006-Isolated\\src\\server\\MockPersistence.lua",
+      "before": "895CEE3B4C0609B3FEBB4E9E950CE9580CCE20B26FCCDEA2AAF910C037C79709",
+      "after": "895CEE3B4C0609B3FEBB4E9E950CE9580CCE20B26FCCDEA2AAF910C037C79709",
+      "unchanged": true
+    },
+    {
+      "path": "Assignment006-Isolated\\src\\server\\NightmareServer.server.lua",
+      "before": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75",
+      "after": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75",
+      "unchanged": true
+    },
+    {
+      "path": "Assignment006-Isolated\\src\\server\\ProfileService.lua",
+      "before": "DE6D61FA3A9AE5FC25FB4C5B6B8C0488960BDEFE3EA477B79DBEBA967E333076",
+      "after": "DE6D61FA3A9AE5FC25FB4C5B6B8C0488960BDEFE3EA477B79DBEBA967E333076",
+      "unchanged": true
+    },
+    {
+      "path": "Assignment006-Isolated\\src\\server\\StorageConfig.lua",
+      "before": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F",
+      "after": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F",
+      "unchanged": true
+    },
+    {
+      "path": "Assignment006-Isolated\\src\\shared\\CreatureDefinitions.lua",
+      "before": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8",
+      "after": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8",
+      "unchanged": true
+    },
+    {
+      "path": "Assignment006-Isolated\\src\\shared\\GameConfig.lua",
+      "before": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8",
+      "after": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\architecture\\AbbeyWall.blend",
+      "before": "E2A6687D35C2CB009A74F223A3BE6E5918A1F54D9A1FB584BD58D11BCEAC0430",
+      "after": "E2A6687D35C2CB009A74F223A3BE6E5918A1F54D9A1FB584BD58D11BCEAC0430",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\architecture\\BrokenArch.blend",
+      "before": "FA73AB8B87358E268111A1D939B03A910E0366F944C68FD9979625A6873504AC",
+      "after": "FA73AB8B87358E268111A1D939B03A910E0366F944C68FD9979625A6873504AC",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\architecture\\Pillar.blend",
+      "before": "24E0565229B9FB4DB8C9519FE0D04F7088274AED65030605C927B00F9F077059",
+      "after": "24E0565229B9FB4DB8C9519FE0D04F7088274AED65030605C927B00F9F077059",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\architecture\\Rubble.blend",
+      "before": "B1035E91DACD733527FB5A7EFC56824EE9A06CAD0BE5137BD0145F23F9FF9DC8",
+      "after": "B1035E91DACD733527FB5A7EFC56824EE9A06CAD0BE5137BD0145F23F9FF9DC8",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\architecture\\SanctuaryGate.blend",
+      "before": "99C36A94E4527A0044DF097C4D1A317D450A9D24396ABC45D822EF847B8D8665",
+      "after": "99C36A94E4527A0044DF097C4D1A317D450A9D24396ABC45D822EF847B8D8665",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\decorations\\Birdbath.blend",
+      "before": "7853D5C3EAB401D382217B8D992680D343E276B86F879500EC56E12396694CE3",
+      "after": "7853D5C3EAB401D382217B8D992680D343E276B86F879500EC56E12396694CE3",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\decorations\\Chain.blend",
+      "before": "465C2B56BC54D3924487CBC8D6AFDACDDB242C71D7DA707ABAB612462F48B0AF",
+      "after": "465C2B56BC54D3924487CBC8D6AFDACDDB242C71D7DA707ABAB612462F48B0AF",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\decorations\\Lamplighter.blend",
+      "before": "5BB01EE108C01FD171626F4160410B06E8AF44D004CB383DFE83F3605AE5B89E",
+      "after": "5BB01EE108C01FD171626F4160410B06E8AF44D004CB383DFE83F3605AE5B89E",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\decorations\\Pendant.blend",
+      "before": "418EC8AB82F01543AA0CCE85A9C4BC5DBB0313D34ACD534EC46620D99B483177",
+      "after": "418EC8AB82F01543AA0CCE85A9C4BC5DBB0313D34ACD534EC46620D99B483177",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\decorations\\Shard.blend",
+      "before": "56672DF09AF8E898A2D0BFFAF411C109289459B7584D280B856FF45B1C787F90",
+      "after": "56672DF09AF8E898A2D0BFFAF411C109289459B7584D280B856FF45B1C787F90",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\decorations\\Sign.blend",
+      "before": "F4DB0ADA352FB68994894A7CF6A4434CDA0F60268B6A2968CE8E6B93D4DA936D",
+      "after": "F4DB0ADA352FB68994894A7CF6A4434CDA0F60268B6A2968CE8E6B93D4DA936D",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\decorations\\Watcher.blend",
+      "before": "45FF0DDA5D89BA48B014BC31DCADBFD9EBAB454DA6799B60DF9F0A1CE9D62BD1",
+      "after": "45FF0DDA5D89BA48B014BC31DCADBFD9EBAB454DA6799B60DF9F0A1CE9D62BD1",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\landmarks\\Elder.blend",
+      "before": "A9972D121090C065CBDEBA8F6B151F8D2DED0687A193DFDD6AF70A094B2A783B",
+      "after": "A9972D121090C065CBDEBA8F6B151F8D2DED0687A193DFDD6AF70A094B2A783B",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\landmarks\\Inlay.blend",
+      "before": "83B07F919D30EC4C6FE8E3764F9C9996F93D49F52563BBB2D2D092D76A1B6A65",
+      "after": "83B07F919D30EC4C6FE8E3764F9C9996F93D49F52563BBB2D2D092D76A1B6A65",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\landmarks\\Skywell.blend",
+      "before": "091C2F9C189056278E6BD5E99ECA7BC9F6A9B9F9737467F776BF6BE2AE31A18E",
+      "after": "091C2F9C189056278E6BD5E99ECA7BC9F6A9B9F9737467F776BF6BE2AE31A18E",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\plots\\Seal01.blend",
+      "before": "1941A27A971A696ABD7391603A837E61EB7E7D1054278FC7364B3C28263C6808",
+      "after": "1941A27A971A696ABD7391603A837E61EB7E7D1054278FC7364B3C28263C6808",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\plots\\Seal02.blend",
+      "before": "812DDACDA8E39F71F949C1F370669E13FB1D4DCBD8CCC36889A0677AF2442EAF",
+      "after": "812DDACDA8E39F71F949C1F370669E13FB1D4DCBD8CCC36889A0677AF2442EAF",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\plots\\Seal03.blend",
+      "before": "CD78B3691845430D835C87B3904CA0BAC1B9F038A8375157AAC049D8970B50EF",
+      "after": "CD78B3691845430D835C87B3904CA0BAC1B9F038A8375157AAC049D8970B50EF",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\plots\\Seal04.blend",
+      "before": "1CD892A08F2DAB6022F48C0DF4EAB48AF64C0E780BC86540D2CAC2551396ADCC",
+      "after": "1CD892A08F2DAB6022F48C0DF4EAB48AF64C0E780BC86540D2CAC2551396ADCC",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\plots\\Seal05.blend",
+      "before": "92B9F0E76F67F0DF91CE66467FA541706D735ED41D9B116C990CA0CB469D8E9C",
+      "after": "92B9F0E76F67F0DF91CE66467FA541706D735ED41D9B116C990CA0CB469D8E9C",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\plots\\Seal06.blend",
+      "before": "BF35FE9E96CDA5A5E58D4663486AC4F7BC91CC12D0CD623FD6893F3B9535992F",
+      "after": "BF35FE9E96CDA5A5E58D4663486AC4F7BC91CC12D0CD623FD6893F3B9535992F",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\plots\\Terrace.blend",
+      "before": "1C9E1BC8530BEAD8A1A300DE5C1A6BC41A4B608BE7ED54C3EA9DD7C2283EF9B5",
+      "after": "1C9E1BC8530BEAD8A1A300DE5C1A6BC41A4B608BE7ED54C3EA9DD7C2283EF9B5",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\terrain\\Bank.blend",
+      "before": "34A60C81C95A4C3ECBB9F66BEAB69604FF5F082B9DC279628E3E80880F5FA2B1",
+      "after": "34A60C81C95A4C3ECBB9F66BEAB69604FF5F082B9DC279628E3E80880F5FA2B1",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\terrain\\Court.blend",
+      "before": "EA4315B9641B552056D6D50B37546A2338F2D5B090F63CECA6FA2659745AC889",
+      "after": "EA4315B9641B552056D6D50B37546A2338F2D5B090F63CECA6FA2659745AC889",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\terrain\\Curb.blend",
+      "before": "7C43657BB6D0DF07D720B64CDCD899E6CFF1C6B24798CBE10C98804A11F2659D",
+      "after": "7C43657BB6D0DF07D720B64CDCD899E6CFF1C6B24798CBE10C98804A11F2659D",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\terrain\\Moss.blend",
+      "before": "AE36BE993CD0DC57A747688684E183D8BAE1AE9DBF90E7E8EA6BF4928DF2A1CD",
+      "after": "AE36BE993CD0DC57A747688684E183D8BAE1AE9DBF90E7E8EA6BF4928DF2A1CD",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\terrain\\Scree.blend",
+      "before": "39C27BF42EC69B0E4A6709BD894FCCC0289E6BBEBACC5F3A8DBDCBFB6C3459F3",
+      "after": "39C27BF42EC69B0E4A6709BD894FCCC0289E6BBEBACC5F3A8DBDCBFB6C3459F3",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\terrain\\Underlay.blend",
+      "before": "31F88218F21C023CA97EBC45132D14B3A0228EED903B9D56436C43B3FEDDC4FD",
+      "after": "31F88218F21C023CA97EBC45132D14B3A0228EED903B9D56436C43B3FEDDC4FD",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\terrain\\Walk26.blend",
+      "before": "8E6D9F71BD4465A5EF8017D6B5D16513329BB5332D3828FD3FF5EC6D87F68F9B",
+      "after": "8E6D9F71BD4465A5EF8017D6B5D16513329BB5332D3828FD3FF5EC6D87F68F9B",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\terrain\\WalkShort.blend",
+      "before": "57534920FEAD019C1EC6DB2A4756C4C5FCA411328AD13E79A07E86A221EEF9B2",
+      "after": "57534920FEAD019C1EC6DB2A4756C4C5FCA411328AD13E79A07E86A221EEF9B2",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\vegetation\\Caps.blend",
+      "before": "B55395F036BED2D3018B788B7A4876F85C74EBDEA4B3E7CD3D17AFA5F000525E",
+      "after": "B55395F036BED2D3018B788B7A4876F85C74EBDEA4B3E7CD3D17AFA5F000525E",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\vegetation\\DreamBloom.blend",
+      "before": "6AE9051996C6C488C8E00DB2475D1DC9D55E7D5CDBDDE16AB0CBCD5C5942B17B",
+      "after": "6AE9051996C6C488C8E00DB2475D1DC9D55E7D5CDBDDE16AB0CBCD5C5942B17B",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\vegetation\\Fern.blend",
+      "before": "804308A583CEE93AA43FB6C3092BDE9594445B92F74C7D4C6EED2E4813E65EB9",
+      "after": "804308A583CEE93AA43FB6C3092BDE9594445B92F74C7D4C6EED2E4813E65EB9",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\vegetation\\Grove.blend",
+      "before": "88B566C9702C83938CACEC4CE5E47C02D9CDD7946BF961F1FB59E25171389BD8",
+      "after": "88B566C9702C83938CACEC4CE5E47C02D9CDD7946BF961F1FB59E25171389BD8",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\vegetation\\Hedge.blend",
+      "before": "1791EB45FAB6BD7F4BFE0FEACA712CB3BE429B0F1B3CCDE8202B90992086AF08",
+      "after": "1791EB45FAB6BD7F4BFE0FEACA712CB3BE429B0F1B3CCDE8202B90992086AF08",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\vegetation\\Root.blend",
+      "before": "2587380A5FEF62DD447226BA2EE2907A1B9A8C724CCB68DBE5D36860577429E2",
+      "after": "2587380A5FEF62DD447226BA2EE2907A1B9A8C724CCB68DBE5D36860577429E2",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\vegetation\\Sedge.blend",
+      "before": "018052E3D82B431C2814F40FCDDC1641946C94C02535C1D677105CC643673487",
+      "after": "018052E3D82B431C2814F40FCDDC1641946C94C02535C1D677105CC643673487",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\vegetation\\Snag.blend",
+      "before": "DB8CD6271014C8976C86262BD6AC1DF82E2A41D10EB910181E0CE4D0DC46465C",
+      "after": "DB8CD6271014C8976C86262BD6AC1DF82E2A41D10EB910181E0CE4D0DC46465C",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\Forgotten_Dreamyard_Review.blend",
+      "before": "88A2EA3A930B7CEC6A61E4213DADA07A81EDCAA0CC7D9F0141A3420A272CD173",
+      "after": "88A2EA3A930B7CEC6A61E4213DADA07A81EDCAA0CC7D9F0141A3420A272CD173",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\environment\\Forgotten_Dreamyard\\Forgotten_Dreamyard.blend",
+      "before": "DDF447191264DC64F8A7FD3B994F9699768920194736379659DBF5009FE644DE",
+      "after": "DDF447191264DC64F8A7FD3B994F9699768920194736379659DBF5009FE644DE",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\models\\Nightmare_Egg_v001.blend",
+      "before": "FD3A05785CB4E5D549B06CC99CC3EFA4ECC77A5A6F24018EFE0328733750040E",
+      "after": "FD3A05785CB4E5D549B06CC99CC3EFA4ECC77A5A6F24018EFE0328733750040E",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\models\\NM001_Tucklet_v003.blend",
+      "before": "E1403DB8AA9D81BE546354AD9811719024DAB59879335FC1C57E6A2847E6320F",
+      "after": "E1403DB8AA9D81BE546354AD9811719024DAB59879335FC1C57E6A2847E6320F",
+      "unchanged": true
+    },
+    {
+      "path": "blender\\models\\Tucklet.blend",
+      "before": "330FD3515A608655FF0C035CA33E379C96F574E2AE2F25EF39E8B8CCF7E9BE8F",
+      "after": "330FD3515A608655FF0C035CA33E379C96F574E2AE2F25EF39E8B8CCF7E9BE8F",
+      "unchanged": true
+    },
+    {
+      "path": "default.project.json",
+      "before": "3C6580E0255740EEE71DE9CF8B174F32B7E604006BAAB66631E2EA89AC863EF1",
+      "after": "3C6580E0255740EEE71DE9CF8B174F32B7E604006BAAB66631E2EA89AC863EF1",
+      "unchanged": true
+    },
+    {
+      "path": "docs/ASSIGNMENT_006_1R_FINAL_COMPLETION.md",
+      "before": "29624053F455917159BABA593BBB0829675B89810B69FED0011ACC0FE33BFD03",
+      "after": "29624053F455917159BABA593BBB0829675B89810B69FED0011ACC0FE33BFD03",
+      "unchanged": true
+    },
+    {
+      "path": "docs/ASSIGNMENT_006_1R_I_TRANSACTION_RECOVERY.md",
+      "before": "1482FF7E0E701F718DA06B5731C73B0247E9821733912BA96E853728FA11918E",
+      "after": "1482FF7E0E701F718DA06B5731C73B0247E9821733912BA96E853728FA11918E",
+      "unchanged": true
+    },
+    {
+      "path": "docs/ASSIGNMENT_006_1R_REFUND_REPAIR.md",
+      "before": "8DEB052FD5540CF183039E96F139322A87024262F709EA563260318F16A9BB5B",
+      "after": "8DEB052FD5540CF183039E96F139322A87024262F709EA563260318F16A9BB5B",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\ASSIGNMENT_006_1R_HARNESS_INVESTIGATION.md",
+      "before": "562A0C03ED0D1545B95100C456436BE9DB5447CE618697F9281A1F35B141B417",
+      "after": "562A0C03ED0D1545B95100C456436BE9DB5447CE618697F9281A1F35B141B417",
+      "unchanged": true
+    },
+    {
+      "path": "Forgotten-Dreamyard-005-Isolated.rbxl",
+      "before": "0E9A79686BBF26C69C10019F5327A8F513EEE0E04CD1118B09818E40999DFD4D",
+      "after": "0E9A79686BBF26C69C10019F5327A8F513EEE0E04CD1118B09818E40999DFD4D",
+      "unchanged": true
+    },
+    {
+      "path": "Forgotten-Dreamyard-005.1-Collision.rbxl",
+      "before": "7B9782AF4EDC4A8420FAA95EF001741A158847AA8CCD9055ECDCC71BCD11159E",
+      "after": "7B9782AF4EDC4A8420FAA95EF001741A158847AA8CCD9055ECDCC71BCD11159E",
+      "unchanged": true
+    },
+    {
+      "path": "Forgotten-Dreamyard-006-Egg-Tucklet-Integration.rbxl",
+      "before": "7D9D1F1FE7ABECC092BADE90F571C53FA16CC3CE33DEB5F0C99BDF19895E9E25",
+      "after": "7D9D1F1FE7ABECC092BADE90F571C53FA16CC3CE33DEB5F0C99BDF19895E9E25",
+      "unchanged": true
+    },
+    {
+      "path": "Forgotten-Dreamyard-006-UNIFIED-FULLMAP.rbxl",
+      "before": "2583EBB5E967A75D8877EC19FC21B7D3DB8AF365549B18C866626A205524918B",
+      "after": "2583EBB5E967A75D8877EC19FC21B7D3DB8AF365549B18C866626A205524918B",
+      "unchanged": true
+    },
+    {
+      "path": "Place1.rbxl",
+      "before": "5B9D2D28990BEC878B8A49F15EF944C23EECB78B3CC0E5095CD3F688701E9845",
+      "after": "5B9D2D28990BEC878B8A49F15EF944C23EECB78B3CC0E5095CD3F688701E9845",
+      "unchanged": true
+    },
+    {
+      "path": "src\\client\\NightmareClient.client.lua",
+      "before": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E",
+      "after": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E",
+      "unchanged": true
+    },
+    {
+      "path": "src\\server\\CollectionService.lua",
+      "before": "1F968C91FA6E5F8832E268922F8E16AB6AFE81AE01025A9F5F61E1F0A770CD8B",
+      "after": "1F968C91FA6E5F8832E268922F8E16AB6AFE81AE01025A9F5F61E1F0A770CD8B",
+      "unchanged": true
+    },
+    {
+      "path": "src\\server\\CreatureModel.lua",
+      "before": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C",
+      "after": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C",
+      "unchanged": true
+    },
+    {
+      "path": "src\\server\\DataStoreAdapter.lua",
+      "before": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8",
+      "after": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8",
+      "unchanged": true
+    },
+    {
+      "path": "src\\server\\MockPersistence.lua",
+      "before": "1C7C7A8DA69C97673499FB3AC8A497F6D043DB0565AD2850CE376D24932D2E0E",
+      "after": "1C7C7A8DA69C97673499FB3AC8A497F6D043DB0565AD2850CE376D24932D2E0E",
+      "unchanged": true
+    },
+    {
+      "path": "src\\server\\NightmareServer.server.lua",
+      "before": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75",
+      "after": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75",
+      "unchanged": true
+    },
+    {
+      "path": "src\\server\\ProfileService.lua",
+      "before": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015",
+      "after": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015",
+      "unchanged": true
+    },
+    {
+      "path": "src\\server\\StorageConfig.lua",
+      "before": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F",
+      "after": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F",
+      "unchanged": true
+    },
+    {
+      "path": "src\\shared\\CreatureDefinitions.lua",
+      "before": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8",
+      "after": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8",
+      "unchanged": true
+    },
+    {
+      "path": "src\\shared\\GameConfig.lua",
+      "before": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8",
+      "after": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8",
+      "unchanged": true
+    },
+    {
+      "path": "STEAL-A-NIGHTMARE-Prototype-001.rbxl",
+      "before": "1B8F04B8718BE7EC7B9EB7E0F1AC070666023C12AF6AECEBE812446AEF80C87C",
+      "after": "1B8F04B8718BE7EC7B9EB7E0F1AC070666023C12AF6AECEBE812446AEF80C87C",
+      "unchanged": true
+    },
+    {
+      "path": "STEAL-A-NIGHTMARE-Prototype-002.1-Backup.rbxl",
+      "before": "1B8F04B8718BE7EC7B9EB7E0F1AC070666023C12AF6AECEBE812446AEF80C87C",
+      "after": "1B8F04B8718BE7EC7B9EB7E0F1AC070666023C12AF6AECEBE812446AEF80C87C",
+      "unchanged": true
+    },
+    {
+      "path": "STEAL-A-NIGHTMARE-Prototype-003.1.rbxl",
+      "before": "E972429F11FCED3BB5641422C34D4737C637276B17E37390AB478AFEAB8E5C26",
+      "after": "E972429F11FCED3BB5641422C34D4737C637276B17E37390AB478AFEAB8E5C26",
+      "unchanged": true
+    },
+    {
+      "path": "STEAL-A-NIGHTMARE-Prototype-003.1A.rbxl",
+      "before": "CDD448AC4B860E83957DF1EB4E281BCB7EB55E5B83229D00D1DA8C5E4E3157FC",
+      "after": "CDD448AC4B860E83957DF1EB4E281BCB7EB55E5B83229D00D1DA8C5E4E3157FC",
+      "unchanged": true
+    },
+    {
+      "path": "STEAL-A-NIGHTMARE-Tucklet-v003-LocalImport-Test.rbxl",
+      "before": "CDD448AC4B860E83957DF1EB4E281BCB7EB55E5B83229D00D1DA8C5E4E3157FC",
+      "after": "CDD448AC4B860E83957DF1EB4E281BCB7EB55E5B83229D00D1DA8C5E4E3157FC",
+      "unchanged": true
+    },
+    {
+      "path": "STEAL-A-NIGHTMARE-Tucklet-v003-Test.rbxl",
+      "before": "CDD448AC4B860E83957DF1EB4E281BCB7EB55E5B83229D00D1DA8C5E4E3157FC",
+      "after": "CDD448AC4B860E83957DF1EB4E281BCB7EB55E5B83229D00D1DA8C5E4E3157FC",
+      "unchanged": true
+    },
+    {
+      "path": "tests\\economy-harness\\BarrierAdapter.lua",
+      "before": "8605F4AF7A50E6CFC00AA1D4819E17ECF2F6286B91E2CBE3115EA37EF9188B96",
+      "after": "8605F4AF7A50E6CFC00AA1D4819E17ECF2F6286B91E2CBE3115EA37EF9188B96",
+      "unchanged": true
+    },
+    {
+      "path": "tests\\economy-harness\\BuildHarness.ps1",
+      "before": "1BA7E265B6AAD936240421E3DFA1A8103E44C004EDEA8AFD3A28FD17D598F111",
+      "after": "1BA7E265B6AAD936240421E3DFA1A8103E44C004EDEA8AFD3A28FD17D598F111",
+      "unchanged": true
+    },
+    {
+      "path": "tests\\economy-harness\\Fixture.lua",
+      "before": "BCD2B6C269F1D3AB3B3FF389AB181D4368D5D67CC32243C9B453492266E983D9",
+      "after": "BCD2B6C269F1D3AB3B3FF389AB181D4368D5D67CC32243C9B453492266E983D9",
+      "unchanged": true
+    },
+    {
+      "path": "tests\\economy-harness\\ProfileService_Test.lua",
+      "before": "20824C4CCF25680C3A8E6A421D4663D87D67C5C566B6F0B1A1B6981DB6DC8D1B",
+      "after": "20824C4CCF25680C3A8E6A421D4663D87D67C5C566B6F0B1A1B6981DB6DC8D1B",
+      "unchanged": true
+    },
+    {
+      "path": "tests\\economy-harness\\README.md",
+      "before": "8FD1FBD684A678669DE129A2DA1B5B8CA7511660FCA00DC1DFFEF35634B2087D",
+      "after": "8FD1FBD684A678669DE129A2DA1B5B8CA7511660FCA00DC1DFFEF35634B2087D",
+      "unchanged": true
+    },
+    {
+      "path": "tests\\economy-harness\\RunUnitTest.lua",
+      "before": "E99AA26FAAAA15D57C6346CC354E1B61C1E632F1EAEC16DED8D579D9D559783D",
+      "after": "E99AA26FAAAA15D57C6346CC354E1B61C1E632F1EAEC16DED8D579D9D559783D",
+      "unchanged": true
+    },
+    {
+      "path": "tests\\economy-recovery\\BarrierAdapter.lua",
+      "before": "599286D961A0AFACFFAD445FDD100CF2D56B626ABD7D076AF2B136202F80FFD1",
+      "after": "599286D961A0AFACFFAD445FDD100CF2D56B626ABD7D076AF2B136202F80FFD1",
+      "unchanged": true
+    },
+    {
+      "path": "tests\\economy-recovery\\BuildHarness.ps1",
+      "before": "7C02ECDC15A96209E2D15F846FE904FE324CC5CACE925CE83F0AAC1BCE56AF0A",
+      "after": "7C02ECDC15A96209E2D15F846FE904FE324CC5CACE925CE83F0AAC1BCE56AF0A",
+      "unchanged": true
+    },
+    {
+      "path": "tests\\economy-recovery\\Fixture.lua",
+      "before": "FA2C73B1F03EF93A977A78D664B46B80D57548C36315D242B57E5375C0307A69",
+      "after": "FA2C73B1F03EF93A977A78D664B46B80D57548C36315D242B57E5375C0307A69",
+      "unchanged": true
+    },
+    {
+      "path": "tests\\economy-recovery\\ProfileService_Test.lua",
+      "before": "9A2D338F62FF74453218B49856D1B3995A808CB338CCC8E298181E0BDB9FD33E",
+      "after": "9A2D338F62FF74453218B49856D1B3995A808CB338CCC8E298181E0BDB9FD33E",
+      "unchanged": true
+    },
+    {
+      "path": "tests\\economy-recovery\\README.md",
+      "before": "2AB313948DE3451F9D5C93AC8355314840BEA068C072358B76ABD7C6DCE5EE22",
+      "after": "2AB313948DE3451F9D5C93AC8355314840BEA068C072358B76ABD7C6DCE5EE22",
+      "unchanged": true
+    },
+    {
+      "path": "tests\\economy-recovery\\RunUnitTest.lua",
+      "before": "FA597D47164159C850B66EFF89DC91E12A2196944FE1C03D48BB1E54E26D2A9F",
+      "after": "FA597D47164159C850B66EFF89DC91E12A2196944FE1C03D48BB1E54E26D2A9F",
+      "unchanged": true
+    },
+    {
+      "path": "tests\\economy-recovery\\TransactionRecovery_Test.lua",
+      "before": "8E222CB04393B3446499C2E2B1F6A4E78E4FDC957400FE1140935F1E96B4E911",
+      "after": "8E222CB04393B3446499C2E2B1F6A4E78E4FDC957400FE1140935F1E96B4E911",
+      "unchanged": true
+    }
+  ],
+  "count": 97,
+  "unchanged": 97,
+  "changed": 0
+}

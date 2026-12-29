@@ -1,0 +1,775 @@
+{
+ "AbbeyWall": {
+  "path": "exports/architecture/AbbeyWall.fbx",
+  "dims": [
+   9.71,
+   1.66,
+   3.34
+  ],
+  "tri": 396,
+  "faces": 396,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "BrokenArch": {
+  "path": "exports/architecture/BrokenArch.fbx",
+  "dims": [
+   15.765,
+   3.765,
+   13.995
+  ],
+  "tri": 632,
+  "faces": 632,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Pillar": {
+  "path": "exports/architecture/Pillar.fbx",
+  "dims": [
+   3.765,
+   3.765,
+   9.0
+  ],
+  "tri": 268,
+  "faces": 268,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Rubble": {
+  "path": "exports/architecture/Rubble.fbx",
+  "dims": [
+   4.807,
+   3.2,
+   1.117
+  ],
+  "tri": 264,
+  "faces": 264,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "SanctuaryGate": {
+  "path": "exports/architecture/SanctuaryGate.fbx",
+  "dims": [
+   28.765,
+   3.765,
+   20.274
+  ],
+  "tri": 872,
+  "faces": 872,
+  "materials": [
+   "DY Garden",
+   "DY Wisp"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Birdbath": {
+  "path": "exports/decorations/Birdbath.fbx",
+  "dims": [
+   3.197,
+   3.36,
+   2.46
+  ],
+  "tri": 100,
+  "faces": 100,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Chain": {
+  "path": "exports/decorations/Chain.fbx",
+  "dims": [
+   0.563,
+   0.562,
+   4.522
+  ],
+  "tri": 672,
+  "faces": 672,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Lamplighter": {
+  "path": "exports/decorations/Lamplighter.fbx",
+  "dims": [
+   3.493,
+   1.722,
+   8.143
+  ],
+  "tri": 240,
+  "faces": 240,
+  "materials": [
+   "DY Garden",
+   "DY Ember"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Pendant": {
+  "path": "exports/decorations/Pendant.fbx",
+  "dims": [
+   1.673,
+   1.722,
+   2.25
+  ],
+  "tri": 132,
+  "faces": 132,
+  "materials": [
+   "DY Garden",
+   "DY Ember"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Shard": {
+  "path": "exports/decorations/Shard.fbx",
+  "dims": [
+   2.24,
+   0.784,
+   3.047
+  ],
+  "tri": 78,
+  "faces": 78,
+  "materials": [
+   "DY Wisp"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Sign": {
+  "path": "exports/decorations/Sign.fbx",
+  "dims": [
+   4.0,
+   0.684,
+   4.0
+  ],
+  "tri": 116,
+  "faces": 116,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Watcher": {
+  "path": "exports/decorations/Watcher.fbx",
+  "dims": [
+   3.249,
+   2.725,
+   5.311
+  ],
+  "tri": 436,
+  "faces": 436,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Elder": {
+  "path": "exports/landmarks/Elder.fbx",
+  "dims": [
+   19.018,
+   18.199,
+   21.109
+  ],
+  "tri": 3188,
+  "faces": 3188,
+  "materials": [
+   "DY Garden",
+   "DY Ember"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Inlay": {
+  "path": "exports/landmarks/Inlay.fbx",
+  "dims": [
+   26.19,
+   26.19,
+   0.04
+  ],
+  "tri": 1728,
+  "faces": 1728,
+  "materials": [
+   "DY Garden",
+   "DY Wisp"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Skywell": {
+  "path": "exports/landmarks/Skywell.fbx",
+  "dims": [
+   17.99,
+   17.99,
+   1.701
+  ],
+  "tri": 2132,
+  "faces": 2132,
+  "materials": [
+   "DY Garden",
+   "DY Wisp"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Seal01": {
+  "path": "exports/plots/Seal01.fbx",
+  "dims": [
+   3.22,
+   2.028,
+   7.37
+  ],
+  "tri": 256,
+  "faces": 256,
+  "materials": [
+   "DY Garden",
+   "DY Ember"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Seal02": {
+  "path": "exports/plots/Seal02.fbx",
+  "dims": [
+   3.22,
+   2.042,
+   7.37
+  ],
+  "tri": 292,
+  "faces": 292,
+  "materials": [
+   "DY Garden",
+   "DY Ember"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Seal03": {
+  "path": "exports/plots/Seal03.fbx",
+  "dims": [
+   3.22,
+   2.038,
+   7.37
+  ],
+  "tri": 328,
+  "faces": 328,
+  "materials": [
+   "DY Garden",
+   "DY Ember"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Seal04": {
+  "path": "exports/plots/Seal04.fbx",
+  "dims": [
+   3.22,
+   2.036,
+   7.37
+  ],
+  "tri": 364,
+  "faces": 364,
+  "materials": [
+   "DY Garden",
+   "DY Ember"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Seal05": {
+  "path": "exports/plots/Seal05.fbx",
+  "dims": [
+   3.22,
+   2.036,
+   7.37
+  ],
+  "tri": 400,
+  "faces": 400,
+  "materials": [
+   "DY Garden",
+   "DY Ember"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Seal06": {
+  "path": "exports/plots/Seal06.fbx",
+  "dims": [
+   3.22,
+   2.044,
+   7.37
+  ],
+  "tri": 436,
+  "faces": 436,
+  "materials": [
+   "DY Garden",
+   "DY Ember"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Terrace": {
+  "path": "exports/plots/Terrace.fbx",
+  "dims": [
+   56.0,
+   40.0,
+   0.46
+  ],
+  "tri": 2156,
+  "faces": 2156,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Bank": {
+  "path": "exports/terrain/Bank.fbx",
+  "dims": [
+   6.939,
+   3.773,
+   2.52
+  ],
+  "tri": 180,
+  "faces": 180,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Court": {
+  "path": "exports/terrain/Court.fbx",
+  "dims": [
+   70.0,
+   70.0,
+   0.46
+  ],
+  "tri": 4444,
+  "faces": 4444,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Curb": {
+  "path": "exports/terrain/Curb.fbx",
+  "dims": [
+   5.97,
+   1.0,
+   0.657
+  ],
+  "tri": 132,
+  "faces": 132,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Moss": {
+  "path": "exports/terrain/Moss.fbx",
+  "dims": [
+   7.0,
+   7.0,
+   0.46
+  ],
+  "tri": 220,
+  "faces": 220,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Scree": {
+  "path": "exports/terrain/Scree.fbx",
+  "dims": [
+   1.897,
+   2.66,
+   1.33
+  ],
+  "tri": 176,
+  "faces": 176,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Underlay": {
+  "path": "exports/terrain/Underlay.fbx",
+  "dims": [
+   320.0,
+   320.0,
+   2.5
+  ],
+  "tri": 44,
+  "faces": 44,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Walk26": {
+  "path": "exports/terrain/Walk26.fbx",
+  "dims": [
+   14.0,
+   26.0,
+   0.495
+  ],
+  "tri": 1892,
+  "faces": 1892,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "WalkShort": {
+  "path": "exports/terrain/WalkShort.fbx",
+  "dims": [
+   14.0,
+   20.59,
+   0.495
+  ],
+  "tri": 1584,
+  "faces": 1584,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Caps": {
+  "path": "exports/vegetation/Caps.fbx",
+  "dims": [
+   2.283,
+   1.089,
+   1.631
+  ],
+  "tri": 240,
+  "faces": 240,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "DreamBloom": {
+  "path": "exports/vegetation/DreamBloom.fbx",
+  "dims": [
+   3.672,
+   3.516,
+   2.073
+  ],
+  "tri": 336,
+  "faces": 336,
+  "materials": [
+   "DY Garden",
+   "DY Wisp"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Fern": {
+  "path": "exports/vegetation/Fern.fbx",
+  "dims": [
+   3.117,
+   3.615,
+   1.781
+  ],
+  "tri": 828,
+  "faces": 828,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Grove": {
+  "path": "exports/vegetation/Grove.fbx",
+  "dims": [
+   19.741,
+   19.926,
+   21.109
+  ],
+  "tri": 2756,
+  "faces": 2756,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Hedge": {
+  "path": "exports/vegetation/Hedge.fbx",
+  "dims": [
+   5.221,
+   3.225,
+   2.235
+  ],
+  "tri": 396,
+  "faces": 396,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Root": {
+  "path": "exports/vegetation/Root.fbx",
+  "dims": [
+   6.171,
+   1.345,
+   1.83
+  ],
+  "tri": 52,
+  "faces": 52,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Sedge": {
+  "path": "exports/vegetation/Sedge.fbx",
+  "dims": [
+   2.273,
+   2.065,
+   1.03
+  ],
+  "tri": 260,
+  "faces": 260,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ },
+ "Snag": {
+  "path": "exports/vegetation/Snag.fbx",
+  "dims": [
+   4.542,
+   1.753,
+   5.835
+  ],
+  "tri": 144,
+  "faces": 144,
+  "materials": [
+   "DY Garden"
+  ],
+  "images": [
+   "Garden.png",
+   "Roughness.png"
+  ],
+  "valid": true,
+  "uv": 1,
+  "match": true
+ }
+}

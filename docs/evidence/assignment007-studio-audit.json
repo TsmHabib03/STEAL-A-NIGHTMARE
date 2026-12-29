@@ -1,0 +1,26 @@
+{
+  "studios": [
+    {
+      "id": "5568b531-233a-48b1-8c6a-1b0447157947",
+      "mode": "Unavailable",
+      "name": null,
+      "state": "Place is not open"
+    },
+    {
+      "file": "Dreamyard-006_2-QA.rbxl",
+      "id": "8eab593d-3737-4809-93b9-a48c7bccca2d",
+      "mode": "Play",
+      "name": "Dreamyard-006_2-QA.rbxl",
+      "persistedToCloud": false,
+      "state": "- Current Studio Mode: Play\n- Available DataModels: Client, Server\n- Focused DataModel in the viewport: Client\n- Edit is also available during this playtest to tools whose description says so"
+    },
+    {
+      "file": "Economy-0061-Isolated.rbxl",
+      "id": "6fa3d359-f44b-472f-854d-1fd34876e734",
+      "mode": "Edit",
+      "name": "Economy-0061-Isolated.rbxl",
+      "persistedToCloud": false,
+      "state": "- Current Studio Mode: Edit\n- Available DataModels: Edit\n- Focused DataModel in the viewport: Edit"
+    }
+  ]
+}

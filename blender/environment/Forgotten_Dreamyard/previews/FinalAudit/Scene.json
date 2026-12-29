@@ -1,0 +1,232 @@
+{
+  "spawn": [],
+  "checks": [
+    {
+      "plot": 1,
+      "center": [
+        0.0,
+        -78.0
+      ],
+      "error": 0.0,
+      "width": 14.0,
+      "candidates": [
+        "SanctuaryGate.006"
+      ],
+      "eye": [
+        "-",
+        "-",
+        "-"
+      ],
+      "third": [
+        "-",
+        "-",
+        "-"
+      ],
+      "landmark": [
+        "Skywell.001",
+        "Elder.001",
+        "Elder.001",
+        "Elder.001"
+      ]
+    },
+    {
+      "plot": 2,
+      "center": [
+        67.55,
+        -39.0
+      ],
+      "error": 0.0,
+      "width": 14.0,
+      "candidates": [
+        "SanctuaryGate.007"
+      ],
+      "eye": [
+        "-",
+        "-",
+        "-"
+      ],
+      "third": [
+        "-",
+        "-",
+        "-"
+      ],
+      "landmark": [
+        "Skywell.001",
+        "Elder.001",
+        "Elder.001",
+        "Elder.001"
+      ]
+    },
+    {
+      "plot": 3,
+      "center": [
+        67.55,
+        39.0
+      ],
+      "error": 0.0,
+      "width": 14.0,
+      "candidates": [
+        "SanctuaryGate.008"
+      ],
+      "eye": [
+        "-",
+        "-",
+        "-"
+      ],
+      "third": [
+        "-",
+        "-",
+        "-"
+      ],
+      "landmark": [
+        "Skywell.001",
+        "Elder.001",
+        "Elder.001",
+        "Elder.001"
+      ]
+    },
+    {
+      "plot": 4,
+      "center": [
+        0.0,
+        78.0
+      ],
+      "error": 0.0,
+      "width": 14.0,
+      "candidates": [
+        "SanctuaryGate.009"
+      ],
+      "eye": [
+        "-",
+        "-",
+        "-"
+      ],
+      "third": [
+        "-",
+        "-",
+        "-"
+      ],
+      "landmark": [
+        "Skywell.001",
+        "Elder.001",
+        "Elder.001",
+        "Elder.001"
+      ]
+    },
+    {
+      "plot": 5,
+      "center": [
+        -67.55,
+        39.0
+      ],
+      "error": 0.0,
+      "width": 14.0,
+      "candidates": [
+        "SanctuaryGate.010"
+      ],
+      "eye": [
+        "-",
+        "-",
+        "-"
+      ],
+      "third": [
+        "-",
+        "-",
+        "-"
+      ],
+      "landmark": [
+        "Skywell.001",
+        "Elder.001",
+        "Elder.001",
+        "-"
+      ]
+    },
+    {
+      "plot": 6,
+      "center": [
+        -67.55,
+        -39.0
+      ],
+      "error": 0.0,
+      "width": 14.0,
+      "candidates": [
+        "SanctuaryGate.011"
+      ],
+      "eye": [
+        "-",
+        "-",
+        "-"
+      ],
+      "third": [
+        "-",
+        "-",
+        "-"
+      ],
+      "landmark": [
+        "Skywell.001",
+        "Elder.001",
+        "Elder.001",
+        "Elder.001"
+      ]
+    }
+  ],
+  "collections": {
+    "01_Terrain.001": 97,
+    "02_Architecture.001": 132,
+    "03_Player_Plots.001": 24,
+    "04_Pathways.001": 6,
+    "05_Vegetation.001": 180,
+    "06_Lighting.001": 40,
+    "07_Magical_Details.001": 54,
+    "08_Background.001": 133,
+    "09_Reference.001": 3
+  },
+  "meshes": 650,
+  "bad": [],
+  "landmarks": [
+    [
+      "Reflection.001",
+      [
+        0.0,
+        0.0,
+        -0.039000000804662704
+      ]
+    ],
+    [
+      "Skywell.001",
+      [
+        0.0,
+        0.0,
+        21.0
+      ]
+    ],
+    [
+      "Elder.001",
+      [
+        0.0,
+        0.0,
+        21.420000076293945
+      ]
+    ]
+  ],
+  "linked": [],
+  "textures": {
+    "DY_Garden.001": [
+      [
+        1024,
+        1024
+      ],
+      true,
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\blender\\environment\\Forgotten_Dreamyard\\textures\\Garden.png"
+    ],
+    "DY_Roughness.001": [
+      [
+        1024,
+        1024
+      ],
+      true,
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\blender\\environment\\Forgotten_Dreamyard\\textures\\Roughness.png"
+    ]
+  },
+  "hits": []
+}

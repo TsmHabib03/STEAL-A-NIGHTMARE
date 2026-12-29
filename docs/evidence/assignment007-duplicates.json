@@ -1,0 +1,330 @@
+[
+  {
+    "sha256": "00532C37D387929EB47255DB7B34F48BEF5718C2BDD983E51B5096F99B4498E0",
+    "count": 5,
+    "bytesPerCopy": 256218,
+    "theoreticalRedundantBytes": 1024872,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\assets\\monsters\\NM001_Tucklet_v001\\NM001_Tucklet_v001.png",
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\assets\\monsters\\NM001_Tucklet_v002\\NM001_Tucklet_v002.png",
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\assets\\monsters\\NM001_Tucklet_v003\\NM001_Tucklet_v003.png",
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\tucklet-v003-import\\NM001_Tucklet_v003.fbm\\NM001_Tucklet_v003.png",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard-0052-Audit\\NM001_Tucklet_v003.fbm\\NM001_Tucklet_v003.png"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "04C7B9C7207D8CF10B077B6BCF0FB07C935E29F7490220A6C8DBC8991A31A2C9",
+    "count": 2,
+    "bytesPerCopy": 1992,
+    "theoreticalRedundantBytes": 1992,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\docs\\evidence\\assignment0061i-final-manifest.json",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061I-477f1232557e4675a4190fb78736920f\\manifest.json"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "0E9A79686BBF26C69C10019F5327A8F513EEE0E04CD1118B09818E40999DFD4D",
+    "count": 3,
+    "bytesPerCopy": 2690273,
+    "theoreticalRedundantBytes": 5380546,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Forgotten-Dreamyard-005-Isolated.rbxl",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard005-1848\\Final005.rbxl",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard005-1848\\ReviewCheck.rbxl"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "199B514A2184820203A041F6422A99CFA8D9FCE523DB610A681DE53F0E791753",
+    "count": 2,
+    "bytesPerCopy": 1992,
+    "theoreticalRedundantBytes": 1992,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\docs\\evidence\\assignment0061i-development-manifest.json",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061I-65f1cd7f42724512b57aab70a952b44c\\manifest.json"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "199F7C95C857599B4342EA967B77211B5A465B18A444984F8B98E2DF3379FB17",
+    "count": 2,
+    "bytesPerCopy": 81,
+    "theoreticalRedundantBytes": 81,
+    "paths": [
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061I-477f1232557e4675a4190fb78736920f\\DataStoreAdapter.lua",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061I-65f1cd7f42724512b57aab70a952b44c\\DataStoreAdapter.lua"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8",
+    "count": 2,
+    "bytesPerCopy": 3904,
+    "theoreticalRedundantBytes": 3904,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Assignment006-Isolated\\src\\server\\DataStoreAdapter.lua",
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\src\\server\\DataStoreAdapter.lua"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "1B8F04B8718BE7EC7B9EB7E0F1AC070666023C12AF6AECEBE812446AEF80C87C",
+    "count": 2,
+    "bytesPerCopy": 99435,
+    "theoreticalRedundantBytes": 99435,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\STEAL-A-NIGHTMARE-Prototype-001.rbxl",
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\STEAL-A-NIGHTMARE-Prototype-002.1-Backup.rbxl"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "2AA5043156A0227DD87430E1F1F1ACC71BC351382DCE6D2B7D81CA644F15B81B",
+    "count": 2,
+    "bytesPerCopy": 786,
+    "theoreticalRedundantBytes": 786,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\docs\\evidence\\assignment0061h-manifest.json",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061H-d8faa6fdba124ad79adfc3af507c77f3\\manifest.json"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "2B8DF5356E64506ECAC192EB4351D95037FE7FC8616CA13FEEA6C6C389C3EEC5",
+    "count": 5,
+    "bytesPerCopy": 56,
+    "theoreticalRedundantBytes": 224,
+    "paths": [
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061H-59378c9a4fcf44ae9c5bb3fad0c2eef8\\UnitTestRunner.server.lua",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061H-7c8231a6a38745448ad1b57ad4d46e55\\UnitTestRunner.server.lua",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061H-d8faa6fdba124ad79adfc3af507c77f3\\UnitTestRunner.server.lua",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061I-477f1232557e4675a4190fb78736920f\\UnitTestRunner.server.lua",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061I-65f1cd7f42724512b57aab70a952b44c\\UnitTestRunner.server.lua"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "3C6580E0255740EEE71DE9CF8B174F32B7E604006BAAB66631E2EA89AC863EF1",
+    "count": 2,
+    "bytesPerCopy": 910,
+    "theoreticalRedundantBytes": 910,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\default.project.json",
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Assignment006-Isolated\\default.project.json"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "4D0E1541512862630A2040156506D1DB6C95E744204C6A459A4FF6B5B99F07F8",
+    "count": 2,
+    "bytesPerCopy": 171,
+    "theoreticalRedundantBytes": 171,
+    "paths": [
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061I-477f1232557e4675a4190fb78736920f\\StorageConfig.lua",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061I-65f1cd7f42724512b57aab70a952b44c\\StorageConfig.lua"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "4D7F53E863F7C3D8686893E8150B0C7270A17A4BE9EDC7080E04B862E80201C7",
+    "count": 2,
+    "bytesPerCopy": 92300,
+    "theoreticalRedundantBytes": 92300,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\blender\\exports\\Nightmare_Egg_v001.fbx",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard-0052-Audit\\Nightmare_Egg_v001.fbx"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "4F9B5195281E3BECD6DA49B367D87E4EE41B2D050BE9D11C3BB8B652CAE057C9",
+    "count": 3,
+    "bytesPerCopy": 379004,
+    "theoreticalRedundantBytes": 758008,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\blender\\exports\\NM001_Tucklet_v003.fbx",
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\tucklet-v003-import\\NM001_Tucklet_v003.fbx",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard-0052-Audit\\NM001_Tucklet_v003.fbx"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "6E53F224C8C4C5E5D48CFEBBBD703572D42575BE562F8EE0FCCE363C856042E3",
+    "count": 2,
+    "bytesPerCopy": 5385,
+    "theoreticalRedundantBytes": 5385,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\assets\\eggs\\Nightmare_Egg_v001\\FirstPass\\Nightmare_Egg_v001_Cotton.png",
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\assets\\eggs\\Nightmare_Egg_v001\\FirstPass\\sidecar.png"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "7B9782AF4EDC4A8420FAA95EF001741A158847AA8CCD9055ECDCC71BCD11159E",
+    "count": 4,
+    "bytesPerCopy": 2690654,
+    "theoreticalRedundantBytes": 8071962,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Forgotten-Dreamyard-005.1-Collision.rbxl",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard-0052-Audit\\Audit-Inspection-0052.rbxl",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard-0052-Audit\\Dreamyard-0052-Audit.rbxl",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-006-93ca8563c015467b944a19617360ba64\\Forgotten-Dreamyard-005.1-Collision.rbxl"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F",
+    "count": 2,
+    "bytesPerCopy": 398,
+    "theoreticalRedundantBytes": 398,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Assignment006-Isolated\\src\\server\\StorageConfig.lua",
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\src\\server\\StorageConfig.lua"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75",
+    "count": 2,
+    "bytesPerCopy": 155,
+    "theoreticalRedundantBytes": 155,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Assignment006-Isolated\\src\\server\\NightmareServer.server.lua",
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\src\\server\\NightmareServer.server.lua"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8",
+    "count": 2,
+    "bytesPerCopy": 239,
+    "theoreticalRedundantBytes": 239,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Assignment006-Isolated\\src\\shared\\CreatureDefinitions.lua",
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\src\\shared\\CreatureDefinitions.lua"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "B7DF288F6AB3DC2C88CEA673D36046A3AEF7CDBD4075A63AF38D73E7311BA847",
+    "count": 3,
+    "bytesPerCopy": 41978,
+    "theoreticalRedundantBytes": 83956,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\assets\\eggs\\Nightmare_Egg_v001\\Nightmare_Egg_v001_Cotton.png",
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\blender\\exports\\Nightmare_Egg_v001.fbm\\Nightmare_Egg_v001_Cotton.png",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard-0052-Audit\\Nightmare_Egg_v001.fbm\\Nightmare_Egg_v001_Cotton.png"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "BE45988992146534D3EE22FA351F2715C729BDC9FAB0D45B81112D6C10EEBC37",
+    "count": 4,
+    "bytesPerCopy": 45951,
+    "theoreticalRedundantBytes": 137853,
+    "paths": [
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-006-93ca8563c015467b944a19617360ba64\\Source.rbxlx",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\san-final-check.rbxlx",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\steal-nightmare-asset-check.rbxlx",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\steal-nightmare-check.rbxlx"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8",
+    "count": 2,
+    "bytesPerCopy": 243,
+    "theoreticalRedundantBytes": 243,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Assignment006-Isolated\\src\\shared\\GameConfig.lua",
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\src\\shared\\GameConfig.lua"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "CDD448AC4B860E83957DF1EB4E281BCB7EB55E5B83229D00D1DA8C5E4E3157FC",
+    "count": 3,
+    "bytesPerCopy": 109712,
+    "theoreticalRedundantBytes": 219424,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\STEAL-A-NIGHTMARE-Prototype-003.1A.rbxl",
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\STEAL-A-NIGHTMARE-Tucklet-v003-LocalImport-Test.rbxl",
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\STEAL-A-NIGHTMARE-Tucklet-v003-Test.rbxl"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "D48A740AB1446F0C481BC55A7F5E11687F386D9CBCC9C8C34855A69CD12B8EF5",
+    "count": 6,
+    "bytesPerCopy": 57,
+    "theoreticalRedundantBytes": 285,
+    "paths": [
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061H-59378c9a4fcf44ae9c5bb3fad0c2eef8\\MockPersistence.lua",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061H-7c8231a6a38745448ad1b57ad4d46e55\\MockPersistence.lua",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061H-d8faa6fdba124ad79adfc3af507c77f3\\MockPersistence.lua",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061I-477f1232557e4675a4190fb78736920f\\MockPersistence.lua",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061I-65f1cd7f42724512b57aab70a952b44c\\MockPersistence.lua",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061J-795eedeb14804917966b6b09d01353f3\\BarrierWrapper.lua"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "DD82568B9E52200B60C81F322AEB9A9E0702CF5EDC9B4863CBEDB71FFB49FA95",
+    "count": 2,
+    "bytesPerCopy": 4205,
+    "theoreticalRedundantBytes": 4205,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\docs\\evidence\\assignment0061j-test-manifest.json",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061J-795eedeb14804917966b6b09d01353f3\\manifest.json"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "E1403DB8AA9D81BE546354AD9811719024DAB59879335FC1C57E6A2847E6320F",
+    "count": 2,
+    "bytesPerCopy": 680257,
+    "theoreticalRedundantBytes": 680257,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\blender\\models\\NM001_Tucklet_v003.blend",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard-0052-Audit\\NM001_Tucklet_v003.blend"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "E85BBD02D17F8B78388479FD35B83B28F41D75CA899A8E0A3F6650B8C8D82AD6",
+    "count": 3,
+    "bytesPerCopy": 81,
+    "theoreticalRedundantBytes": 162,
+    "paths": [
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061H-59378c9a4fcf44ae9c5bb3fad0c2eef8\\DataStoreAdapter.lua",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061H-7c8231a6a38745448ad1b57ad4d46e55\\DataStoreAdapter.lua",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061H-d8faa6fdba124ad79adfc3af507c77f3\\DataStoreAdapter.lua"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "EBA22B0AEEC686A850E09B5E1ED79998D69C78E6851F6CCCB907E9F28B548EE1",
+    "count": 3,
+    "bytesPerCopy": 148,
+    "theoreticalRedundantBytes": 296,
+    "paths": [
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061H-59378c9a4fcf44ae9c5bb3fad0c2eef8\\StorageConfig.lua",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061H-7c8231a6a38745448ad1b57ad4d46e55\\StorageConfig.lua",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\SAN-0061H-d8faa6fdba124ad79adfc3af507c77f3\\StorageConfig.lua"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  },
+  {
+    "sha256": "FD3A05785CB4E5D549B06CC99CC3EFA4ECC77A5A6F24018EFE0328733750040E",
+    "count": 2,
+    "bytesPerCopy": 330614,
+    "theoreticalRedundantBytes": 330614,
+    "paths": [
+      "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\blender\\models\\Nightmare_Egg_v001.blend",
+      "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard-0052-Audit\\Nightmare_Egg_v001.blend"
+    ],
+    "action": "Retain all. Hash equality alone does not establish safe deletion"
+  }
+]

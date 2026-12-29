@@ -1,0 +1,269 @@
+{
+  "file": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Forgotten-Dreamyard-006-Egg-Tucklet-Integration.rbxl",
+  "sha256": "CC841E31A3CEE7AF36D85739001A110E5854FF7EF82114BF9BB7FCC7D89BC6FA",
+  "baselineSha256": "7B9782AF4EDC4A8420FAA95EF001741A158847AA8CCD9055ECDCC71BCD11159E",
+  "procedure": "Saved and closed local 006. Initial reopen encountered OutOfMemoryGraphics. Reopened in a fresh Studio process. Verified template persistence. Rojo auto-connected to 34872 and replaced the three scripts in memory. Reconnected 006 to 34873, verified ten sources, rotated Egg so its emblem faces -Z. Saved the correction before single-client Mock Play. No second cold restart after the orientation adjustment.",
+  "import": "Upload unchecked on final imports. Earlier provisional imports appeared before setting could be confirmed. Cloud status of those attempts unknown. Provisional instances excluded from saved file.",
+  "importContentId": [
+    "ContentId: rbxassetid://102459974985872 failed due to: No asset content representation found while do_not_fallback_to_baseline is set to true."
+  ],
+  "reopenAndPlayContentId": [],
+  "fit": {
+    "fit": 18,
+    "markers": 18,
+    "junctions": 4
+  },
+  "templates": [
+    [
+      "ServerStorage.NightmareAssets.Creatures.NM001_Tucklet_v003",
+      "4.980000019073486, 3.009999990463257, 3.406787633895874",
+      "rbxassetid://73096187330320",
+      "rbxassetid://107858757891066",
+      "0, 4.88758087e-06, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1",
+      true,
+      false,
+      false,
+      true
+    ],
+    [
+      "ReplicatedStorage.NightmareAssets.Eggs.StarterEgg_v001",
+      "2.4000000953674316, 3, 2.4000000953674316",
+      "rbxassetid://96823394549053",
+      "rbxassetid://102459974985872",
+      "0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1",
+      true,
+      false,
+      false,
+      true
+    ]
+  ],
+  "templateColumns": [
+    "path",
+    "size",
+    "mesh",
+    "texture",
+    "pivot",
+    "anchored",
+    "touch",
+    "collide",
+    "query"
+  ],
+  "idle": [
+    [
+      97,
+      3.999999761581421,
+      {
+        "Puff": [
+          0,
+          0,
+          0
+        ],
+        "Corner_R": [
+          0,
+          0,
+          0
+        ],
+        "Corner_L": [
+          0,
+          0,
+          0
+        ],
+        "Carry": [
+          0,
+          0,
+          0
+        ],
+        "Root": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  ],
+  "idleNotes": "97 frames. Per named pose, maximum translation and angle change 0. Static.",
+  "savedFileCheck": [
+    "2020 chunks read\r",
+    "006ProvisionalImports 0\r",
+    "Local006View 0\r",
+    "StarterEgg_v001 3\r",
+    "NM001_Tucklet_v003 12\r",
+    "120175674098939 0\r",
+    "73096187330320 1\r",
+    "107858757891066 1\r",
+    "96823394549053 1\r",
+    "102459974985872 1\r",
+    "QuiltBody 0\r",
+    "StitchedCorner 0\r",
+    "ButtonEyes 0\r",
+    "Junction_02 1\r",
+    "Pedestal_Position_01 6\r",
+    "NightmareClient.client.lua True\r",
+    "CollectionService.lua True\r",
+    "CreatureModel.lua True\r",
+    "DataStoreAdapter.lua True\r",
+    "MockPersistence.lua True\r",
+    "NightmareServer.server.lua True\r",
+    "ProfileService.lua True\r",
+    "StorageConfig.lua True\r",
+    "CreatureDefinitions.lua True\r",
+    "GameConfig.lua True\r",
+    "CC841E31A3CEE7AF36D85739001A110E5854FF7EF82114BF9BB7FCC7D89BC6FA"
+  ],
+  "notes": "Starter balance remained at 100 after hatch. 006.1 unchanged. Existing courtyard review art did not render in full on reload. Collision supports intact.",
+  "Before": {
+    "state": {
+      "Plot": "Plot_01",
+      "Revision": 0,
+      "StarterHatched": false,
+      "Rate": 0,
+      "Coins": 100,
+      "Placements": [],
+      "Creatures": [],
+      "StarterEggAvailable": true,
+      "Ready": true
+    },
+    "time": 1798464884.351976,
+    "button": "Select a Tucklet",
+    "preview": "rbxassetid://102459974985872",
+    "rowVisible": true
+  },
+  "After": {
+    "state": {
+      "Plot": "Plot_01",
+      "Revision": 1,
+      "StarterHatched": true,
+      "Rate": 0,
+      "Coins": 100,
+      "Placements": [],
+      "Creatures": [
+        {
+          "Id": "C00000001_LOCAL",
+          "SpeciesId": "NM001",
+          "Bound": true
+        }
+      ],
+      "StarterEggAvailable": false,
+      "Ready": true
+    },
+    "time": 1798464888.066594,
+    "button": "Place Tucklet on next pedestal",
+    "preview": "rbxassetid://102459974985872",
+    "rowVisible": false
+  },
+  "Duplicate": {
+    "Ok": false,
+    "Message": "Your Starter Egg has already been used.",
+    "State": {
+      "Plot": "Plot_01",
+      "Revision": 1,
+      "StarterHatched": true,
+      "Rate": 0,
+      "Coins": 100,
+      "Placements": [],
+      "Creatures": [
+        {
+          "Id": "C00000001_LOCAL",
+          "SpeciesId": "NM001",
+          "Bound": true
+        }
+      ],
+      "StarterEggAvailable": false,
+      "Ready": true
+    }
+  },
+  "Placed": {
+    "state": {
+      "Plot": "Plot_01",
+      "Revision": 2,
+      "StarterHatched": true,
+      "Rate": 1,
+      "Coins": 101,
+      "Placements": [
+        "C00000001_LOCAL"
+      ],
+      "Creatures": [
+        {
+          "Id": "C00000001_LOCAL",
+          "SpeciesId": "NM001",
+          "Bound": true,
+          "Slot": 1
+        }
+      ],
+      "StarterEggAvailable": false,
+      "Ready": true
+    },
+    "time": 1798464892.899651,
+    "button": "Bound Starter · on pedestal 1",
+    "preview": "rbxassetid://102459974985872",
+    "rowVisible": false
+  },
+  "Income": {
+    "state": {
+      "Plot": "Plot_01",
+      "Revision": 2,
+      "StarterHatched": true,
+      "Rate": 1,
+      "Coins": 106,
+      "Placements": [
+        "C00000001_LOCAL"
+      ],
+      "Creatures": [
+        {
+          "Id": "C00000001_LOCAL",
+          "SpeciesId": "NM001",
+          "Bound": true,
+          "Slot": 1
+        }
+      ],
+      "StarterEggAvailable": false,
+      "Ready": true
+    },
+    "time": 1798464898.100263,
+    "button": "Bound Starter · on pedestal 1",
+    "preview": "rbxassetid://102459974985872",
+    "rowVisible": false
+  },
+  "Server": {
+    "models": [
+      {
+        "path": "Workspace.Displayed_C00000001_LOCAL",
+        "canQuery": true,
+        "bottom": 2,
+        "carry": true,
+        "anchored": true,
+        "canTouch": false,
+        "texture": "rbxassetid://107858757891066",
+        "tracks": 0,
+        "canCollide": false,
+        "animator": "Workspace.Displayed_C00000001_LOCAL.AnimationController.Animator",
+        "mesh": "rbxassetid://73096187330320",
+        "pivot": "15, 2, -82, -1, 0, -8.74227766e-08, 0, 1, 0, 8.74227766e-08, 0, -1",
+        "size": "4.980000019073486, 3.010000228881836, 3.406787633895874"
+      }
+    ],
+    "boxParts": 0,
+    "players": 1
+  },
+  "Client": {
+    "models": [
+      {
+        "path": "Workspace.Displayed_C00000001_LOCAL",
+        "canQuery": true,
+        "bottom": 2,
+        "carry": true,
+        "anchored": true,
+        "canTouch": false,
+        "texture": "rbxassetid://107858757891066",
+        "tracks": 0,
+        "canCollide": false,
+        "animator": "Workspace.Displayed_C00000001_LOCAL.AnimationController.Animator",
+        "mesh": "rbxassetid://73096187330320",
+        "pivot": "15, 2, -82, -1, 0, 0, 0, 1, 0, 0, 0, -1",
+        "size": "4.980000019073486, 3.010000228881836, 3.406787633895874"
+      }
+    ],
+    "boxParts": 0,
+    "players": 1
+  }
+}

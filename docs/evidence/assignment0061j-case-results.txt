@@ -1,0 +1,10 @@
+[PASS] J01 production Mock supports candidate debit and Flush | real Mock debit and Flush returned success at revision 2
+[FAIL] J02 candidate accepts DataStoreAdapter committed gameplay record | returned=false error=Conflict liveRevision=0 storedRevision=1 liveCoins=100 storedCoins=0
+[FAIL] J03 DataStoreAdapter Release is idempotent after ambiguous success | first=false/Unknown retry=false/Conflict retained=true
+[FAIL] J04 released DataStore record permits a fresh server generation | fresh-server acquisition=Conflict
+[FAIL] J05 Shutdown prevents an in flight Load from becoming writable | shutdown=true loaded=true loadError=nil writable=true
+[FAIL] J06 legacy hatch receipt replays through proposed operation API | legacy replay=false/ReceiptConflict transformInvoked=false
+[FAIL] J07 production Mock rejects Update after Release | post-release Update=Committed
+[FAIL] J08 DataStoreAdapter preserves existing user IDs and metadata | Acquire=Committed retainedUserIds=0 retainedMetadata=nil
+[SUMMARY] 8 run, 1 passed, 7 failed, 0 unexpected timeouts
+[FRESH PLAY REPEAT] 8 run, 1 passed, 7 failed, 0 unexpected timeouts

@@ -1,0 +1,39 @@
+{
+  "capturedAtUtc": "2026-12-29T07:25:40.3843905Z",
+  "windows": [
+    {
+      "Id": 6816,
+      "MainWindowTitle": "C:\\Users\\Habib\\AppData\\Local\\Temp\\Dreamyard-Economy-ee7d4ccd\\Economy-0061-Isolated.rbxl - Roblox Studio"
+    },
+    {
+      "Id": 28824,
+      "MainWindowTitle": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Assignment006_2\\Dreamyard-006_2-QA.rbxl - Roblox Studio"
+    },
+    {
+      "Id": 29040,
+      "MainWindowTitle": "Roblox Studio"
+    }
+  ],
+  "processes": [
+    {
+      "ProcessId": 28824,
+      "Name": "RobloxStudioBeta.exe",
+      "CommandLine": "\"C:\\Users\\Habib\\AppData\\Local\\Roblox\\Versions\\version-f5b76192db064e09\\RobloxStudioBeta.exe\" -task EditFile -localPlaceFile C:/Users/Habib/STEAL-A-NIGHTMARE/Assignment006_2/Dreamyard-006_2-QA.rbxl -userid 12314797418 -parentPid 23396 -parentSessionGuid A3367FB3-BE5F-4824-96A7-4DD09276AB2E -baseUrl https://www.roblox.com -channel production"
+    },
+    {
+      "ProcessId": 10524,
+      "Name": "rojo.exe",
+      "CommandLine": "\"C:\\Users\\Habib\\AppData\\Local\\Programs\\Rojo\\rojo.exe\" serve default.project.json --address 127.0.0.1 --port 34872 --color never"
+    },
+    {
+      "ProcessId": 6816,
+      "Name": "RobloxStudioBeta.exe",
+      "CommandLine": "\"C:\\Users\\Habib\\AppData\\Local\\Roblox\\Versions\\version-f5b76192db064e09\\RobloxStudioBeta.exe\" "
+    },
+    {
+      "ProcessId": 29040,
+      "Name": "RobloxStudioBeta.exe",
+      "CommandLine": "\"C:\\Users\\Habib\\AppData\\Local\\Roblox\\Versions\\version-f5b76192db064e09\\RobloxStudioBeta.exe\" "
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+[PASS] Harness cancels a stalled yielding worker | expected timeout caught and worker cancelled
+[PASS] Harness release before entry is latched | live=0 stored=0 revision=1
+[PASS] Harness missing release has a named deadline | adapter release timeout never-released
+[PASS] Control reproduces production debit refund | REPRO live=100 stored=0 revision=1
+[PASS] Commit successful 100 coin debit | live=0 stored=0 revision=1
+[PASS] Commit preserves income during yielding debit | live=100 stored=100 revision=0 | live=107 stored=100 revision=0 | live=7 stored=0 revision=1 | live=7 stored=7 revision=2
+[PASS] Flush succeeds and repeated clean Flush is a no op | live=110 stored=110 revision=1
+[PASS] Flush success preserves income after snapshot | live=113 stored=110 revision=1 | live=113 stored=113 revision=2
+[PASS] Flush definite failure rolls back its snapshot | live=100 stored=100 revision=0
+[PASS] Flush failure preserves income during write and retry succeeds | live=103 stored=100 revision=0 | live=103 stored=103 revision=1
+[PASS] Commit failure permits subsequent successful debit | live=100 stored=100 revision=0 | live=0 stored=0 revision=1
+[PASS] Commit ambiguous result reconciles and subsequent write succeeds | live=4 stored=0 revision=1 | live=4 stored=4 revision=2
+[PASS] Commit ambiguous non write retries once | live=0 stored=0 revision=1
+[PASS] Flush ambiguous result preserves concurrent income | live=113 stored=110 revision=1 | live=113 stored=113 revision=2
+[PASS] Flush unresolved Unknown preserves income for subsequent successful write | live=113 stored=100 revision=0 | live=113 stored=113 revision=1
+[FAIL] Commit ambiguous result after prior success reconciles | returned=false error=Unknown live=0 stored=1 | ServerStorage.UnitTest.Cases.ProfileService_Test:8: Unknown
+ServerStorage.UnitTest.Cases.ProfileService_Test:8
+ServerStorage.UnitTest.RunUnitTest:12
+
+[FAIL] Flush ambiguous result after prior success reconciles | returned=false error=Unknown live=113 stored=113 | ServerStorage.UnitTest.Cases.ProfileService_Test:8: Unknown
+ServerStorage.UnitTest.Cases.ProfileService_Test:8
+ServerStorage.UnitTest.RunUnitTest:12
+
+[PASS] Queue drains after a normally released adapter barrier | live=80 stored=80 revision=2
+[PASS] Legacy helper waits for release instead of entry | live=0 stored=0 revision=1 | REPRO entry waiter stayed blocked until release
+[PASS] Legacy reset strands Update and queues a following Flush | REPRO orphaned Update and queued Flush remained suspended past fallback
+[PASS] Queue remains locked after an adapter exception | REPRO Flush blocked before adapter entry after escaped exception
+[SUMMARY] 21 run, 19 passed, 2 failed, 0 timeouts

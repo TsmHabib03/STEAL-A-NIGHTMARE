@@ -1,0 +1,1108 @@
+<roblox version="4">
+  <Item class="ReplicatedStorage" referent="0">
+    <Properties>
+      <string name="Name">ReplicatedStorage</string>
+    </Properties>
+    <Item class="Folder" referent="1">
+      <Properties>
+        <string name="Name">NightmareShared</string>
+      </Properties>
+      <Item class="ModuleScript" referent="2">
+        <Properties>
+          <string name="Name">CreatureDefinitions</string>
+          <string name="Source"><![CDATA[--!strict
+return table.freeze({
+	NM001 = table.freeze({
+		SpeciesId = "NM001",
+		Name = "Tucklet",
+		Rarity = "Common",
+		IncomePerSecond = 1,
+		Description = "A low triangular blanket fort with stitched corners and button eyes.",
+	}),
+})
+]]></string>
+        </Properties>
+      </Item>
+      <Item class="ModuleScript" referent="3">
+        <Properties>
+          <string name="Name">GameConfig</string>
+          <string name="Source"><![CDATA[--!strict
+local Config = {
+	StartingCoins = 100,
+	StarterEggCost = 100,
+	StarterIncomePerSecond = 1,
+	IncomeIntervalSeconds = 1,
+	MaxOwnedCreatures = 3,
+	RequestCooldownSeconds = 0.35,
+	InteractionDistance = 14,
+}
+
+return table.freeze(Config)
+]]></string>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+  <Item class="ServerScriptService" referent="4">
+    <Properties>
+      <string name="Name">ServerScriptService</string>
+    </Properties>
+    <Item class="Folder" referent="5">
+      <Properties>
+        <string name="Name">NightmareServer</string>
+      </Properties>
+      <Item class="ModuleScript" referent="6">
+        <Properties>
+          <string name="Name">CollectionService</string>
+          <string name="Source"><![CDATA[--!strict
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Workspace = game:GetService("Workspace")
+
+local Config = require(ReplicatedStorage:WaitForChild("NightmareShared"):WaitForChild("GameConfig"))
+local Definitions = require(ReplicatedStorage.NightmareShared:WaitForChild("CreatureDefinitions"))
+local ProfileService = require(script.Parent:WaitForChild("ProfileService"))
+local CreatureModel = require(script.Parent:WaitForChild("CreatureModel"))
+
+local CollectionService = {}
+local playerPlots: {[Player]: Folder} = {}
+local plotOwners: {[Folder]: Player} = {}
+local displays: {[string]: Model} = {}
+local lastRequest: {[Player]: number} = {}
+local nextCreatureId = 0
+local hatchReceipts: {[Player]: {[string]: string}} = {}
+
+local function deepCopy(value: any): any
+	if type(value) ~= "table" then return value end
+	local result = {}
+	for key, item in pairs(value) do result[deepCopy(key)] = deepCopy(item) end
+	return result
+end
+
+local courtyard = Workspace:WaitForChild("SAN_Prototype001_GrayboxCourtyard")
+local plotsFolder = courtyard:WaitForChild("02_Plots")
+
+local remotes = ReplicatedStorage:FindFirstChild("NightmareRemotes")
+if not remotes then
+	remotes = Instance.new("Folder")
+	remotes.Name = "NightmareRemotes"
+	remotes.Parent = ReplicatedStorage
+end
+local request = remotes:FindFirstChild("Request") :: RemoteFunction?
+if not request then
+	request = Instance.new("RemoteFunction")
+	request.Name = "Request"
+	request.Parent = remotes
+end
+local stateChanged = remotes:FindFirstChild("StateChanged") :: RemoteEvent?
+if not stateChanged then
+	stateChanged = Instance.new("RemoteEvent")
+	stateChanged.Name = "StateChanged"
+	stateChanged.Parent = remotes
+end
+
+local function findPlotByName(name: string): Folder?
+	local child = plotsFolder:FindFirstChild(name)
+	return if child and child:IsA("Folder") then child else nil
+end
+
+local function allocatePlot(player: Player): Folder?
+	for index = 1, 6 do
+		local plot = findPlotByName(string.format("Plot_%02d", index))
+		if plot and plotOwners[plot] == nil then
+			plotOwners[plot] = player
+			playerPlots[player] = plot
+			plot:SetAttribute("AssignedUserId", player.UserId)
+			return plot
+		end
+	end
+	return nil
+end
+
+local function makeDefaultProfile()
+	return {
+		SchemaVersion = 1,
+		Coins = Config.StartingCoins,
+		StarterEggAvailable = true,
+		StarterHatched = false,
+		Creatures = {},
+		Placements = {},
+		Revision = 0,
+	}
+end
+
+local function ownedCount(data: any): number
+	local count = 0
+	for _ in pairs(data.Creatures) do count += 1 end
+	return count
+end
+
+local function validProfile(data: any): boolean
+	if type(data) ~= "table" or data.SchemaVersion ~= 1 then return false end
+	if type(data.Coins) ~= "number" or data.Coins < 0 or data.Coins % 1 ~= 0 then return false end
+	if type(data.StarterEggAvailable) ~= "boolean" or type(data.StarterHatched) ~= "boolean" then return false end
+	if type(data.Creatures) ~= "table" or type(data.Placements) ~= "table" then return false end
+	local count = 0
+	for id, creature in pairs(data.Creatures) do
+		if type(id) ~= "string" or type(creature) ~= "table" or creature.SpeciesId ~= "NM001" then return false end
+		count += 1
+	end
+	if count > Config.MaxOwnedCreatures then return false end
+	for slot, id in pairs(data.Placements) do
+		if type(slot) ~= "number" or slot < 1 or slot > 3 or type(id) ~= "string" or data.Creatures[id] == nil then return false end
+	end
+	if data.StarterEggAvailable and data.StarterHatched then return false end
+	local boundCount = 0
+	for id, creature in pairs(data.Creatures) do
+		if creature.Bound then
+			boundCount += 1
+			if not data.StarterHatched or id ~= data.Placements[1] then return false end
+		end
+	end
+	if boundCount > 1 then return false end
+	return true
+end
+
+local function getRate(data: any): number
+	local count = 0
+	for _ in pairs(data.Placements) do count += 1 end
+	return count * Definitions.NM001.IncomePerSecond
+end
+
+local function validProfile(data: any): boolean
+	if type(data) ~= "table" or type(data.Coins) ~= "number" or data.Coins < 0 or data.Coins % 1 ~= 0 then return false end
+	if type(data.Creatures) ~= "table" or type(data.Placements) ~= "table" then return false end
+	for slot, id in pairs(data.Placements) do if type(slot) ~= "number" or slot < 1 or slot > 3 or type(id) ~= "string" or not data.Creatures[id] then return false end end
+	return true
+end
+
+local function snapshot(player: Player): any
+	local data = ProfileService.Get(player)
+	local plot = playerPlots[player]
+	if not data or not plot then return {Ready = false} end
+	local creatures = {}
+	for id, creature in pairs(data.Creatures) do
+		if creature then
+			local placedSlot: number? = nil
+			for slot, placedId in pairs(data.Placements) do
+				if placedId == id then placedSlot = slot break end
+			end
+			table.insert(creatures, {Id = id, SpeciesId = creature.SpeciesId, Bound = creature.Bound, Slot = placedSlot})
+		end
+	end
+	table.sort(creatures, function(a, b) return a.Id < b.Id end)
+	return {
+		Ready = true,
+		Coins = data.Coins,
+		Rate = getRate(data),
+		StarterEggAvailable = data.StarterEggAvailable,
+		StarterHatched = data.StarterHatched,
+		Plot = plot.Name,
+		Creatures = creatures,
+		Placements = table.clone(data.Placements),
+		Revision = data.Revision,
+	}
+end
+
+local function sendSnapshot(player: Player, message: string?)
+	if player.Parent == Players then
+		stateChanged:FireClient(player, snapshot(player), message)
+	end
+end
+
+local function destroyDisplay(plotName: string, slot: number)
+	local key = plotName .. ":" .. tostring(slot)
+	local model = displays[key]
+	if model then model:Destroy() displays[key] = nil end
+end
+
+local function rebuildDisplays(player: Player)
+	local data = ProfileService.Get(player)
+	local plot = playerPlots[player]
+	if not data or not plot then return end
+	for slot = 1, 3 do
+		destroyDisplay(plot.Name, slot)
+		local id = data.Placements[slot]
+		local markerFolder = plot:FindFirstChild("Future_Pedestal_Positions")
+		local marker = markerFolder and markerFolder:FindFirstChild(string.format("Pedestal_Position_%02d", slot))
+		if id and marker and marker:IsA("BasePart") then
+			local creature = CreatureModel.Create(id)
+			creature.Name = "Displayed_" .. id
+			creature:PivotTo(marker.CFrame * CFrame.new(0, marker.Size.Y / 2 + 1.45, 0))
+			creature.Parent = Workspace
+			displays[plot.Name .. ":" .. tostring(slot)] = creature
+		end
+	end
+end
+
+local function validateAction(player: Player, payload: any): (boolean, string?)
+	if type(payload) ~= "table" or type(payload.Action) ~= "string" then return false, "Invalid request." end
+	local now = os.clock()
+	if lastRequest[player] and now - lastRequest[player] < Config.RequestCooldownSeconds then return false, "Please wait a moment." end
+	lastRequest[player] = now
+	if not ProfileService.Get(player) or not playerPlots[player] then return false, "Your collection is still loading." end
+	local character = player.Character
+	local root = character and character:FindFirstChild("HumanoidRootPart")
+	local plot = playerPlots[player]
+	local base = plot and plot:FindFirstChild(plot.Name .. "_Base_Platform_56x40")
+	if not root or not root:IsA("BasePart") then return false, "Your character is still loading." end
+	if payload.Action ~= "HatchStarter" and (not base or (root.Position - base.Position).Magnitude > 125) then
+		return false, "Return to your own plot to manage its pedestals."
+	end
+	return true, nil
+end
+
+local function handleRequest(player: Player, payload: any): any
+	if type(payload) == "table" and payload.Action == "GetState" then
+		return {Ok = true, State = snapshot(player)}
+	end
+	local accepted, errorMessage = validateAction(player, payload)
+	if not accepted then return {Ok = false, Message = errorMessage, State = snapshot(player)} end
+	local data = ProfileService.Get(player)
+	local plot = playerPlots[player]
+	if not data or not plot then return {Ok = false, Message = "Collection unavailable."} end
+	local action = payload.Action
+	local message: string
+
+	if action == "HatchStarter" then
+		local operationId = if type(payload.OperationId) == "string" and #payload.OperationId <= 80 then payload.OperationId else ""
+		if operationId ~= "" and type(data.Receipts) == "table" and data.Receipts[operationId] then
+			return {Ok = true, Message = "Starter Egg already hatched.", State = snapshot(player)}
+		end
+		if operationId ~= "" and hatchReceipts[player] and hatchReceipts[player][operationId] then
+			return {Ok = true, Message = "Starter Egg already hatched.", State = snapshot(player)}
+		end
+		if not data.StarterEggAvailable or data.StarterHatched then return {Ok = false, Message = "Your Starter Egg has already been used.", State = snapshot(player)} end
+		if data.Coins < Config.StarterEggCost then return {Ok = false, Message = "You need 100 Dream Coins to hatch the Starter Egg.", State = snapshot(player)} end
+		if ownedCount(data) >= Config.MaxOwnedCreatures then return {Ok = false, Message = "Your collection is full.", State = snapshot(player)} end
+		nextCreatureId += 1
+		local id = string.format("C%08d_%d", nextCreatureId, player.UserId)
+		local ok, mutationError = ProfileService.Mutate(player, function(nextData)
+			if not nextData.StarterEggAvailable or nextData.StarterHatched then return false, "AlreadyHatched", nil end
+			if nextData.Coins < Config.StarterEggCost then return false, "InsufficientCoins", nil end
+			if ownedCount(nextData) >= Config.MaxOwnedCreatures then return false, "CollectionFull", nil end
+			nextData.Coins -= Config.StarterEggCost
+			nextData.StarterEggAvailable = false
+			nextData.StarterHatched = true
+			nextData.Creatures[id] = {SpeciesId = "NM001", Bound = true}
+			if operationId ~= "" then
+				nextData.Receipts[operationId] = id
+				local receiptCount = 0
+				for _ in pairs(nextData.Receipts) do receiptCount += 1 end
+				if receiptCount > 64 then nextData.Receipts[operationId] = nil; return false, "ReceiptLimit", nil end
+			end
+			return true, nil, id
+		end)
+		if not ok then return {Ok = false, Message = "Save outcome could not be confirmed. Check your collection before retrying. " .. tostring(mutationError), State = snapshot(player)} end
+		if operationId ~= "" then hatchReceipts[player] = hatchReceipts[player] or {}; hatchReceipts[player][operationId] = id end
+		message = "Starter Egg hatched. Your guaranteed Common Tucklet is ready."
+	elseif action == "Place" then
+		local id, slot = payload.CreatureId, payload.Slot
+		if type(id) ~= "string" or type(slot) ~= "number" or slot % 1 ~= 0 or slot < 1 or slot > 3 then return {Ok = false, Message = "Choose a creature and pedestal.", State = snapshot(player)} end
+		local creature = data.Creatures[id]
+		if not creature then return {Ok = false, Message = "That creature is not in your collection.", State = snapshot(player)} end
+		if creature.Bound and slot ~= 1 then return {Ok = false, Message = "Your bound starter uses pedestal 1.", State = snapshot(player)} end
+		if data.Placements[slot] then return {Ok = false, Message = "That pedestal is occupied.", State = snapshot(player)} end
+		for _, placedId in pairs(data.Placements) do if placedId == id then return {Ok = false, Message = "That creature is already placed.", State = snapshot(player)} end end
+		if slot == 1 and not creature.Bound then
+			return {Ok = false, Message = "Pedestal 1 is reserved for your bound starter.", State = snapshot(player)}
+		end
+		local ok = ProfileService.Mutate(player, function(nextData)
+			if not nextData.Creatures[id] or nextData.Placements[slot] then return false, "Conflict", nil end
+			for _, placedId in pairs(nextData.Placements) do if placedId == id then return false, "AlreadyPlaced", nil end end
+			nextData.Placements[slot] = id
+			return true, nil, nil
+		end)
+		if not ok then return {Ok = false, Message = "Save failed. Placement was not changed.", State = snapshot(player)} end
+		rebuildDisplays(player)
+		message = "Tucklet placed. It now earns 1 Dream Coin per second."
+	elseif action == "Remove" then
+		local slot = payload.Slot
+		if type(slot) ~= "number" or slot % 1 ~= 0 or slot < 1 or slot > 3 then return {Ok = false, Message = "Choose a pedestal.", State = snapshot(player)} end
+		local id = data.Placements[slot]
+		if not id then return {Ok = false, Message = "That pedestal is empty.", State = snapshot(player)} end
+		if data.Creatures[id].Bound then return {Ok = false, Message = "Your bound starter cannot be removed from pedestal 1.", State = snapshot(player)} end
+		local ok = ProfileService.Mutate(player, function(nextData)
+			if not nextData.Placements[slot] then return false, "EmptySlot", nil end
+			nextData.Placements[slot] = nil
+			return true, nil, nil
+		end)
+		if not ok then return {Ok = false, Message = "Save failed. Placement was not changed.", State = snapshot(player)} end
+		rebuildDisplays(player)
+		message = "Tucklet returned to your collection."
+	else
+		return {Ok = false, Message = "Unknown action.", State = snapshot(player)}
+	end
+	sendSnapshot(player, message)
+	return {Ok = true, Message = message, State = snapshot(player)}
+end
+
+request.OnServerInvoke = handleRequest
+
+local function onPlayerAdded(player: Player)
+	if not ProfileService.PrepareMockProfile(player) then
+		warn("Nightmare profile unavailable. This Studio mock adapter cannot load this account.")
+		return
+	end
+	while player.Parent == Players and player.Presence ~= Enum.PlayerPresence.Connected do
+		player:GetPropertyChangedSignal("Presence"):Wait()
+	end
+	if player.Parent ~= Players then return end
+	local loaded, loadError = ProfileService.Load(player)
+	if not loaded then player:Kick("Your collection is unavailable (" .. tostring(loadError) .. "). Please retry."); return end
+	local data = ProfileService.Get(player)
+	if not data or not validProfile(data) then ProfileService.Close(player); player:Kick("Your collection data needs recovery. No changes were made."); return end
+	local plot = allocatePlot(player)
+	if not plot then ProfileService.Close(player); player:Kick("All six plots are currently occupied. Please try another server."); return end
+	plot:SetAttribute("OwnerName", player.DisplayName)
+	rebuildDisplays(player)
+	sendSnapshot(player, "Welcome home. Your Starter Egg and 100 Dream Coins are ready.")
+end
+
+local function onPlayerRemoving(player: Player)
+	local plot = playerPlots[player]
+	ProfileService.Close(player)
+	if plot then
+		for slot = 1, 3 do destroyDisplay(plot.Name, slot) end
+		plot:SetAttribute("AssignedUserId", nil)
+		plot:SetAttribute("OwnerName", nil)
+		plotOwners[plot] = nil
+	end
+	lastRequest[player] = nil
+	hatchReceipts[player] = nil
+end
+
+Players.PlayerAdded:Connect(onPlayerAdded)
+Players.PlayerRemoving:Connect(onPlayerRemoving)
+for _, player in ipairs(Players:GetPlayers()) do task.spawn(onPlayerAdded, player) end
+
+task.spawn(function()
+	while true do
+		task.wait(Config.IncomeIntervalSeconds)
+		for _, player in ipairs(Players:GetPlayers()) do
+			local data = ProfileService.Get(player)
+			if data then
+			local rate = getRate(data)
+			if rate > 0 then
+				ProfileService.AddIncome(player, rate)
+				sendSnapshot(player, nil)
+			end
+			end
+		end
+	end
+end)
+
+game:BindToClose(function()
+	ProfileService.Shutdown()
+end)
+
+return CollectionService
+]]></string>
+        </Properties>
+      </Item>
+      <Item class="ModuleScript" referent="7">
+        <Properties>
+          <string name="Name">CreatureModel</string>
+          <string name="Source"><![CDATA[--!strict
+local CreatureModel = {}
+
+function CreatureModel.Create(instanceId: string): Model
+	local model = Instance.new("Model")
+	model.Name = "Tucklet_" .. instanceId
+	model:SetAttribute("CreatureId", instanceId)
+	model:SetAttribute("SpeciesId", "NM001")
+
+	local body = Instance.new("Part")
+	body.Name = "QuiltBody"
+	body.Size = Vector3.new(5, 2.6, 4)
+	body.Color = Color3.fromRGB(126, 119, 164)
+	body.Material = Enum.Material.Fabric
+	body.Shape = Enum.PartType.Block
+	body.Anchored = true
+	body.CanCollide = false
+	body.TopSurface = Enum.SurfaceType.Smooth
+	body.BottomSurface = Enum.SurfaceType.Smooth
+	body.Parent = model
+
+	local corner = Instance.new("Part")
+	corner.Name = "StitchedCorner"
+	corner.Size = Vector3.new(1.2, 1.1, 1.2)
+	corner.Color = Color3.fromRGB(210, 199, 225)
+	corner.Material = Enum.Material.Fabric
+	corner.Anchored = true
+	corner.CanCollide = false
+	corner.Parent = model
+
+	local face = Instance.new("Part")
+	face.Name = "ButtonEyes"
+	face.Size = Vector3.new(1.35, 0.35, 0.18)
+	face.Color = Color3.fromRGB(35, 30, 48)
+	face.Material = Enum.Material.SmoothPlastic
+	face.Anchored = true
+	face.CanCollide = false
+	face.Parent = model
+
+	model.PrimaryPart = body
+	corner.CFrame = body.CFrame * CFrame.new(-1.75, 1.55, -0.45) * CFrame.Angles(0, 0, math.rad(-18))
+	face.CFrame = body.CFrame * CFrame.new(0, 0.45, -2.08)
+	return model
+end
+
+return CreatureModel
+]]></string>
+        </Properties>
+      </Item>
+      <Item class="ModuleScript" referent="8">
+        <Properties>
+          <string name="Name">DataStoreAdapter</string>
+          <string name="Source"><![CDATA[--!strict
+-- Implemented adapter. It is intentionally not selected by StorageConfig and no call is made in this milestone.
+local DataStoreAdapter = {}
+
+export type Adapter = {
+	Acquire: (self: Adapter, userId: number, token: string, generation: number, leaseSeconds: number) -> (string, any?),
+	Update: (self: Adapter, userId: number, token: string, generation: number, expectedRevision: number, nextRecord: any) -> (string, any?),
+	Release: (self: Adapter, userId: number, token: string, generation: number) -> string,
+}
+
+function DataStoreAdapter.new(storeName: string, keyPrefix: string, leaseSeconds: number): Adapter
+	local store: any = nil
+	local self = {} :: any
+	function self:Connect()
+		if store then return end
+		store = game:GetService("DataStoreService"):GetDataStore(storeName)
+	end
+
+	local function key(userId: number): string
+		return keyPrefix .. tostring(userId)
+	end
+
+	function self:Acquire(userId: number, token: string, generation: number, leaseSeconds: number): (string, any?)
+		self:Connect()
+		local result: any = nil
+		local ok, err = pcall(function()
+			result = store:UpdateAsync(key(userId), function(old)
+				local now = DateTime.now().UnixTimestamp
+				if old and not old.Writer and old.LeaseToken and old.LeaseToken ~= token and (old.LeaseExpiresAt or 0) > now then return nil end
+				if old and old.Writer and old.Writer.Token ~= token and (old.Writer.LeaseExpiresAt or 0) > now then return nil end
+				local record = old or {
+					SchemaVersion = 1, Revision = 0, Coins = 100, StarterEggAvailable = true,
+					StarterHatched = false, Creatures = {}, Placements = {}, Receipts = {},
+				}
+			if old and old.Writer and (old.Writer.Generation or 0) >= generation and old.Writer.Token ~= token then return nil end
+			if old and not old.Writer and (old.Generation or 0) >= generation and old.LeaseToken ~= token then return nil end
+			record.Writer = {Token = token, Generation = generation, LeaseExpiresAt = now + leaseSeconds}
+			return record
+			end)
+		end)
+		if not ok then return "Unavailable", tostring(err) end
+		if result == nil then return "Conflict", nil end
+		return "Committed", result
+	end
+
+	function self:Update(userId: number, token: string, generation: number, expectedRevision: number, nextRecord: any): (string, any?)
+		self:Connect()
+		local result: any = nil
+		local ok, err = pcall(function()
+			result = store:UpdateAsync(key(userId), function(old)
+				if not old or not old.Writer or old.Writer.Token ~= token or old.Writer.Generation ~= generation then return nil end
+				if old.Revision ~= expectedRevision then return nil end
+				local record = table.clone(nextRecord)
+				record.Writer = nil
+				record.LeaseToken = token
+				record.Generation = generation
+				record.LeaseExpiresAt = DateTime.now().UnixTimestamp + leaseSeconds
+				record.Revision = expectedRevision + 1
+				return record
+			end)
+		end)
+		if not ok then return "Unknown", tostring(err) end
+		if result == nil then
+			local readOk, current = pcall(function() return store:GetAsync(key(userId)) end)
+			if readOk and current and current.Writer and current.Writer.Token == token and current.Writer.Generation == generation then return "Unknown", current end
+			return "Conflict", nil
+		end
+		return "Committed", result
+	end
+
+	function self:Release(userId: number, token: string, generation: number): string
+		self:Connect()
+		local result: any = nil
+		local ok = pcall(function()
+			result = store:UpdateAsync(key(userId), function(old)
+				if not old or not old.Writer or old.Writer.Token ~= token or old.Writer.Generation ~= generation then return nil end
+				local record = table.clone(old)
+				record.Writer = nil
+				record.LeaseToken = token
+				record.Generation = generation
+				record.LeaseExpiresAt = 0
+				return record
+			end)
+		end)
+		if not ok then return "Unknown" end
+		return if result then "Committed" else "Conflict"
+	end
+
+	return self
+end
+
+return DataStoreAdapter
+]]></string>
+        </Properties>
+      </Item>
+      <Item class="ModuleScript" referent="9">
+        <Properties>
+          <string name="Name">MockPersistence</string>
+          <string name="Source"><![CDATA[--!strict
+-- In-memory adapter for Studio and deterministic local tests. Never durable.
+local MockPersistence = {}
+local records: {[number]: any} = {}
+local failures = {Load = 0, Save = 0, Release = 0}
+
+local function copy(value: any): any
+	if type(value) ~= "table" then return value end
+	local result = {}
+	for key, item in pairs(value) do result[copy(key)] = copy(item) end
+	return result
+end
+
+function MockPersistence.Acquire(_self: any, userId: number, token: string, generation: number, leaseSeconds: number): (string, any?)
+	if failures.Load > 0 then failures.Load -= 1; return "Unavailable", "Injected load failure" end
+	local record = records[userId]
+	local now = os.time()
+	if record and record.Writer and record.Writer.LeaseExpiresAt == 0 and record.Writer.Token ~= token then record.Writer = nil end
+	if record and record.Writer and record.Writer.Token ~= token and (record.Writer.LeaseExpiresAt or 0) > now then return "Conflict", nil end
+	if record and record.Writer and record.Writer.Token == token and record.Writer.Generation == generation then return "Committed", copy(record) end
+	if not record then
+		record = {SchemaVersion = 1, Revision = 0, Coins = 100, StarterEggAvailable = true, StarterHatched = false, Creatures = {}, Placements = {}, Receipts = {}}
+	end
+	record = copy(record)
+	record.Writer = {Token = token, Generation = generation, LeaseExpiresAt = now + leaseSeconds}
+	record.Revision = record.Revision or 0
+	records[userId] = copy(record)
+	return "Committed", record
+end
+
+function MockPersistence.Update(_self: any, userId: number, token: string, generation: number, expectedRevision: number, nextRecord: any): (string, any?)
+	local record = records[userId]
+	if not record or not record.Writer or record.Writer.Token ~= token or record.Writer.Generation ~= generation then return "Conflict", nil end
+	if record.Revision ~= expectedRevision then return "Conflict", nil end
+	if failures.Save > 0 then failures.Save -= 1; return "Unavailable", "Injected save failure" end
+	local saved = copy(nextRecord)
+	saved.Revision = expectedRevision + 1
+	saved.Writer = copy(record.Writer)
+	saved.Writer.LeaseExpiresAt = os.time() + 120
+	records[userId] = copy(saved)
+	return "Committed", saved
+end
+
+function MockPersistence.Release(_self: any, userId: number, token: string, generation: number): string
+	local record = records[userId]
+	if not record or not record.Writer or record.Writer.Token ~= token or record.Writer.Generation ~= generation then return "Conflict" end
+	if failures.Release > 0 then failures.Release -= 1; return "Unavailable" end
+	record.Writer.LeaseExpiresAt = 0
+	records[userId] = copy(record)
+	return "Committed"
+end
+
+return MockPersistence
+]]></string>
+        </Properties>
+      </Item>
+      <Item class="Script" referent="10">
+        <Properties>
+          <string name="Name">NightmareServer</string>
+          <token name="RunContext">0</token>
+          <string name="Source"><![CDATA[--!strict
+-- Requiring the service initializes server-owned profile, plot and collection systems.
+require(script.Parent:WaitForChild("CollectionService"))
+]]></string>
+        </Properties>
+      </Item>
+      <Item class="ModuleScript" referent="11">
+        <Properties>
+          <string name="Name">ProfileService</string>
+          <string name="Source"><![CDATA[--!strict
+local HttpService = game:GetService("HttpService")
+local Players = game:GetService("Players")
+local Config = require(game:GetService("ReplicatedStorage").NightmareShared.GameConfig)
+local StorageConfig = require(script.Parent.StorageConfig)
+local MockPersistence = require(script.Parent.MockPersistence)
+local DataStoreAdapter = require(script.Parent.DataStoreAdapter)
+
+local ProfileService = {}
+local profiles: {[Player]: any} = {}
+local queues: {[Player]: boolean} = {}
+local generations: {[number]: number} = {}
+local adapter: any = if StorageConfig.Adapter == "Mock" then MockPersistence else DataStoreAdapter.new(StorageConfig.DataStoreName, StorageConfig.KeyPrefix, StorageConfig.LeaseSeconds)
+local closing = false
+
+local function clone(value: any): any
+	if type(value) ~= "table" then return value end
+	local result = {}
+	for key, item in pairs(value) do result[clone(key)] = clone(item) end
+	return result
+end
+
+local function sameValue(a: any, b: any): boolean
+	if type(a) ~= type(b) then return false end
+	if type(a) ~= "table" then return a == b end
+	for key, value in pairs(a) do if not sameValue(value, b[key]) then return false end end
+	for key in pairs(b) do if a[key] == nil then return false end end
+	return true
+end
+
+local function defaultProfile(): any
+	return {SchemaVersion = 1, Revision = 0, Coins = Config.StartingCoins, StarterEggAvailable = true, StarterHatched = false, Creatures = {}, Placements = {}, Receipts = {}, Dirty = false, LastCheckpoint = os.clock()}
+end
+
+local function valid(data: any): boolean
+	if type(data) ~= "table" or data.SchemaVersion ~= 1 or type(data.Revision) ~= "number" then return false end
+	if type(data.Coins) ~= "number" or data.Coins < 0 or data.Coins % 1 ~= 0 then return false end
+	if type(data.Receipts) ~= "table" then return false end
+	if type(data.StarterEggAvailable) ~= "boolean" or type(data.StarterHatched) ~= "boolean" or data.StarterEggAvailable and data.StarterHatched then return false end
+	if type(data.Creatures) ~= "table" or type(data.Placements) ~= "table" then return false end
+	local ids, count, bound = {}, 0, 0
+	for id, creature in pairs(data.Creatures) do
+		if type(id) ~= "string" or type(creature) ~= "table" or creature.SpeciesId ~= "NM001" then return false end
+		count += 1
+		if creature.Bound then bound += 1; if not data.StarterHatched then return false end end
+	end
+	if count > Config.MaxOwnedCreatures or bound > 1 then return false end
+	for slot, id in pairs(data.Placements) do
+		if type(slot) ~= "number" or slot % 1 ~= 0 or slot < 1 or slot > 3 or type(id) ~= "string" or not data.Creatures[id] or ids[id] then return false end
+		ids[id] = true
+	end
+	for id, creature in pairs(data.Creatures) do if creature.Bound and data.Placements[1] ~= nil and data.Placements[1] ~= id then return false end end
+	return true
+end
+
+local function acquire(player: Player, forceNewGeneration: boolean?): (boolean, string?)
+	local existing = profiles[player]
+	if existing then return true, nil end
+	local generation = (generations[player.UserId] or 0) + 1
+	generations[player.UserId] = generation
+	local token = HttpService:GenerateGUID(false)
+	local status, data
+	for attempt = 1, StorageConfig.RetryLimit do
+		status, data = adapter:Acquire(player.UserId, token, generation, StorageConfig.LeaseSeconds)
+		if status == "Committed" or status == "Conflict" then break end
+		task.wait(StorageConfig.RetryBaseSeconds * (2 ^ (attempt - 1)) + math.random() * 0.1)
+	end
+	if status ~= "Committed" then return false, status end
+	if data.Receipts == nil then data.Receipts = {} end
+	if data.Writer then data.Writer = nil end
+	if not valid(data) then return false, "InvalidRecord" end
+	profiles[player] = {Data = clone(data), Token = token, Generation = generation, Dirty = false, Closing = false, LastCheckpoint = os.clock(), LastPersistedCoins = data.Coins}
+	return true, nil
+end
+
+local function enterQueue(player: Player): boolean
+	while queues[player] do task.wait() end
+	if not profiles[player] or profiles[player].Closing then return false end
+	queues[player] = true
+	return true
+end
+
+local function leaveQueue(player: Player) queues[player] = nil end
+
+local function commit(player: Player, proposed: any): (boolean, string?)
+	local state = profiles[player]
+	if not state then return false, "NotLoaded" end
+	local expected = state.Data.Revision
+	local status, result
+	local attempts = 0
+	for attempt = 1, StorageConfig.RetryLimit do
+		attempts = attempt
+		status, result = adapter:Update(player.UserId, state.Token, state.Generation, expected, proposed)
+		if status == "Committed" then
+			local accrued = math.max(0, state.Data.Coins - proposed.Coins)
+			state.Data = clone(result); state.Data.Coins += accrued; state.Dirty = accrued > 0
+			state.LastPersistedCoins = result.Coins; state.LastCheckpoint = os.clock(); return true, nil
+		end
+		if status == "Unknown" then
+			local checkStatus, current = adapter:Acquire(player.UserId, state.Token, state.Generation, StorageConfig.LeaseSeconds)
+			local wanted = clone(proposed); wanted.Revision = expected + 1
+			if checkStatus == "Committed" and current.Revision == expected + 1 then
+				local actual = clone(current); actual.Writer = nil
+				if sameValue(actual, wanted) then
+					local accrued = math.max(0, state.Data.Coins - proposed.Coins)
+					state.Data = clone(current); state.Data.Coins += accrued; state.Dirty = accrued > 0
+					state.LastPersistedCoins = current.Coins; state.LastCheckpoint = os.clock(); return true, nil
+				end
+			end
+			if checkStatus == "Committed" and current.Revision == expected then status = "Unavailable" else return false, "Unknown" end
+		end
+		if status == "Conflict" then return false, "Conflict" end
+		task.wait(StorageConfig.RetryBaseSeconds * (2 ^ (attempt - 1)) + math.random() * 0.1)
+	end
+	if attempts > 0 then
+		local checkStatus, current = adapter:Acquire(player.UserId, state.Token, state.Generation, StorageConfig.LeaseSeconds)
+		if checkStatus == "Committed" and current.Revision == expected then return false, "Unavailable" end
+	end
+	return false, status
+end
+
+function ProfileService.Load(player: Player): (boolean, string?)
+	return acquire(player)
+end
+
+function ProfileService.Get(player: Player): any? local state = profiles[player]; return state and state.Data end
+
+function ProfileService.PrepareMockProfile(_player: Player): boolean
+	return StorageConfig.Adapter == "Mock"
+end
+
+function ProfileService.Mutate(player: Player, transform: (any) -> (boolean, string?, any?)): (boolean, string?, any?)
+	if not enterQueue(player) then return false, "NotReady", nil end
+	local current = profiles[player].Data
+	local nextData = clone(current)
+	local allowed, reason, result = transform(nextData)
+	if not allowed then leaveQueue(player); return false, reason, nil end
+	nextData.Revision = current.Revision
+	local ok, err = commit(player, nextData)
+	leaveQueue(player)
+	return ok, err, if ok then result else nil
+end
+
+function ProfileService.AddIncome(player: Player, amount: number): boolean
+	if amount <= 0 then return false end
+	local state = profiles[player]
+	if not state or state.Closing then return false end
+	state.Data.Coins += amount
+	state.Dirty = true
+	state.IncomeSinceCheckpoint = (state.IncomeSinceCheckpoint or 0) + amount
+	return true
+end
+
+function ProfileService.Flush(player: Player): (boolean, string?)
+	local state = profiles[player]
+	if not state then return true, nil end
+	if not state.Dirty then return true, nil end
+	if not enterQueue(player) then return false, "NotReady" end
+	local proposed = clone(state.Data)
+	local ok, err = commit(player, proposed)
+	if not ok and err ~= "Unknown" then
+		state.Data.Coins -= state.IncomeSinceCheckpoint or 0
+		state.Dirty = false
+		state.IncomeSinceCheckpoint = 0
+	end
+	if ok then state.IncomeSinceCheckpoint = 0 end
+	leaveQueue(player)
+	return ok, err
+end
+
+function ProfileService.Close(player: Player): (boolean, string?)
+	local state = profiles[player]
+	if not state then return true, nil end
+	state.Closing = true
+	while queues[player] do task.wait() end
+	local ok, err = true, nil
+	if state.Dirty then
+		queues[player] = true
+		ok, err = commit(player, clone(state.Data))
+		if ok then state.IncomeSinceCheckpoint = 0 end
+		queues[player] = nil
+	end
+	if ok then
+		local status = adapter:Release(player.UserId, state.Token, state.Generation)
+		if status ~= "Committed" then return false, status end
+		profiles[player] = nil
+	end
+	return ok, err
+end
+
+function ProfileService.Shutdown(): boolean
+	closing = true
+	local allOk = true
+	local closingPlayers = {}
+	for player in pairs(profiles) do table.insert(closingPlayers, player) end
+	for _, player in ipairs(closingPlayers) do local ok = ProfileService.Close(player); if not ok then allOk = false end end
+	return allOk
+end
+
+function ProfileService.MarkDirty(player: Player): boolean
+	local state = profiles[player]
+	if not state then return false end
+	state.Dirty = true
+	return true
+end
+
+task.spawn(function()
+	while not closing do
+		task.wait(StorageConfig.SaveDebounceSeconds)
+		for player, state in pairs(profiles) do
+			if state.Dirty and not state.Closing and os.clock() - state.LastCheckpoint >= StorageConfig.CheckpointSeconds then task.spawn(ProfileService.Flush, player) end
+		end
+	end
+end)
+
+return ProfileService
+]]></string>
+        </Properties>
+      </Item>
+      <Item class="ModuleScript" referent="12">
+        <Properties>
+          <string name="Name">StorageConfig</string>
+          <string name="Source"><![CDATA[--!strict
+-- Persistence selection is deliberately independent from gameplay balance/config.
+return table.freeze({
+	Adapter = "Mock", -- DataStore adapter is implemented but must remain unselected until isolated approval.
+	DataStoreName = "SAN_Profile_v1",
+	KeyPrefix = "User_",
+	LeaseSeconds = 120,
+	SaveDebounceSeconds = 10,
+	CheckpointSeconds = 60,
+	RetryLimit = 4,
+	RetryBaseSeconds = 0.25,
+})
+]]></string>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+  <Item class="StarterPlayer" referent="13">
+    <Properties>
+      <string name="Name">StarterPlayer</string>
+    </Properties>
+    <Item class="StarterPlayerScripts" referent="14">
+      <Properties>
+        <string name="Name">StarterPlayerScripts</string>
+      </Properties>
+      <Item class="Folder" referent="15">
+        <Properties>
+          <string name="Name">NightmareClient</string>
+        </Properties>
+        <Item class="LocalScript" referent="16">
+          <Properties>
+            <string name="Name">NightmareClient</string>
+            <string name="Source"><![CDATA[--!strict
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local player = Players.LocalPlayer
+local remotes = ReplicatedStorage:WaitForChild("NightmareRemotes")
+local request = remotes:WaitForChild("Request") :: RemoteFunction
+local stateChanged = remotes:WaitForChild("StateChanged") :: RemoteEvent
+
+local selectedCreatureId: string? = nil
+local currentState: any = nil
+local busy = false
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "NightmareCollectionUI"
+gui.ResetOnSpawn = false
+gui.IgnoreGuiInset = false
+gui.DisplayOrder = 10
+gui.Parent = player:WaitForChild("PlayerGui")
+
+local panel = Instance.new("Frame")
+panel.Name = "CollectionPanel"
+panel.AnchorPoint = Vector2.new(0, 0)
+panel.Position = UDim2.new(0, 14, 0, 44)
+panel.Size = UDim2.new(0, 320, 0, 420)
+panel.BackgroundColor3 = Color3.fromRGB(30, 27, 42)
+panel.BackgroundTransparency = 0.08
+panel.BorderSizePixel = 0
+panel.Parent = gui
+local corner = Instance.new("UICorner")
+corner.CornerRadius = UDim.new(0, 14)
+corner.Parent = panel
+local sizeConstraint = Instance.new("UISizeConstraint")
+sizeConstraint.MaxSize = Vector2.new(360, 420)
+sizeConstraint.MinSize = Vector2.new(250, 300)
+sizeConstraint.Parent = panel
+local scale = Instance.new("UIScale")
+scale.Scale = math.clamp(workspace.CurrentCamera.ViewportSize.X / 1100, 0.76, 1)
+scale.Parent = panel
+
+local padding = Instance.new("UIPadding")
+padding.PaddingTop = UDim.new(0, 12)
+padding.PaddingBottom = UDim.new(0, 12)
+padding.PaddingLeft = UDim.new(0, 12)
+padding.PaddingRight = UDim.new(0, 12)
+padding.Parent = panel
+local layout = Instance.new("UIListLayout")
+layout.Padding = UDim.new(0, 7)
+layout.SortOrder = Enum.SortOrder.LayoutOrder
+layout.Parent = panel
+
+local function makeLabel(name: string, height: number, text: string, fontSize: number): TextLabel
+	local label = Instance.new("TextLabel")
+	label.Name = name
+	label.Size = UDim2.new(1, 0, 0, height)
+	label.BackgroundTransparency = 1
+	label.Text = text
+	label.TextColor3 = Color3.fromRGB(248, 245, 255)
+	label.TextSize = fontSize
+	label.Font = Enum.Font.GothamMedium
+	label.TextWrapped = true
+	label.TextXAlignment = Enum.TextXAlignment.Left
+	local orders = {Coins = 1, Plot = 2, CollectionHeader = 4, Status = 7}
+	label.LayoutOrder = orders[name] or 10
+	label.Parent = panel
+	return label
+end
+
+local coinsLabel = makeLabel("Coins", 28, "Dream Coins · loading", 18)
+coinsLabel.Font = Enum.Font.GothamBold
+local plotLabel = makeLabel("Plot", 23, "Finding your plot…", 14)
+local eggButton = Instance.new("TextButton")
+eggButton.Name = "HatchStarter"
+eggButton.Size = UDim2.new(1, 0, 0, 48)
+eggButton.BackgroundColor3 = Color3.fromRGB(148, 120, 211)
+eggButton.TextColor3 = Color3.new(1, 1, 1)
+eggButton.Text = "Hatch Starter Egg · 100"
+eggButton.TextSize = 16
+eggButton.Font = Enum.Font.GothamBold
+eggButton.AutoButtonColor = true
+eggButton.LayoutOrder = 3
+eggButton.Parent = panel
+local eggCorner = Instance.new("UICorner")
+eggCorner.CornerRadius = UDim.new(0, 10)
+eggCorner.Parent = eggButton
+
+local collectionLabel = makeLabel("CollectionHeader", 22, "Your collection", 15)
+collectionLabel.Font = Enum.Font.GothamBold
+local list = Instance.new("ScrollingFrame")
+list.Name = "CreatureList"
+list.Size = UDim2.new(1, 0, 0, 132)
+list.BackgroundColor3 = Color3.fromRGB(42, 38, 57)
+list.BorderSizePixel = 0
+list.ScrollBarThickness = 6
+list.AutomaticCanvasSize = Enum.AutomaticSize.Y
+list.CanvasSize = UDim2.new()
+list.LayoutOrder = 5
+list.Parent = panel
+local listCorner = Instance.new("UICorner")
+listCorner.CornerRadius = UDim.new(0, 8)
+listCorner.Parent = list
+local listPadding = Instance.new("UIPadding")
+listPadding.PaddingTop = UDim.new(0, 6)
+listPadding.PaddingBottom = UDim.new(0, 6)
+listPadding.PaddingLeft = UDim.new(0, 6)
+listPadding.PaddingRight = UDim.new(0, 6)
+listPadding.Parent = list
+local listLayout = Instance.new("UIListLayout")
+listLayout.Padding = UDim.new(0, 5)
+listLayout.Parent = list
+
+local actionButton = Instance.new("TextButton")
+actionButton.Name = "PlaceOrRemove"
+actionButton.Size = UDim2.new(1, 0, 0, 48)
+actionButton.BackgroundColor3 = Color3.fromRGB(103, 157, 143)
+actionButton.TextColor3 = Color3.new(1, 1, 1)
+actionButton.Text = "Select a Tucklet"
+actionButton.TextSize = 16
+actionButton.Font = Enum.Font.GothamBold
+actionButton.LayoutOrder = 6
+actionButton.Parent = panel
+local actionCorner = Instance.new("UICorner")
+actionCorner.CornerRadius = UDim.new(0, 10)
+actionCorner.Parent = actionButton
+local statusLabel = makeLabel("Status", 36, "Welcome home.", 13)
+statusLabel.TextColor3 = Color3.fromRGB(214, 208, 230)
+
+local function invoke(payload: any)
+	if busy then return end
+	busy = true
+	local ok, result = pcall(function() return request:InvokeServer(payload) end)
+	busy = false
+	if not ok or type(result) ~= "table" then
+		statusLabel.Text = "The request did not reach the server. Try again."
+		return
+	end
+	statusLabel.Text = result.Message or "Done."
+	if result.State then currentState = result.State end
+	if currentState then
+		task.defer(function()
+			if currentState then
+				coinsLabel.Text = string.format("Dream Coins · %d  (+%d/s)", currentState.Coins or 0, currentState.Rate or 0)
+				plotLabel.Text = currentState.Plot and ("Your home · " .. currentState.Plot:gsub("_", " ")) or "Waiting for a plot"
+				eggButton.Visible = currentState.StarterEggAvailable == true
+			end
+		end)
+	end
+end
+
+local function render(state: any, message: string?)
+	if type(state) ~= "table" then return end
+	currentState = state
+	coinsLabel.Text = state.Ready and string.format("Dream Coins · %d  (+%d/s)", state.Coins or 0, state.Rate or 0) or "Dream Coins · loading"
+	plotLabel.Text = state.Plot and ("Your home · " .. state.Plot:gsub("_", " ")) or "Finding your plot…"
+	eggButton.Visible = state.StarterEggAvailable == true
+	if message and message ~= "" then statusLabel.Text = message end
+	for _, child in ipairs(list:GetChildren()) do if child:IsA("TextButton") then child:Destroy() end end
+	for _, creature in ipairs(state.Creatures or {}) do
+		local row = Instance.new("TextButton")
+		row.Name = "Creature_" .. creature.Id
+		row.Size = UDim2.new(1, -2, 0, 38)
+		row.BackgroundColor3 = if selectedCreatureId == creature.Id then Color3.fromRGB(100, 82, 144) else Color3.fromRGB(61, 55, 77)
+		row.TextColor3 = Color3.new(1, 1, 1)
+		row.TextSize = 14
+		row.Font = Enum.Font.GothamMedium
+		row.Text = (creature.Name or "Tucklet") .. (creature.Bound and " · bound" or "") .. (creature.Slot and (" · pedestal " .. creature.Slot) or " · stored")
+		row.LayoutOrder = tonumber(creature.Slot) or 100
+		row.Parent = list
+		local rowCorner = Instance.new("UICorner")
+		rowCorner.CornerRadius = UDim.new(0, 7)
+		rowCorner.Parent = row
+		row.Activated:Connect(function() selectedCreatureId = creature.Id statusLabel.Text = "Selected " .. (creature.Name or "Tucklet") render(state, nil) end)
+	end
+	if not selectedCreatureId and # (state.Creatures or {}) > 0 then selectedCreatureId = state.Creatures[1].Id end
+	local selected: any = nil
+	for _, creature in ipairs(state.Creatures or {}) do if creature.Id == selectedCreatureId then selected = creature break end end
+	if selected and selected.Slot then
+		actionButton.Text = if selected.Bound then "Bound Starter · on pedestal 1" else ("Remove from pedestal " .. selected.Slot)
+		actionButton.Active = not selected.Bound
+		actionButton.BackgroundTransparency = if selected.Bound then 0.35 else 0
+	elseif selected then
+		actionButton.Text = "Place Tucklet on next pedestal"
+		actionButton.Active = true
+		actionButton.BackgroundTransparency = 0
+	else
+		actionButton.Text = "Select a Tucklet"
+		actionButton.Active = false
+		actionButton.BackgroundTransparency = 0.35
+	end
+end
+
+eggButton.Activated:Connect(function()
+	statusLabel.Text = "Warming the egg…"
+	local operationId = game:GetService("HttpService"):GenerateGUID(false)
+	local ok, result = pcall(function() return request:InvokeServer({Action = "HatchStarter", OperationId = operationId}) end)
+	if ok and type(result) == "table" then render(result.State, result.Message) else statusLabel.Text = "Hatch request failed. Try again." end
+end)
+
+actionButton.Activated:Connect(function()
+	if not currentState or not selectedCreatureId then return end
+	for _, creature in ipairs(currentState.Creatures or {}) do
+		if creature.Id == selectedCreatureId then
+			if creature.Slot then
+				if creature.Bound then statusLabel.Text = "Your starter is safely bound to pedestal 1." return end
+				invoke({Action = "Remove", Slot = creature.Slot})
+			else
+				local used: {[number]: boolean} = {}
+				for slot in pairs(currentState.Placements or {}) do used[tonumber(slot) or slot] = true end
+				local freeSlot = if creature.Bound then 1 else nil
+				if freeSlot == nil then for slot = 2, 3 do if not used[slot] then freeSlot = slot break end end end
+				if freeSlot == nil then statusLabel.Text = "No open pedestal. Remove a Tucklet first." return end
+				invoke({Action = "Place", CreatureId = selectedCreatureId, Slot = freeSlot})
+			end
+			return
+		end
+	end
+end)
+
+stateChanged.OnClientEvent:Connect(render)
+task.delay(0.75, function()
+	if not player.Parent then return end
+	local ok, result = pcall(function() return request:InvokeServer({Action = "GetState"}) end)
+	if ok and type(result) == "table" and result.State then render(result.State, result.Message) end
+end)
+]]></string>
+          </Properties>
+        </Item>
+      </Item>
+    </Item>
+  </Item>
+</roblox>

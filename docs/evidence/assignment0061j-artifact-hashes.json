@@ -1,0 +1,62 @@
+[
+  {
+    "path": "docs\\ASSIGNMENT_006_1R_J_INTEGRATION_READINESS.md",
+    "sha256": "6E92F0D8DF00037CF9C9ECAABD052D24F519B3124D3867E88EF1173F65B55DB4"
+  },
+  {
+    "path": "docs\\DECISION_LOG.md",
+    "sha256": "C7B7B8DF03C1C1356B56EF1E367D114A7636CD85A37B4BDF48482EC2D67972EE"
+  },
+  {
+    "path": "docs\\evidence\\assignment0061j-baseline.json",
+    "sha256": "5F99FE908E447B0717B5CA79D3006C80BCFE2F3B2E5F6649998FB046DB8F3A67"
+  },
+  {
+    "path": "docs\\evidence\\assignment0061j-case-results.txt",
+    "sha256": "E01C9841D0D3456BF3D5CD566BE05F78418B288F82DC6BFEC46D22D91010065E"
+  },
+  {
+    "path": "docs\\evidence\\assignment0061j-integrity.json",
+    "sha256": "F01A29D889B574E0C2C4253005833608E0866F0C5896BEC080DC366733247DF3"
+  },
+  {
+    "path": "docs\\evidence\\assignment0061j-platform-references.json",
+    "sha256": "75C7F94D3B4B35EAF5B2D1B6EBD5536A7A8B046D67D4BE7B1D7C5E0EE26F0854"
+  },
+  {
+    "path": "docs\\evidence\\assignment0061j-repeat-output.json",
+    "sha256": "6C69A7F78EA4A4D34E317764827E4A0D1827A8422C5FFB8274AE5A415D2822FA"
+  },
+  {
+    "path": "docs\\evidence\\assignment0061j-review-output.json",
+    "sha256": "668A3BF9CED0426E537202FC971D07679CCC9F8A4A221C4391315163E349329E"
+  },
+  {
+    "path": "docs\\evidence\\assignment0061j-review-repeat.json",
+    "sha256": "53F9D27933942347F2D6A511B1CFA505B7E8272F88D5C9C46C9D30B015F6FFD3"
+  },
+  {
+    "path": "docs\\evidence\\assignment0061j-review-run.json",
+    "sha256": "88FB97AE3506B5CCAAD65E212CB9787B42B8EC3ED0D9A9F41702AAB21668EDA9"
+  },
+  {
+    "path": "docs\\evidence\\assignment0061j-test-manifest.json",
+    "sha256": "DD82568B9E52200B60C81F322AEB9A9E0702CF5EDC9B4863CBEDB71FFB49FA95"
+  },
+  {
+    "path": "tests\\economy-readiness\\BuildHarness.ps1",
+    "sha256": "F756EFD17C4BE4E2BACCDE6614C9333FAAA7662FC2E622A968C27826D041AC07"
+  },
+  {
+    "path": "tests\\economy-readiness\\FakeStore.lua",
+    "sha256": "6C78A7F4BB495DDCE06251056543B9AF48A559A665875081146E601F5341628F"
+  },
+  {
+    "path": "tests\\economy-readiness\\README.md",
+    "sha256": "FC59EFFD88C027F840032D807E473E829963C5A708E4207706D350B7D246127A"
+  },
+  {
+    "path": "tests\\economy-readiness\\Review_Test.lua",
+    "sha256": "DC6FE2C2E9D4BC64C654072B4DD226FEBEE3F8D614DB21E378AB277454B32A85"
+  }
+]

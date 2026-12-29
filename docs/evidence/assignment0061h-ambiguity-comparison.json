@@ -1,0 +1,18 @@
+[
+  {
+    "case": "Commit ambiguous result after prior success reconciles",
+    "wantedHadWriter": true,
+    "equalBefore": false,
+    "equalAfterRemovingWriterFromBoth": true,
+    "liveRevision": 1,
+    "storedRevision": 2
+  },
+  {
+    "case": "Flush ambiguous result after prior success reconciles",
+    "wantedHadWriter": true,
+    "equalBefore": false,
+    "equalAfterRemovingWriterFromBoth": true,
+    "liveRevision": 1,
+    "storedRevision": 2
+  }
+]

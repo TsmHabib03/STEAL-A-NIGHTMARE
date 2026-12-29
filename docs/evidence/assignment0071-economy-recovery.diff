@@ -1,0 +1,324 @@
+--- saved/ServerScriptService.NightmareServer.CollectionService
+
++++ auto-recovery/ServerScriptService.NightmareServer.CollectionService
+
+@@ -171,11 +171,8 @@
+
+ 		local marker = markerFolder and markerFolder:FindFirstChild(string.format("Pedestal_Position_%02d", slot))
+ 		if id and marker and marker:IsA("BasePart") then
+ 			local creature = CreatureModel.Create(id)
+-			if not creature then continue end
+ 			creature.Name = "Displayed_" .. id
+-			-- The approved template pivot is bottom-center, with its face on local -Z.
+-			local markerTop = marker.CFrame * CFrame.new(0, marker.Size.Y / 2, 0)
+-			creature:PivotTo(markerTop)
++			creature:PivotTo(marker.CFrame * CFrame.new(0, marker.Size.Y / 2 + 1.45, 0))
+ 			creature.Parent = Workspace
+ 			displays[plot.Name .. ":" .. tostring(slot)] = creature
+ 		end
+@@ -344,4 +341,3 @@
+
+ end)
+ 
+ return CollectionService
+-
+--- saved/ServerScriptService.NightmareServer.CreatureModel
+
++++ auto-recovery/ServerScriptService.NightmareServer.CreatureModel
+
+@@ -1,30 +1,45 @@
+
+ --!strict
+-local ServerStorage = game:GetService("ServerStorage")
+ local CreatureModel = {}
+ 
+-function CreatureModel.Create(instanceId: string): Model?
+-	-- A display failure must never interrupt a committed placement or its receipt.
+-	local assets = ServerStorage:FindFirstChild("NightmareAssets")
+-	local folder = assets and assets:FindFirstChild("Creatures")
+-	local template = folder and folder:FindFirstChild("NM001_Tucklet_v003")
+-	if not template or not template:IsA("Model") or not template.Archivable
+-		or not template:FindFirstChildWhichIsA("MeshPart", true) then
+-		warn("Missing or invalid NM001_Tucklet_v003 display template for " .. instanceId)
+-		return nil
+-	end
+-
+-	local model = template:Clone()
++function CreatureModel.Create(instanceId: string): Model
++	local model = Instance.new("Model")
+ 	model.Name = "Tucklet_" .. instanceId
+ 	model:SetAttribute("CreatureId", instanceId)
+ 	model:SetAttribute("SpeciesId", "NM001")
+-	for _, part in model:GetDescendants() do
+-		if part:IsA("BasePart") then
+-			part.Anchored = true
+-			part.CanCollide = false
+-			part.CanTouch = false
+-			part.CanQuery = true
+-		end
+-	end
++
++	local body = Instance.new("Part")
++	body.Name = "QuiltBody"
++	body.Size = Vector3.new(5, 2.6, 4)
++	body.Color = Color3.fromRGB(126, 119, 164)
++	body.Material = Enum.Material.Fabric
++	body.Shape = Enum.PartType.Block
++	body.Anchored = true
++	body.CanCollide = false
++	body.TopSurface = Enum.SurfaceType.Smooth
++	body.BottomSurface = Enum.SurfaceType.Smooth
++	body.Parent = model
++
++	local corner = Instance.new("Part")
++	corner.Name = "StitchedCorner"
++	corner.Size = Vector3.new(1.2, 1.1, 1.2)
++	corner.Color = Color3.fromRGB(210, 199, 225)
++	corner.Material = Enum.Material.Fabric
++	corner.Anchored = true
++	corner.CanCollide = false
++	corner.Parent = model
++
++	local face = Instance.new("Part")
++	face.Name = "ButtonEyes"
++	face.Size = Vector3.new(1.35, 0.35, 0.18)
++	face.Color = Color3.fromRGB(35, 30, 48)
++	face.Material = Enum.Material.SmoothPlastic
++	face.Anchored = true
++	face.CanCollide = false
++	face.Parent = model
++
++	model.PrimaryPart = body
++	corner.CFrame = body.CFrame * CFrame.new(-1.75, 1.55, -0.45) * CFrame.Angles(0, 0, math.rad(-18))
++	face.CFrame = body.CFrame * CFrame.new(0, 0.45, -2.08)
+ 	return model
+ end
+ 
+--- saved/ServerScriptService.NightmareServer.MockPersistence
+
++++ auto-recovery/ServerScriptService.NightmareServer.MockPersistence
+
+@@ -3,36 +3,13 @@
+
+ local MockPersistence = {}
+ local records: {[number]: any} = {}
+ local failures = {Load = 0, Save = 0, Release = 0}
++
+ local function copy(value: any): any
+ 	if type(value) ~= "table" then return value end
+ 	local result = {}
+ 	for key, item in pairs(value) do result[copy(key)] = copy(item) end
+ 	return result
+ end
+-local controls: {[number]: BindableEvent} = {}
+-local delaySeconds = 0
+-local ambiguousNext = false
+-local failNext = false
+-
+-function MockPersistence.TestReset()
+-	table.clear(records); failures.Load=0; failures.Save=0; failures.Release=0
+-	table.clear(controls); delaySeconds=0; ambiguousNext=false; failNext=false
+-end
+-function MockPersistence.TestSetWriteYield(seconds: number) delaySeconds=seconds end
+-function MockPersistence.TestWaitForWrite(userId: number): boolean
+-	local event=controls[userId]
+-	if not event then return false end
+-	event.Event:Wait(); controls[userId]=nil; return true
+-end
+-function MockPersistence.TestReleaseWrite(userId: number)
+-	local event=controls[userId]
+-	if event then event:Fire() end
+-end
+-function MockPersistence.TestFailNextWrite() failNext=true end
+-function MockPersistence.TestAmbiguousNextWrite() ambiguousNext=true end
+-function MockPersistence.TestRecord(userId: number) return copy(records[userId]) end
+-
+-
+ 
+ function MockPersistence.Acquire(_self: any, userId: number, token: string, generation: number, leaseSeconds: number): (string, any?)
+ 	if failures.Load > 0 then failures.Load -= 1; return "Unavailable", "Injected load failure" end
+@@ -55,20 +32,12 @@
+
+ 	local record = records[userId]
+ 	if not record or not record.Writer or record.Writer.Token ~= token or record.Writer.Generation ~= generation then return "Conflict", nil end
+ 	if record.Revision ~= expectedRevision then return "Conflict", nil end
+-	if delaySeconds > 0 then
+-		local gate=Instance.new("BindableEvent")
+-		controls[userId]=gate
+-		task.delay(delaySeconds,function() if controls[userId]==gate then gate:Fire() end end)
+-		gate.Event:Wait(); gate:Destroy(); controls[userId]=nil; delaySeconds=0
+-	end
+-	if failNext then failNext=false; return "Unavailable", "Injected save failure" end
+ 	if failures.Save > 0 then failures.Save -= 1; return "Unavailable", "Injected save failure" end
+ 	local saved = copy(nextRecord)
+ 	saved.Revision = expectedRevision + 1
+ 	saved.Writer = copy(record.Writer)
+ 	saved.Writer.LeaseExpiresAt = os.time() + 120
+ 	records[userId] = copy(saved)
+-	if ambiguousNext then ambiguousNext=false; return "Unknown", "Injected ambiguous result" end
+ 	return "Committed", saved
+ end
+ 
+@@ -82,4 +51,3 @@
+
+ end
+ 
+ return MockPersistence
+-
+--- saved/ServerScriptService.NightmareServer.ProfileService
+
++++ auto-recovery/ServerScriptService.NightmareServer.ProfileService
+
+@@ -86,20 +86,14 @@
+
+ 	local state = profiles[player]
+ 	if not state then return false, "NotLoaded" end
+ 	local expected = state.Data.Revision
+-	-- AddIncome may run while the adapter yields, outside the mutation queue.
+-	-- Snapshot the live balance and dirty-income counter so the post-write delta
+-	-- contains only income earned during this write, never a transaction debit.
+-	local coinsAtWriteStart = state.Data.Coins
+-	local incomeAtWriteStart = state.IncomeSinceCheckpoint or 0
+ 	local status, result
+ 	local attempts = 0
+ 	for attempt = 1, StorageConfig.RetryLimit do
+ 		attempts = attempt
+ 		status, result = adapter:Update(player.UserId, state.Token, state.Generation, expected, proposed)
+ 		if status == "Committed" then
+-			local accrued = math.max(0, state.Data.Coins - coinsAtWriteStart)
++			local accrued = math.max(0, state.Data.Coins - proposed.Coins)
+ 			state.Data = clone(result); state.Data.Coins += accrued; state.Dirty = accrued > 0
+-			state.IncomeSinceCheckpoint = math.max(0, (state.IncomeSinceCheckpoint or 0) - incomeAtWriteStart)
+ 			state.LastPersistedCoins = result.Coins; state.LastCheckpoint = os.clock(); return true, nil
+ 		end
+ 		if status == "Unknown" then
+@@ -108,9 +102,8 @@
+
+ 			if checkStatus == "Committed" and current.Revision == expected + 1 then
+ 				local actual = clone(current); actual.Writer = nil
+ 				if sameValue(actual, wanted) then
+-					local accrued = math.max(0, state.Data.Coins - coinsAtWriteStart)
++					local accrued = math.max(0, state.Data.Coins - proposed.Coins)
+ 					state.Data = clone(current); state.Data.Coins += accrued; state.Dirty = accrued > 0
+-					state.IncomeSinceCheckpoint = math.max(0, (state.IncomeSinceCheckpoint or 0) - incomeAtWriteStart)
+ 					state.LastPersistedCoins = current.Coins; state.LastCheckpoint = os.clock(); return true, nil
+ 				end
+ 			end
+@@ -164,18 +157,13 @@
+
+ 	if not state.Dirty then return true, nil end
+ 	if not enterQueue(player) then return false, "NotReady" end
+ 	local proposed = clone(state.Data)
+-	local incomeIncludedInWrite = state.IncomeSinceCheckpoint or 0
+ 	local ok, err = commit(player, proposed)
+ 	if not ok and err ~= "Unknown" then
+-		-- Roll back only the income represented by the rejected snapshot. Income
+-		-- earned while Update yielded is still live and must be retried later.
+-		local incomeStillPending = math.max(0, (state.IncomeSinceCheckpoint or 0) - incomeIncludedInWrite)
+-		state.Data.Coins -= incomeIncludedInWrite
+-		state.Dirty = incomeStillPending > 0
+-		state.IncomeSinceCheckpoint = incomeStillPending
+-	end
+-	-- commit already removes only the income included in its snapshot.
+-	-- Any income accrued during the adapter yield remains dirty for the next flush.
++		state.Data.Coins -= state.IncomeSinceCheckpoint or 0
++		state.Dirty = false
++		state.IncomeSinceCheckpoint = 0
++	end
++	if ok then state.IncomeSinceCheckpoint = 0 end
+ 	leaveQueue(player)
+ 	return ok, err
+ end
+@@ -226,4 +214,3 @@
+
+ end)
+ 
+ return ProfileService
+-
+--- saved/StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient
+
++++ auto-recovery/StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient
+
+@@ -68,58 +68,20 @@
+
+ local coinsLabel = makeLabel("Coins", 28, "Dream Coins · loading", 18)
+ coinsLabel.Font = Enum.Font.GothamBold
+ local plotLabel = makeLabel("Plot", 23, "Finding your plot…", 14)
+-local hatchRow = Instance.new("Frame")
+-hatchRow.Name = "StarterEggRow"
+-hatchRow.Size = UDim2.new(1, 0, 0, 58)
+-hatchRow.LayoutOrder = 3
+-hatchRow.BackgroundTransparency = 1
+-hatchRow.Visible = false
+-hatchRow.Parent = panel
+-
+ local eggButton = Instance.new("TextButton")
+ eggButton.Name = "HatchStarter"
+-eggButton.Size = UDim2.fromScale(1, 1)
++eggButton.Size = UDim2.new(1, 0, 0, 48)
+ eggButton.BackgroundColor3 = Color3.fromRGB(148, 120, 211)
+ eggButton.TextColor3 = Color3.new(1, 1, 1)
+ eggButton.Text = "Hatch Starter Egg · 100"
+ eggButton.TextSize = 16
+ eggButton.Font = Enum.Font.GothamBold
+ eggButton.AutoButtonColor = true
+-eggButton.Parent = hatchRow
++eggButton.LayoutOrder = 3
++eggButton.Parent = panel
+ local eggCorner = Instance.new("UICorner")
+ eggCorner.CornerRadius = UDim.new(0, 10)
+ eggCorner.Parent = eggButton
+-
+--- Build once, outside render(). Missing art must not block the hatch request.
+-task.spawn(function()
+-	local assets = ReplicatedStorage:WaitForChild("NightmareAssets", 10)
+-	local eggs = assets and assets:WaitForChild("Eggs", 10)
+-	local template = eggs and eggs:WaitForChild("StarterEgg_v001", 10)
+-	if not template or not template:IsA("Model") or not template.Archivable
+-		or not template:FindFirstChildWhichIsA("MeshPart", true) then
+-		warn("StarterEgg_v001 preview unavailable")
+-		return
+-	end
+-	local view = Instance.new("ViewportFrame")
+-	view.Name = "StarterEggPreview"
+-	view.BackgroundTransparency = 1
+-	view.Size = UDim2.fromOffset(58, 58)
+-	view.Ambient = Color3.fromRGB(185, 181, 201)
+-	view.LightColor = Color3.fromRGB(255, 244, 229)
+-	view.LightDirection = Vector3.new(1, -1, 1)
+-	local egg = template:Clone()
+-	egg:PivotTo(CFrame.identity)
+-	egg.Parent = view
+-	local camera = Instance.new("Camera")
+-	camera.FieldOfView = 32
+-	local center = Vector3.new(0, 1.5, 0)
+-	camera.CFrame = CFrame.lookAt(center + Vector3.new(0.65, 0.35, -6.1), center)
+-	camera.Parent = view
+-	view.CurrentCamera = camera
+-	view.Parent = hatchRow
+-	eggButton.Position = UDim2.fromOffset(64, 0)
+-	eggButton.Size = UDim2.new(1, -64, 1, 0)
+-end)
+ 
+ local collectionLabel = makeLabel("CollectionHeader", 22, "Your collection", 15)
+ collectionLabel.Font = Enum.Font.GothamBold
+@@ -178,7 +140,7 @@
+
+ 			if currentState then
+ 				coinsLabel.Text = string.format("Dream Coins · %d  (+%d/s)", currentState.Coins or 0, currentState.Rate or 0)
+ 				plotLabel.Text = currentState.Plot and ("Your home · " .. currentState.Plot:gsub("_", " ")) or "Waiting for a plot"
+-				hatchRow.Visible = currentState.StarterEggAvailable == true
++				eggButton.Visible = currentState.StarterEggAvailable == true
+ 			end
+ 		end)
+ 	end
+@@ -189,7 +151,7 @@
+
+ 	currentState = state
+ 	coinsLabel.Text = state.Ready and string.format("Dream Coins · %d  (+%d/s)", state.Coins or 0, state.Rate or 0) or "Dream Coins · loading"
+ 	plotLabel.Text = state.Plot and ("Your home · " .. state.Plot:gsub("_", " ")) or "Finding your plot…"
+-	hatchRow.Visible = state.StarterEggAvailable == true
++	eggButton.Visible = state.StarterEggAvailable == true
+ 	if message and message ~= "" then statusLabel.Text = message end
+ 	for _, child in ipairs(list:GetChildren()) do if child:IsA("TextButton") then child:Destroy() end end
+ 	for _, creature in ipairs(state.Creatures or {}) do

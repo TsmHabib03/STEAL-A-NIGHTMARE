@@ -1,0 +1,362 @@
+{
+  "before": {
+    "spawn": [],
+    "checks": [
+      {
+        "plot": 1,
+        "center": [
+          0.0,
+          -78.0
+        ],
+        "error": 0.0,
+        "width": 14.0,
+        "candidates": [
+          "SanctuaryGate",
+          "Pendant",
+          "Pendant.001"
+        ],
+        "eye": [
+          "-",
+          "-",
+          "-"
+        ],
+        "third": [
+          "-",
+          "-",
+          "-"
+        ],
+        "landmark": [
+          "Skywell",
+          "Elder",
+          "Elder",
+          "SanctuaryGate"
+        ]
+      },
+      {
+        "plot": 2,
+        "center": [
+          67.55,
+          -39.0
+        ],
+        "error": 0.0,
+        "width": 14.0,
+        "candidates": [
+          "SanctuaryGate.001",
+          "Pendant.002",
+          "Pendant.003"
+        ],
+        "eye": [
+          "-",
+          "-",
+          "-"
+        ],
+        "third": [
+          "-",
+          "-",
+          "-"
+        ],
+        "landmark": [
+          "Skywell",
+          "Elder",
+          "Elder",
+          "SanctuaryGate.001"
+        ]
+      },
+      {
+        "plot": 3,
+        "center": [
+          67.55,
+          39.0
+        ],
+        "error": 0.0,
+        "width": 14.0,
+        "candidates": [
+          "SanctuaryGate.002",
+          "Pendant.004",
+          "Pendant.005"
+        ],
+        "eye": [
+          "-",
+          "-",
+          "-"
+        ],
+        "third": [
+          "-",
+          "-",
+          "-"
+        ],
+        "landmark": [
+          "Skywell",
+          "Elder",
+          "Elder",
+          "SanctuaryGate.002"
+        ]
+      },
+      {
+        "plot": 4,
+        "center": [
+          0.0,
+          78.0
+        ],
+        "error": 0.0,
+        "width": 14.0,
+        "candidates": [
+          "SanctuaryGate.003",
+          "Pendant.006",
+          "Pendant.007"
+        ],
+        "eye": [
+          "-",
+          "-",
+          "-"
+        ],
+        "third": [
+          "-",
+          "-",
+          "-"
+        ],
+        "landmark": [
+          "Skywell",
+          "Elder",
+          "Elder",
+          "SanctuaryGate.003"
+        ]
+      },
+      {
+        "plot": 5,
+        "center": [
+          -67.55,
+          39.0
+        ],
+        "error": 0.0,
+        "width": 14.0,
+        "candidates": [
+          "SanctuaryGate.004",
+          "Pendant.008",
+          "Pendant.009"
+        ],
+        "eye": [
+          "-",
+          "-",
+          "-"
+        ],
+        "third": [
+          "-",
+          "-",
+          "-"
+        ],
+        "landmark": [
+          "Skywell",
+          "Elder",
+          "Elder",
+          "SanctuaryGate.004"
+        ]
+      },
+      {
+        "plot": 6,
+        "center": [
+          -67.55,
+          -39.0
+        ],
+        "error": 0.0,
+        "width": 14.0,
+        "candidates": [
+          "SanctuaryGate.005",
+          "Pendant.010",
+          "Pendant.011"
+        ],
+        "eye": [
+          "-",
+          "-",
+          "-"
+        ],
+        "third": [
+          "-",
+          "-",
+          "-"
+        ],
+        "landmark": [
+          "Skywell",
+          "Elder",
+          "Elder",
+          "SanctuaryGate.005"
+        ]
+      }
+    ]
+  },
+  "after": {
+    "spawn": [],
+    "checks": [
+      {
+        "plot": 1,
+        "center": [
+          0.0,
+          -78.0
+        ],
+        "error": 0.0,
+        "width": 14.0,
+        "candidates": [
+          "SanctuaryGate"
+        ],
+        "eye": [
+          "-",
+          "-",
+          "-"
+        ],
+        "third": [
+          "-",
+          "-",
+          "-"
+        ],
+        "landmark": [
+          "Skywell",
+          "Elder",
+          "Elder",
+          "Elder"
+        ]
+      },
+      {
+        "plot": 2,
+        "center": [
+          67.55,
+          -39.0
+        ],
+        "error": 0.0,
+        "width": 14.0,
+        "candidates": [
+          "SanctuaryGate.001"
+        ],
+        "eye": [
+          "-",
+          "-",
+          "-"
+        ],
+        "third": [
+          "-",
+          "-",
+          "-"
+        ],
+        "landmark": [
+          "Skywell",
+          "Elder",
+          "Elder",
+          "Elder"
+        ]
+      },
+      {
+        "plot": 3,
+        "center": [
+          67.55,
+          39.0
+        ],
+        "error": 0.0,
+        "width": 14.0,
+        "candidates": [
+          "SanctuaryGate.002"
+        ],
+        "eye": [
+          "-",
+          "-",
+          "-"
+        ],
+        "third": [
+          "-",
+          "-",
+          "-"
+        ],
+        "landmark": [
+          "Skywell",
+          "Elder",
+          "Elder",
+          "Elder"
+        ]
+      },
+      {
+        "plot": 4,
+        "center": [
+          0.0,
+          78.0
+        ],
+        "error": 0.0,
+        "width": 14.0,
+        "candidates": [
+          "SanctuaryGate.003"
+        ],
+        "eye": [
+          "-",
+          "-",
+          "-"
+        ],
+        "third": [
+          "-",
+          "-",
+          "-"
+        ],
+        "landmark": [
+          "Skywell",
+          "Elder",
+          "Elder",
+          "Elder"
+        ]
+      },
+      {
+        "plot": 5,
+        "center": [
+          -67.55,
+          39.0
+        ],
+        "error": 0.0,
+        "width": 14.0,
+        "candidates": [
+          "SanctuaryGate.004"
+        ],
+        "eye": [
+          "-",
+          "-",
+          "-"
+        ],
+        "third": [
+          "-",
+          "-",
+          "-"
+        ],
+        "landmark": [
+          "Skywell",
+          "Elder",
+          "Elder",
+          "-"
+        ]
+      },
+      {
+        "plot": 6,
+        "center": [
+          -67.55,
+          -39.0
+        ],
+        "error": 0.0,
+        "width": 14.0,
+        "candidates": [
+          "SanctuaryGate.005"
+        ],
+        "eye": [
+          "-",
+          "-",
+          "-"
+        ],
+        "third": [
+          "-",
+          "-",
+          "-"
+        ],
+        "landmark": [
+          "Skywell",
+          "Elder",
+          "Elder",
+          "Elder"
+        ]
+      }
+    ]
+  },
+  "orig": 416840,
+  "hits": []
+}

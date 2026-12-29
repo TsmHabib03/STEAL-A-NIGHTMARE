@@ -1,0 +1,15 @@
+title = "STEAL-A-NIGHTMARE secret scanning"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Downloaded tools and Git object internals are outside the source tree scan"
+paths = ['''(^|[\\/])scratch[\\/]''', '''(^|[\\/])\.git[\\/]''']
+
+[[allowlists]]
+description = "Verified expired synthetic harness lease GUIDs in eight immutable result files"
+condition = "AND"
+paths = ['''^docs[\\/]evidence[\\/]assignment0061(?:h-run[12]|i-(?:historical21|final-run|repeat-run|development-run)|j-review-(?:run|repeat))\.json$''']
+regexTarget = "line"
+regexes = ['''^\s*"(?:Token|LeaseToken)":\s*"[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}"\s*,?\s*$''']

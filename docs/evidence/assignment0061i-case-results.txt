@@ -1,0 +1,52 @@
+01 [PASS] Original21 | Harness cancels a stalled yielding worker | expected timeout caught and worker cancelled
+02 [PASS] Original21 | Harness release before entry is latched | live=0 stored=0 revision=1
+03 [PASS] Original21 | Harness missing release has a named deadline | adapter release timeout never-released
+04 [PASS] Original21 | Control reproduces production debit refund | REPRO live=100 stored=0 revision=1
+05 [PASS] Original21 | Commit successful 100 coin debit | live=0 stored=0 revision=1
+06 [PASS] Original21 | Commit preserves income during yielding debit | live=100 stored=100 revision=0 | live=107 stored=100 revision=0 | live=7 stored=0 revision=1 | live=7 stored=7 revision=2
+07 [PASS] Original21 | Flush succeeds and repeated clean Flush is a no op | live=110 stored=110 revision=1
+08 [PASS] Original21 | Flush success preserves income after snapshot | live=113 stored=110 revision=1 | live=113 stored=113 revision=2
+09 [PASS] Original21 | Flush definite failure retains its snapshot income | live=110 stored=100 revision=0 | live=110 stored=110 revision=1
+10 [PASS] Original21 | Flush failure preserves income during write and retry succeeds | live=113 stored=100 revision=0 | live=113 stored=113 revision=1
+11 [PASS] Original21 | Commit failure permits subsequent successful debit | live=100 stored=100 revision=0 | live=0 stored=0 revision=1
+12 [PASS] Original21 | Commit ambiguous result reconciles and subsequent write succeeds | live=4 stored=0 revision=1 | live=4 stored=4 revision=2
+13 [PASS] Original21 | Commit ambiguous non write retries once | live=0 stored=0 revision=1
+14 [PASS] Original21 | Flush ambiguous result preserves concurrent income | live=113 stored=110 revision=1 | live=113 stored=113 revision=2
+15 [PASS] Original21 | Flush unresolved Unknown preserves income for subsequent successful write | live=113 stored=100 revision=0 | live=113 stored=113 revision=1
+16 [PASS] Original21 | Commit ambiguous result after prior success reconciles | returned=true error=nil live=1 stored=1 | live=1 stored=1 revision=2
+17 [PASS] Original21 | Flush ambiguous result after prior success reconciles | returned=true error=nil live=113 stored=113 | live=113 stored=113 revision=2
+18 [PASS] Original21 | Queue drains after a normally released adapter barrier | live=80 stored=80 revision=2
+19 [PASS] Original21 | Entry barrier acknowledges readiness independently of release | live=0 stored=0 revision=1
+20 [PASS] Original21 | Reset rejects an active write and preserves queued Flush | live=1 stored=1 revision=2
+21 [PASS] Original21 | Queue recovers after an adapter exception | live=100 stored=100 revision=0 | live=101 stored=101 revision=1
+22 [PASS] Targeted | Acquire exception retries safely | live=100 stored=100 revision=0
+23 [PASS] Targeted | Acquire exhausted exceptions permit a later Load | live=100 stored=100 revision=0
+24 [PASS] Targeted | Acquire exception after lease acquisition reuses the session | live=100 stored=100 revision=0
+25 [PASS] Targeted | Update exception before side effect permits successful retry | live=0 stored=0 revision=1
+26 [PASS] Targeted | Update exception after commit applies exactly once | live=0 stored=0 revision=1 | live=0 stored=0 revision=1
+27 [PASS] Targeted | Reconciliation acquire exception retains outcome and income | live=7 stored=0 revision=1 | live=7 stored=7 revision=2
+28 [PASS] Targeted | Release exception permits idempotent Close retry
+29 [PASS] Targeted | Release exception after side effect is safely repeatable
+30 [PASS] Targeted | Close retry after failed final Flush retains earnings | live=110 stored=100 revision=0
+31 [PASS] Targeted | Transform exception discards partial changes and releases queue | live=100 stored=100 revision=0 | live=0 stored=0 revision=1
+32 [PASS] Targeted | Rejected mutation leaves no partial receipt or debit | live=100 stored=100 revision=0
+33 [PASS] Targeted | Pending ambiguous transaction replay and repeated reconciliation are idempotent | live=95 stored=90 revision=1 | live=95 stored=90 revision=1 | live=95 stored=95 revision=2
+34 [PASS] Targeted | Receipt replay after later revision does not debit or grant twice | live=20 stored=20 revision=2
+35 [PASS] Targeted | Receipt fingerprint mismatch rejects transaction reuse | live=0 stored=0 revision=1
+36 [PASS] Targeted | Committed receipt cannot be mutated by a later transaction | live=0 stored=0 revision=1 | live=1 stored=1 revision=2
+37 [PASS] Targeted | Concurrent replayed transaction shares one committed receipt | live=0 stored=0 revision=1
+38 [PASS] Targeted | Concurrent Flush calls checkpoint one dirty snapshot once | live=110 stored=110 revision=1
+39 [PASS] Targeted | Failed Flush last retry preserves all income for next mutation | live=113 stored=100 revision=0 | live=114 stored=114 revision=1
+40 [PASS] Targeted | Successive ambiguous revisions conserve concurrent income | live=76 stored=73 revision=3 | live=76 stored=76 revision=4
+41 [PASS] Targeted | Failed transaction has no partial receipt and later retry succeeds | live=100 stored=100 revision=0 | live=0 stored=0 revision=1
+42 [PASS] Targeted | Reset after Close fences stale barrier handles | live=0 stored=0 revision=1
+43 [PASS] Targeted | Repeated unresolved reconciliation eventually applies only one revision | live=6 stored=0 revision=1 | live=6 stored=6 revision=2
+44 [PASS] Targeted | Busy queue waiter leaves owner intact and later work succeeds | live=80 stored=80 revision=2
+45 [PASS] Targeted | Reentrant mutation rejects safely without queue corruption | live=0 stored=0 revision=1
+46 [PASS] Targeted | Income during transaction staging remains pending after commit | live=97 stored=90 revision=1 | live=97 stored=97 revision=2
+47 [PASS] Targeted | Receipt replay survives Close and Load in the mock session | live=0 stored=0 revision=1
+48 [PASS] Targeted | Reconciliation rejects matching gameplay with a foreign Writer | live=1 stored=1 revision=2
+49 [PASS] Targeted | Receipt capacity rejects a new operation while replay remains valid | live=90 stored=90 revision=1
+50 [PASS] Targeted | Exhausted Acquire exceptions after side effects retain lease identity | live=100 stored=100 revision=0
+[SUMMARY] 50 run, 50 passed, 0 failed, 0 unexpected timeouts
+[REPEAT] Fresh Play, 50 run, 50 passed, 0 failed, 0 unexpected timeouts

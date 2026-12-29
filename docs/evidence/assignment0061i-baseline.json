@@ -1,0 +1,342 @@
+[
+  {
+    "path": "assets\\eggs\\Nightmare_Egg_v001\\FirstPass\\Nightmare_Egg_v001.blend",
+    "sha256": "3896846D56B40D1D0D53B82073445E49DDF869B06496114ABF5B68866FC7737F"
+  },
+  {
+    "path": "Assignment006-Isolated\\default.project.json",
+    "sha256": "3C6580E0255740EEE71DE9CF8B174F32B7E604006BAAB66631E2EA89AC863EF1"
+  },
+  {
+    "path": "Assignment006-Isolated\\src\\client\\NightmareClient.client.lua",
+    "sha256": "07C91DDC09EC31ECA3E1EB9A75E2F4F45EF7496086AC1A9578280C2E70D0A10A"
+  },
+  {
+    "path": "Assignment006-Isolated\\src\\server\\CollectionService.lua",
+    "sha256": "A6AEBA550D524B9C59488065085B1FE8F31BCB3E1110603E00654964ED5740A9"
+  },
+  {
+    "path": "Assignment006-Isolated\\src\\server\\CreatureModel.lua",
+    "sha256": "7F43CB394F40330C0699A064C1B04C19CC9C507B0E13A66E08EAA203BFF32B70"
+  },
+  {
+    "path": "Assignment006-Isolated\\src\\server\\DataStoreAdapter.lua",
+    "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+  },
+  {
+    "path": "Assignment006-Isolated\\src\\server\\MockPersistence.lua",
+    "sha256": "895CEE3B4C0609B3FEBB4E9E950CE9580CCE20B26FCCDEA2AAF910C037C79709"
+  },
+  {
+    "path": "Assignment006-Isolated\\src\\server\\NightmareServer.server.lua",
+    "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+  },
+  {
+    "path": "Assignment006-Isolated\\src\\server\\ProfileService.lua",
+    "sha256": "DE6D61FA3A9AE5FC25FB4C5B6B8C0488960BDEFE3EA477B79DBEBA967E333076"
+  },
+  {
+    "path": "Assignment006-Isolated\\src\\server\\StorageConfig.lua",
+    "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+  },
+  {
+    "path": "Assignment006-Isolated\\src\\shared\\CreatureDefinitions.lua",
+    "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+  },
+  {
+    "path": "Assignment006-Isolated\\src\\shared\\GameConfig.lua",
+    "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+  },
+  {
+    "path": "Assignment006_2\\Dreamyard-006_2-QA.rbxl",
+    "sha256": "2583EBB5E967A75D8877EC19FC21B7D3DB8AF365549B18C866626A205524918B"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\architecture\\AbbeyWall.blend",
+    "sha256": "E2A6687D35C2CB009A74F223A3BE6E5918A1F54D9A1FB584BD58D11BCEAC0430"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\architecture\\BrokenArch.blend",
+    "sha256": "FA73AB8B87358E268111A1D939B03A910E0366F944C68FD9979625A6873504AC"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\architecture\\Pillar.blend",
+    "sha256": "24E0565229B9FB4DB8C9519FE0D04F7088274AED65030605C927B00F9F077059"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\architecture\\Rubble.blend",
+    "sha256": "B1035E91DACD733527FB5A7EFC56824EE9A06CAD0BE5137BD0145F23F9FF9DC8"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\architecture\\SanctuaryGate.blend",
+    "sha256": "99C36A94E4527A0044DF097C4D1A317D450A9D24396ABC45D822EF847B8D8665"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\decorations\\Birdbath.blend",
+    "sha256": "7853D5C3EAB401D382217B8D992680D343E276B86F879500EC56E12396694CE3"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\decorations\\Chain.blend",
+    "sha256": "465C2B56BC54D3924487CBC8D6AFDACDDB242C71D7DA707ABAB612462F48B0AF"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\decorations\\Lamplighter.blend",
+    "sha256": "5BB01EE108C01FD171626F4160410B06E8AF44D004CB383DFE83F3605AE5B89E"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\decorations\\Pendant.blend",
+    "sha256": "418EC8AB82F01543AA0CCE85A9C4BC5DBB0313D34ACD534EC46620D99B483177"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\decorations\\Shard.blend",
+    "sha256": "56672DF09AF8E898A2D0BFFAF411C109289459B7584D280B856FF45B1C787F90"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\decorations\\Sign.blend",
+    "sha256": "F4DB0ADA352FB68994894A7CF6A4434CDA0F60268B6A2968CE8E6B93D4DA936D"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\decorations\\Watcher.blend",
+    "sha256": "45FF0DDA5D89BA48B014BC31DCADBFD9EBAB454DA6799B60DF9F0A1CE9D62BD1"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\landmarks\\Elder.blend",
+    "sha256": "A9972D121090C065CBDEBA8F6B151F8D2DED0687A193DFDD6AF70A094B2A783B"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\landmarks\\Inlay.blend",
+    "sha256": "83B07F919D30EC4C6FE8E3764F9C9996F93D49F52563BBB2D2D092D76A1B6A65"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\landmarks\\Skywell.blend",
+    "sha256": "091C2F9C189056278E6BD5E99ECA7BC9F6A9B9F9737467F776BF6BE2AE31A18E"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\plots\\Seal01.blend",
+    "sha256": "1941A27A971A696ABD7391603A837E61EB7E7D1054278FC7364B3C28263C6808"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\plots\\Seal02.blend",
+    "sha256": "812DDACDA8E39F71F949C1F370669E13FB1D4DCBD8CCC36889A0677AF2442EAF"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\plots\\Seal03.blend",
+    "sha256": "CD78B3691845430D835C87B3904CA0BAC1B9F038A8375157AAC049D8970B50EF"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\plots\\Seal04.blend",
+    "sha256": "1CD892A08F2DAB6022F48C0DF4EAB48AF64C0E780BC86540D2CAC2551396ADCC"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\plots\\Seal05.blend",
+    "sha256": "92B9F0E76F67F0DF91CE66467FA541706D735ED41D9B116C990CA0CB469D8E9C"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\plots\\Seal06.blend",
+    "sha256": "BF35FE9E96CDA5A5E58D4663486AC4F7BC91CC12D0CD623FD6893F3B9535992F"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\plots\\Terrace.blend",
+    "sha256": "1C9E1BC8530BEAD8A1A300DE5C1A6BC41A4B608BE7ED54C3EA9DD7C2283EF9B5"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\terrain\\Bank.blend",
+    "sha256": "34A60C81C95A4C3ECBB9F66BEAB69604FF5F082B9DC279628E3E80880F5FA2B1"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\terrain\\Court.blend",
+    "sha256": "EA4315B9641B552056D6D50B37546A2338F2D5B090F63CECA6FA2659745AC889"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\terrain\\Curb.blend",
+    "sha256": "7C43657BB6D0DF07D720B64CDCD899E6CFF1C6B24798CBE10C98804A11F2659D"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\terrain\\Moss.blend",
+    "sha256": "AE36BE993CD0DC57A747688684E183D8BAE1AE9DBF90E7E8EA6BF4928DF2A1CD"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\terrain\\Scree.blend",
+    "sha256": "39C27BF42EC69B0E4A6709BD894FCCC0289E6BBEBACC5F3A8DBDCBFB6C3459F3"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\terrain\\Underlay.blend",
+    "sha256": "31F88218F21C023CA97EBC45132D14B3A0228EED903B9D56436C43B3FEDDC4FD"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\terrain\\Walk26.blend",
+    "sha256": "8E6D9F71BD4465A5EF8017D6B5D16513329BB5332D3828FD3FF5EC6D87F68F9B"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\terrain\\WalkShort.blend",
+    "sha256": "57534920FEAD019C1EC6DB2A4756C4C5FCA411328AD13E79A07E86A221EEF9B2"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\vegetation\\Caps.blend",
+    "sha256": "B55395F036BED2D3018B788B7A4876F85C74EBDEA4B3E7CD3D17AFA5F000525E"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\vegetation\\DreamBloom.blend",
+    "sha256": "6AE9051996C6C488C8E00DB2475D1DC9D55E7D5CDBDDE16AB0CBCD5C5942B17B"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\vegetation\\Fern.blend",
+    "sha256": "804308A583CEE93AA43FB6C3092BDE9594445B92F74C7D4C6EED2E4813E65EB9"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\vegetation\\Grove.blend",
+    "sha256": "88B566C9702C83938CACEC4CE5E47C02D9CDD7946BF961F1FB59E25171389BD8"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\vegetation\\Hedge.blend",
+    "sha256": "1791EB45FAB6BD7F4BFE0FEACA712CB3BE429B0F1B3CCDE8202B90992086AF08"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\vegetation\\Root.blend",
+    "sha256": "2587380A5FEF62DD447226BA2EE2907A1B9A8C724CCB68DBE5D36860577429E2"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\vegetation\\Sedge.blend",
+    "sha256": "018052E3D82B431C2814F40FCDDC1641946C94C02535C1D677105CC643673487"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\assets\\vegetation\\Snag.blend",
+    "sha256": "DB8CD6271014C8976C86262BD6AC1DF82E2A41D10EB910181E0CE4D0DC46465C"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\Forgotten_Dreamyard.blend",
+    "sha256": "DDF447191264DC64F8A7FD3B994F9699768920194736379659DBF5009FE644DE"
+  },
+  {
+    "path": "blender\\environment\\Forgotten_Dreamyard\\Forgotten_Dreamyard_Review.blend",
+    "sha256": "88A2EA3A930B7CEC6A61E4213DADA07A81EDCAA0CC7D9F0141A3420A272CD173"
+  },
+  {
+    "path": "blender\\models\\Nightmare_Egg_v001.blend",
+    "sha256": "FD3A05785CB4E5D549B06CC99CC3EFA4ECC77A5A6F24018EFE0328733750040E"
+  },
+  {
+    "path": "blender\\models\\NM001_Tucklet_v003.blend",
+    "sha256": "E1403DB8AA9D81BE546354AD9811719024DAB59879335FC1C57E6A2847E6320F"
+  },
+  {
+    "path": "blender\\models\\Tucklet.blend",
+    "sha256": "330FD3515A608655FF0C035CA33E379C96F574E2AE2F25EF39E8B8CCF7E9BE8F"
+  },
+  {
+    "path": "default.project.json",
+    "sha256": "3C6580E0255740EEE71DE9CF8B174F32B7E604006BAAB66631E2EA89AC863EF1"
+  },
+  {
+    "path": "docs\\ASSIGNMENT_006_1R_HARNESS_INVESTIGATION.md",
+    "sha256": "562A0C03ED0D1545B95100C456436BE9DB5447CE618697F9281A1F35B141B417"
+  },
+  {
+    "path": "Forgotten-Dreamyard-005-Isolated.rbxl",
+    "sha256": "0E9A79686BBF26C69C10019F5327A8F513EEE0E04CD1118B09818E40999DFD4D"
+  },
+  {
+    "path": "Forgotten-Dreamyard-005.1-Collision.rbxl",
+    "sha256": "7B9782AF4EDC4A8420FAA95EF001741A158847AA8CCD9055ECDCC71BCD11159E"
+  },
+  {
+    "path": "Forgotten-Dreamyard-006-Egg-Tucklet-Integration.rbxl",
+    "sha256": "7D9D1F1FE7ABECC092BADE90F571C53FA16CC3CE33DEB5F0C99BDF19895E9E25"
+  },
+  {
+    "path": "Forgotten-Dreamyard-006-UNIFIED-FULLMAP.rbxl",
+    "sha256": "2583EBB5E967A75D8877EC19FC21B7D3DB8AF365549B18C866626A205524918B"
+  },
+  {
+    "path": "Place1.rbxl",
+    "sha256": "5B9D2D28990BEC878B8A49F15EF944C23EECB78B3CC0E5095CD3F688701E9845"
+  },
+  {
+    "path": "src\\client\\NightmareClient.client.lua",
+    "sha256": "C0E7C9D4D5CB05A49245741EE2D2FC6CCFA443B29A2F7BF6F4245F4E4FF81B1E"
+  },
+  {
+    "path": "src\\server\\CollectionService.lua",
+    "sha256": "1F968C91FA6E5F8832E268922F8E16AB6AFE81AE01025A9F5F61E1F0A770CD8B"
+  },
+  {
+    "path": "src\\server\\CreatureModel.lua",
+    "sha256": "B529DEF01B707B44F6E1576857F8EF7C79C161F4595BECC629774D663A11CA3C"
+  },
+  {
+    "path": "src\\server\\DataStoreAdapter.lua",
+    "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+  },
+  {
+    "path": "src\\server\\MockPersistence.lua",
+    "sha256": "1C7C7A8DA69C97673499FB3AC8A497F6D043DB0565AD2850CE376D24932D2E0E"
+  },
+  {
+    "path": "src\\server\\NightmareServer.server.lua",
+    "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+  },
+  {
+    "path": "src\\server\\ProfileService.lua",
+    "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+  },
+  {
+    "path": "src\\server\\StorageConfig.lua",
+    "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+  },
+  {
+    "path": "src\\shared\\CreatureDefinitions.lua",
+    "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+  },
+  {
+    "path": "src\\shared\\GameConfig.lua",
+    "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+  },
+  {
+    "path": "STEAL-A-NIGHTMARE-Prototype-001.rbxl",
+    "sha256": "1B8F04B8718BE7EC7B9EB7E0F1AC070666023C12AF6AECEBE812446AEF80C87C"
+  },
+  {
+    "path": "STEAL-A-NIGHTMARE-Prototype-002.1-Backup.rbxl",
+    "sha256": "1B8F04B8718BE7EC7B9EB7E0F1AC070666023C12AF6AECEBE812446AEF80C87C"
+  },
+  {
+    "path": "STEAL-A-NIGHTMARE-Prototype-003.1.rbxl",
+    "sha256": "E972429F11FCED3BB5641422C34D4737C637276B17E37390AB478AFEAB8E5C26"
+  },
+  {
+    "path": "STEAL-A-NIGHTMARE-Prototype-003.1A.rbxl",
+    "sha256": "CDD448AC4B860E83957DF1EB4E281BCB7EB55E5B83229D00D1DA8C5E4E3157FC"
+  },
+  {
+    "path": "STEAL-A-NIGHTMARE-Tucklet-v003-LocalImport-Test.rbxl",
+    "sha256": "CDD448AC4B860E83957DF1EB4E281BCB7EB55E5B83229D00D1DA8C5E4E3157FC"
+  },
+  {
+    "path": "STEAL-A-NIGHTMARE-Tucklet-v003-Test.rbxl",
+    "sha256": "CDD448AC4B860E83957DF1EB4E281BCB7EB55E5B83229D00D1DA8C5E4E3157FC"
+  },
+  {
+    "path": "tests\\economy-harness\\BarrierAdapter.lua",
+    "sha256": "8605F4AF7A50E6CFC00AA1D4819E17ECF2F6286B91E2CBE3115EA37EF9188B96"
+  },
+  {
+    "path": "tests\\economy-harness\\BuildHarness.ps1",
+    "sha256": "1BA7E265B6AAD936240421E3DFA1A8103E44C004EDEA8AFD3A28FD17D598F111"
+  },
+  {
+    "path": "tests\\economy-harness\\Fixture.lua",
+    "sha256": "BCD2B6C269F1D3AB3B3FF389AB181D4368D5D67CC32243C9B453492266E983D9"
+  },
+  {
+    "path": "tests\\economy-harness\\ProfileService_Test.lua",
+    "sha256": "20824C4CCF25680C3A8E6A421D4663D87D67C5C566B6F0B1A1B6981DB6DC8D1B"
+  },
+  {
+    "path": "tests\\economy-harness\\README.md",
+    "sha256": "8FD1FBD684A678669DE129A2DA1B5B8CA7511660FCA00DC1DFFEF35634B2087D"
+  },
+  {
+    "path": "tests\\economy-harness\\RunUnitTest.lua",
+    "sha256": "E99AA26FAAAA15D57C6346CC354E1B61C1E632F1EAEC16DED8D579D9D559783D"
+  }
+]

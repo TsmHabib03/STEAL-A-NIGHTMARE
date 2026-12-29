@@ -1,0 +1,15 @@
+# Preserve the captured bytes across platforms, including mixed historical line endings.
+# This avoids rewriting protected/reproducibility inputs during the initial checkpoint.
+* -text
+* whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Binary files use ordinary Git blobs in this bounded initial project checkpoint.
+# No LFS pointer or external LFS object is required to restore this revision.
+*.rbxl binary
+*.blend binary
+*.fbx binary
+*.png binary
+*.jpg binary
+
+# Patch evidence contains intentional leading context spaces and original whitespace.
+*.diff -whitespace

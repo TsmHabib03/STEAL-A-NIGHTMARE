@@ -1,0 +1,105 @@
+{
+  "capturedAtUtc": "2026-12-29T07:27:04.1533089Z",
+  "unit": "Logical file bytes, not allocated disk space",
+  "workspaceExcludes": ".git",
+  "workspaceBeforeFiles": 336,
+  "workspaceBeforeBytes": 186177724,
+  "workspaceAfterFiles": 357,
+  "workspaceAfterBytes": 192637079,
+  "externalFixedCohortFiles": 131,
+  "externalBeforeBytes": 43105079,
+  "externalAfterBytes": 43105079,
+  "combinedBeforeBytes": 229282803,
+  "combinedAfterBytes": 235742158,
+  "workspaceByteDelta": 6459355,
+  "removedFiles": 0,
+  "removalSavingsBytes": 0,
+  "preservedBinaryCopiesBytes": 5465770,
+  "theoreticalDuplicateUpperBoundBytes": 16900655,
+  "addedFiles": [
+    {
+      "path": ".gitignore",
+      "bytes": 313
+    },
+    {
+      "path": "backups/assignment007-20261229/Economy-0061-Isolated_AutoRecovery_0.rbxl",
+      "bytes": 2732368
+    },
+    {
+      "path": "backups/assignment007-20261229/Economy-0061-Isolated.rbxl",
+      "bytes": 2733402
+    },
+    {
+      "path": "backups/assignment007-20261229/preservation-manifest.json",
+      "bytes": 958
+    },
+    {
+      "path": "backups/assignment007-20261229/README.md",
+      "bytes": 1418
+    },
+    {
+      "path": "docs/ASSIGNMENT_007_PROJECT_CONSOLIDATION_REPORT.md",
+      "bytes": 28979
+    },
+    {
+      "path": "docs/evidence/assignment007-baseline.json",
+      "bytes": 217066
+    },
+    {
+      "path": "docs/evidence/assignment007-duplicates.json",
+      "bytes": 15723
+    },
+    {
+      "path": "docs/evidence/assignment007-git-audit.json",
+      "bytes": 1950
+    },
+    {
+      "path": "docs/evidence/assignment007-inventory.csv",
+      "bytes": 326985
+    },
+    {
+      "path": "docs/evidence/assignment007-places.csv",
+      "bytes": 35482
+    },
+    {
+      "path": "docs/evidence/assignment007-places.md",
+      "bytes": 14464
+    },
+    {
+      "path": "docs/evidence/assignment007-process-audit.json",
+      "bytes": 1612
+    },
+    {
+      "path": "docs/evidence/assignment007-script-comparison.json",
+      "bytes": 9228
+    },
+    {
+      "path": "docs/evidence/assignment007-storage.json",
+      "bytes": 2753
+    },
+    {
+      "path": "docs/evidence/assignment007-studio-audit.json",
+      "bytes": 911
+    },
+    {
+      "path": "docs/evidence/assignment007-studio-edit-captures.json",
+      "bytes": 114750
+    },
+    {
+      "path": "docs/evidence/assignment007-verification.json",
+      "bytes": 199968
+    },
+    {
+      "path": "tools/Export-ProjectInventory.ps1",
+      "bytes": 8212
+    },
+    {
+      "path": "tools/Measure-ProjectConsolidation.ps1",
+      "bytes": 4214
+    },
+    {
+      "path": "tools/Test-ProjectConsolidation.ps1",
+      "bytes": 6298
+    }
+  ]
+}

@@ -1,10 +1,38 @@
 # STEAL A NIGHTMARE
 
-**Design review · Local development environment prepared · Awaiting approval to implement**
+**Local prototype · Main scene and source checkpoint tracked through Git**
 
 Hatch a strange little nightmare, put it to work in your bedroom base, then follow the sound of an alarm across the midnight courtyard. A mobile-first multiplayer Roblox collection simulator with playful scares, passive income and stealing.
 
-Start with the [decision log](docs/DECISION_LOG.md) and [Prototype 001 specification](docs/PROTOTYPE_001_SPECIFICATION.md). Permanent theft is the preferred direction. Earlier temporary-guest examples are reserved for a possible event. The prototype rules remain proposals. No playable build, live sync or release has been prepared.
+Start with the [decision log](docs/DECISION_LOG.md) and [Prototype 001 specification](docs/PROTOTYPE_001_SPECIFICATION.md). The Tucklet hatch, placement, income and HUD loop has passed a historical single-client Studio Play check. Local mock persistence does not survive a server restart. Multiplayer validation, durable persistence and theft remain incomplete. `Place1.rbxl` preserves an earlier Milestone 003 state. The earlier Milestone 002.1 snapshot remains `STEAL-A-NIGHTMARE-Prototype-001.rbxl`.
+
+## Current project and recovery
+
+The authoritative playable baseline named in Assignment 007 is [Forgotten-Dreamyard-006-UNIFIED-FULLMAP.rbxl](Forgotten-Dreamyard-006-UNIFIED-FULLMAP.rbxl). Keep its embedded scene and approved assets intact. Building the root Rojo project alone does not restore the full map or imported assets.
+
+The owner identified `Economy-0061-Isolated.rbxl` in Windows Temp as the working economy test. [Verified preservation copies](backups/assignment007-20261229/README.md) retain its saved file and a distinct newer auto-recovery file. [Offline reconciliation](docs/ASSIGNMENT_007_1_ECONOMY_RECONCILIATION.md) confirms that the saved file retains five isolated scripts replaced by root versions in auto-recovery. Both remain preserved. No verified canonical economy repair was selected.
+
+Assignment 007.1 authorizes the first complete project checkpoint on `main` in [GitHub](https://github.com/TsmHabib03/STEAL-A-NIGHTMARE). See the [tracking and cleanup report](docs/ASSIGNMENT_007_1_GITHUB_MAIN_AND_CLEANUP_REPORT.md) for exact commit/push verification, file inventory and restore results. The [earlier 007 report](docs/ASSIGNMENT_007_PROJECT_CONSOLIDATION_REPORT.md) preserves the pre-checkpoint audit.
+
+FULLMAP already embeds the earlier isolated proposal and mock test controls. Root source differs. The main scene is a preserved local prototype baseline with known economy and presentation limits. [Economy integration remains blocked](docs/ASSIGNMENT_006_1R_J_INTEGRATION_READINESS.md). Do not bulk-sync either root or isolated source over the scene to resolve that difference.
+
+## Authoritative development workflow
+
+- `main` is the primary development branch. `origin/main` is its GitHub upstream. Preserve history and use ordinary reviewed pushes. Never force-push.
+- The main playable scene is the root FULLMAP file linked above. Gameplay source lives in `src/server`, `src/client` and `src/shared`, mapped by `default.project.json`. The source-only build does not recreate Studio-owned scene assets.
+- Approved creature source is `blender/models/NM001_Tucklet_v003.blend`, its interchange file is `blender/exports/NM001_Tucklet_v003.fbx`, and its atlas is under `assets/monsters/NM001_Tucklet_v003`. Approved egg source is `blender/models/Nightmare_Egg_v001.blend`, with matching exports and `assets/eggs/Nightmare_Egg_v001`. Retain rig, action and `.fbm` dependencies. Reuse these assets.
+- Historical milestone places remain at their documented root paths. Important recovery states live in `backups/`. Isolated proposals under `Assignment006-Isolated` and visual QA under `Assignment006_2` are explicitly unpromoted historical work, outside root Rojo ownership.
+- Develop a scoped change on the authoritative branch or a short-lived review branch. Inspect local changes first. Review production changes before integration. Record acceptance results and limitations, then make a documented assignment commit within the applicable authorization. GitHub is the remote backup destination. Confirm a successful push before relying on it for recovery.
+- Generate disposable tests in ignored `scratch/<assignment>-<unique-id>/`. Do not create permanent independent project roots or new baseplates without a technical need. Record the relationship to FULLMAP, input hashes, test source, build command and output. Preserve useful evidence and exact fixtures before retiring generated files.
+- Keep credentials and local environment files out of Git. `.gitleaks.toml` retains default secret rules, with a narrow documented exception for historical synthetic test lease GUIDs. Inspect a staged diff before committing.
+- This checkpoint uses ordinary Git for its reviewed binary files. `.gitattributes` preserves bytes across platforms. LFS is intentionally unused for this bounded initial checkpoint. Review binary growth and any future LFS policy before adding it, with no automatic history migration.
+- Roblox publication, asset upload, DataStore activation and promotion of unfinished economy changes remain separate actions requiring their applicable approval. A GitHub checkpoint does not grant those permissions.
+
+## Recovering this checkpoint
+
+Clone the existing GitHub repository into a clean recovery directory and check out the desired recorded revision. Verify `git status`, FULLMAP and recovery-manifest SHA-256 values, then open a disposable scene copy with automatic sync disconnected. All checkpoint binaries are ordinary Git blobs, with no LFS downloads required. Test gameplay separately. A successful file restore does not prove transaction correctness or durable player-data persistence.
+
+Use `git log --oneline --decorate` to identify assignment checkpoints. Revert an approved code change with a new reviewed commit. Do not rewrite history or restore an old player-data snapshot over later legitimate transactions. Git protects the committed local files, not unsaved Studio edits, Play memory, unrelated Temp files or cloud player data.
 
 ## Reading guide
 
@@ -23,7 +51,7 @@ Start with the [decision log](docs/DECISION_LOG.md) and [Prototype 001 specifica
 ## Workspace and future workflow
 
 - **Codex Desktop and Git** — inspect local changes, read the relevant design documents, plan a small change, review the diff and preserve history. The local project has its own Git root on main. Git does not retain empty directories on its own.
-- **Luau and Rojo** — reserve `src/client`, `src/server` and `src/shared` for future code. The [local project file](default.project.json) maps three dedicated folders. Verify the target and obtain build approval before live sync. Keep authored Studio objects outside code-owned paths.
+- **Luau and Rojo** — gameplay source currently lives in `src/client`, `src/server` and `src/shared`. The [local project file](default.project.json) maps these folders. Verify the target before live sync. Keep authored Studio objects outside code-owned paths.
 - **Roblox Studio and Studio MCP** — after approval, verify the active place, inspect the DataModel, test with multiple clients and check mobile layouts. Publishing requires separate explicit approval.
 - **Blender and Blender Python** — reserve `blender/models` for source scenes, `blender/scripts` for future tooling and `blender/exports` for interchange files. Store reviewed assets by discipline in `assets/monsters`, `assets/eggs`, `assets/environments`, `assets/animations`, `assets/audio` and `assets/ui`.
 - **Evidence** — use `references/screenshots`, `references/videos` and `references/research` for permitted supporting materials. Reserve `tests` for future checks. The written test plan lives in the roadmap.

@@ -1,0 +1,19 @@
+[
+  {
+    "tool": "lune",
+    "version": "v0.11.2",
+    "url": "https://github.com/lune-org/lune/releases/download/v0.11.2/lune-0.11.2-windows-x86_64.zip",
+    "sha256": "6D57C0BECB358E5865ABC60A5B8C442F4A48E3882439C6E7C39F24216B623790"
+  },
+  {
+    "tool": "gitleaks",
+    "version": "v8.30.1",
+    "url": "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_windows_x64.zip",
+    "sha256": "D29144DEFF3A68AA93CED33DDDF84B7FDC26070ADD4AA0F4513094C8332AFC4E"
+  },
+  {
+    "tool": "python libraries",
+    "versions": "lz4==4.4.5, zstandard==0.25.0",
+    "scope": "scratch/assignment0071/python, inspection only"
+  }
+]

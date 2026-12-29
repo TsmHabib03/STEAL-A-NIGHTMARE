@@ -1,0 +1,464 @@
+{
+  "file": "Forgotten-Dreamyard-006-UNIFIED-FULLMAP.rbxl",
+  "sha256": "457BEF365381E7E7ABC4C62F61EBE4599637542F332FD647F76DDA3FDC5C03E2",
+  "localOnly": true,
+  "notes": "Save, close, reopen. Fresh Edit showed graybox. Play rebuilt map automatically with no prior repair. Isolated Rojo plugin connected on 34873. A separate 34872 connection was visible during startup.",
+  "disk": [
+    "2020 chunks read\r",
+    "DreamyardLocalArt 2\r",
+    "DreamyardReview 3\r",
+    "006ProvisionalImports 0\r",
+    "Local006View 0\r",
+    "StarterEgg_v001 3\r",
+    "NM001_Tucklet_v003 12\r",
+    "120175674098939 0\r",
+    "73096187330320 1\r",
+    "107858757891066 1\r",
+    "96823394549053 1\r",
+    "102459974985872 1\r",
+    "QuiltBody 0\r",
+    "StitchedCorner 0\r",
+    "ButtonEyes 0\r",
+    "Junction_02 1\r",
+    "Pedestal_Position_01 6\r",
+    "NightmareClient.client.lua True\r",
+    "CollectionService.lua True\r",
+    "CreatureModel.lua True\r",
+    "DataStoreAdapter.lua True\r",
+    "MockPersistence.lua True\r",
+    "NightmareServer.server.lua True\r",
+    "ProfileService.lua True\r",
+    "StorageConfig.lua True\r",
+    "CreatureDefinitions.lua True\r",
+    "GameConfig.lua True\r",
+    "457BEF365381E7E7ABC4C62F61EBE4599637542F332FD647F76DDA3FDC5C03E2\r",
+    ""
+  ],
+  "contentErrors": [],
+  "reopenFull": {
+    "folders": [
+      [
+        "SanctuaryGate",
+        24
+      ],
+      [
+        "Walk26",
+        6
+      ],
+      [
+        "Court",
+        3
+      ],
+      [
+        "Bank",
+        36
+      ],
+      [
+        "Curb",
+        36
+      ],
+      [
+        "Moss",
+        216
+      ],
+      [
+        "BrokenArch",
+        18
+      ],
+      [
+        "AbbeyWall",
+        378
+      ],
+      [
+        "Pillar",
+        36
+      ],
+      [
+        "Birdbath",
+        36
+      ]
+    ],
+    "ids": {
+      "Enum.ContentSourceType.Opaque": 715
+    },
+    "collide": 0,
+    "localAtlas": 0,
+    "sample": [
+      "Workspace.ForgottenDreamyard.SanctuaryGate.SanctuaryGate_098.SanctuaryGate_Garden",
+      "Content{SourceType=Opaque}",
+      "Content{SourceType=None}",
+      "28.764636993408203, 23.51841926574707, 3.764636516571045"
+    ],
+    "surfaces": 625,
+    "count": 715,
+    "scripts": [
+      "ServerStorage.DreamyardReview",
+      "ReplicatedStorage.NightmareShared.CreatureDefinitions",
+      "ReplicatedStorage.NightmareShared.GameConfig",
+      "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+      "StarterPlayer.StarterPlayerScripts.DreamyardLocalArt",
+      "ServerScriptService.NightmareServer.DataStoreAdapter",
+      "ServerScriptService.NightmareServer.ProfileService",
+      "ServerScriptService.NightmareServer.StorageConfig",
+      "ServerScriptService.NightmareServer.NightmareServer",
+      "ServerScriptService.NightmareServer.MockPersistence",
+      "ServerScriptService.NightmareServer.CollectionService",
+      "ServerScriptService.NightmareServer.CreatureModel",
+      "ServerScriptService.DreamyardLocalArt"
+    ],
+    "tex": {
+      "Enum.ContentSourceType.None": 715
+    },
+    "lighting": [
+      "Sky",
+      "SunRays",
+      "Atmosphere",
+      "Bloom",
+      "DepthOfField"
+    ],
+    "root": 1,
+    "ready": 0
+  },
+  "mapPlayed": {
+    "folders": [
+      [
+        "SanctuaryGate",
+        24
+      ],
+      [
+        "Walk26",
+        6
+      ],
+      [
+        "Court",
+        3
+      ],
+      [
+        "Bank",
+        36
+      ],
+      [
+        "Curb",
+        36
+      ],
+      [
+        "Moss",
+        216
+      ],
+      [
+        "BrokenArch",
+        18
+      ],
+      [
+        "AbbeyWall",
+        378
+      ],
+      [
+        "Pillar",
+        36
+      ],
+      [
+        "Birdbath",
+        36
+      ]
+    ],
+    "ids": {
+      "Enum.ContentSourceType.Opaque": 715
+    },
+    "collide": 0,
+    "localAtlas": 625,
+    "sample": [
+      "Workspace.ForgottenDreamyard.SanctuaryGate.SanctuaryGate_120.SanctuaryGate_Wisp",
+      "Content{SourceType=Opaque}",
+      "Content{SourceType=None}",
+      "1.3383240699768066, 2.2532989978790283, 0.6566323041915894"
+    ],
+    "surfaces": 625,
+    "count": 715,
+    "tex": {
+      "Enum.ContentSourceType.None": 715
+    },
+    "lighting": [
+      "DepthOfField",
+      "Atmosphere",
+      "Sky",
+      "Bloom",
+      "SunRays"
+    ],
+    "root": 1,
+    "ready": 715
+  },
+  "fullTemplates": [
+    [
+      "ServerStorage.NightmareAssets.Creatures.NM001_Tucklet_v003",
+      "4.980000019073486, 3.009999990463257, 3.406787633895874",
+      "rbxassetid://73096187330320",
+      "rbxassetid://107858757891066",
+      "0, 4.88758087e-06, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1",
+      true,
+      false,
+      false,
+      true
+    ],
+    [
+      "ReplicatedStorage.NightmareAssets.Eggs.StarterEgg_v001",
+      "2.4000000953674316, 3, 2.4000000953674316",
+      "rbxassetid://96823394549053",
+      "rbxassetid://102459974985872",
+      "0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1",
+      true,
+      false,
+      false,
+      true
+    ]
+  ],
+  "fullFit": {
+    "fit": 18,
+    "markers": 18,
+    "junctions": 4
+  },
+  "fullIdle": [
+    [
+      97,
+      3.999999761581421,
+      {
+        "Puff": [
+          0,
+          0,
+          0
+        ],
+        "Corner_R": [
+          0,
+          0,
+          0
+        ],
+        "Corner_L": [
+          0,
+          0,
+          0
+        ],
+        "Carry": [
+          0,
+          0,
+          0
+        ],
+        "Root": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  ],
+  "Before": {
+    "state": {
+      "Plot": "Plot_01",
+      "Revision": 0,
+      "StarterHatched": false,
+      "Rate": 0,
+      "Coins": 100,
+      "Placements": [],
+      "Creatures": [],
+      "StarterEggAvailable": true,
+      "Ready": true
+    },
+    "time": 1798465659.19825,
+    "button": "Select a Tucklet",
+    "preview": "rbxassetid://102459974985872",
+    "rowVisible": true
+  },
+  "After": {
+    "state": {
+      "Plot": "Plot_01",
+      "Revision": 1,
+      "StarterHatched": true,
+      "Rate": 0,
+      "Coins": 100,
+      "Placements": [],
+      "Creatures": [
+        {
+          "Id": "C00000001_LOCAL",
+          "SpeciesId": "NM001",
+          "Bound": true
+        }
+      ],
+      "StarterEggAvailable": false,
+      "Ready": true
+    },
+    "time": 1798465661.914864,
+    "button": "Place Tucklet on next pedestal",
+    "preview": "rbxassetid://102459974985872",
+    "rowVisible": false
+  },
+  "Duplicate": {
+    "Ok": false,
+    "Message": "Your Starter Egg has already been used.",
+    "State": {
+      "Plot": "Plot_01",
+      "Revision": 1,
+      "StarterHatched": true,
+      "Rate": 0,
+      "Coins": 100,
+      "Placements": [],
+      "Creatures": [
+        {
+          "Id": "C00000001_LOCAL",
+          "SpeciesId": "NM001",
+          "Bound": true
+        }
+      ],
+      "StarterEggAvailable": false,
+      "Ready": true
+    }
+  },
+  "Placed": {
+    "state": {
+      "Plot": "Plot_01",
+      "Revision": 2,
+      "StarterHatched": true,
+      "Rate": 1,
+      "Coins": 102,
+      "Placements": [
+        "C00000001_LOCAL"
+      ],
+      "Creatures": [
+        {
+          "Id": "C00000001_LOCAL",
+          "SpeciesId": "NM001",
+          "Bound": true,
+          "Slot": 1
+        }
+      ],
+      "StarterEggAvailable": false,
+      "Ready": true
+    },
+    "time": 1798465667.148358,
+    "button": "Bound Starter · on pedestal 1",
+    "preview": "rbxassetid://102459974985872",
+    "rowVisible": false
+  },
+  "Income": {
+    "state": {
+      "Plot": "Plot_01",
+      "Revision": 2,
+      "StarterHatched": true,
+      "Rate": 1,
+      "Coins": 107,
+      "Placements": [
+        "C00000001_LOCAL"
+      ],
+      "Creatures": [
+        {
+          "Id": "C00000001_LOCAL",
+          "SpeciesId": "NM001",
+          "Bound": true,
+          "Slot": 1
+        }
+      ],
+      "StarterEggAvailable": false,
+      "Ready": true
+    },
+    "time": 1798465672.381166,
+    "button": "Bound Starter · on pedestal 1",
+    "preview": "rbxassetid://102459974985872",
+    "rowVisible": false
+  },
+  "FullServer": {
+    "models": [
+      {
+        "path": "Workspace.Displayed_C00000001_LOCAL",
+        "canQuery": true,
+        "bottom": 2,
+        "carry": true,
+        "anchored": true,
+        "canTouch": false,
+        "texture": "rbxassetid://107858757891066",
+        "tracks": 0,
+        "canCollide": false,
+        "animator": "Workspace.Displayed_C00000001_LOCAL.AnimationController.Animator",
+        "mesh": "rbxassetid://73096187330320",
+        "pivot": "15, 2, -82, -1, 0, -8.74227766e-08, 0, 1, 0, 8.74227766e-08, 0, -1",
+        "size": "4.980000019073486, 3.010000228881836, 3.406787633895874"
+      }
+    ],
+    "boxParts": 0,
+    "players": 1
+  },
+  "FullClient": {
+    "models": [
+      {
+        "path": "Workspace.Displayed_C00000001_LOCAL",
+        "canQuery": true,
+        "bottom": 2,
+        "carry": true,
+        "anchored": true,
+        "canTouch": false,
+        "texture": "rbxassetid://107858757891066",
+        "tracks": 0,
+        "canCollide": false,
+        "animator": "Workspace.Displayed_C00000001_LOCAL.AnimationController.Animator",
+        "mesh": "rbxassetid://73096187330320",
+        "pivot": "15, 2, -82, -1, 0, 0, 0, 1, 0, 0, 0, -1",
+        "size": "4.980000019073486, 3.010000228881836, 3.406787633895874"
+      }
+    ],
+    "boxParts": 0,
+    "players": 1
+  },
+  "routesF": [
+    {
+      "plot": 1,
+      "seconds": 4.815929300000789,
+      "success": true,
+      "dist": 0.7714100480079651,
+      "high": 4.596319198608398,
+      "jumped": false,
+      "low": 4.045339107513428
+    },
+    {
+      "plot": 2,
+      "seconds": 4.717174699999305,
+      "success": true,
+      "dist": 0.903695821762085,
+      "high": 4.596319198608398,
+      "jumped": false,
+      "low": 4.049810409545898
+    },
+    {
+      "plot": 3,
+      "seconds": 4.716902399999526,
+      "success": true,
+      "dist": 0.903702437877655,
+      "high": 4.596319198608398,
+      "jumped": false,
+      "low": 4.049810409545898
+    },
+    {
+      "plot": 4,
+      "seconds": 4.74879030000011,
+      "success": true,
+      "dist": 0.9025313258171082,
+      "high": 6.296319484710693,
+      "jumped": false,
+      "low": 3.931234836578369
+    },
+    {
+      "plot": 5,
+      "seconds": 4.716996499999368,
+      "success": true,
+      "dist": 0.903695821762085,
+      "high": 4.596319198608398,
+      "jumped": false,
+      "low": 4.049810409545898
+    },
+    {
+      "plot": 6,
+      "seconds": 4.715608700000303,
+      "success": true,
+      "dist": 0.903702437877655,
+      "high": 4.596319198608398,
+      "jumped": false,
+      "low": 4.049810409545898
+    }
+  ]
+}

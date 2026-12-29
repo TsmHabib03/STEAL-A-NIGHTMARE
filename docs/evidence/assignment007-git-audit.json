@@ -1,0 +1,59 @@
+{
+  "capturedAtUtc": "2026-12-29T07:20:57.0541596Z",
+  "root": "C:/Users/Habib/STEAL-A-NIGHTMARE",
+  "head": "59ddbdede46fe4ea728843e1444552bf420d556e",
+  "branch": "main",
+  "branches": [
+    "* main 59ddbde Document Prototype 001 design review and prepare scoped Rojo project"
+  ],
+  "remotes": [
+    "origin\thttps://github.com/TsmHabib03/STEAL-A-NIGHTMARE.git (fetch)",
+    "origin\thttps://github.com/TsmHabib03/STEAL-A-NIGHTMARE.git (push)"
+  ],
+  "remoteRefs": [],
+  "remoteQueryExit": 0,
+  "trackedFiles": [
+    "AGENTS.md",
+    "README.md",
+    "default.project.json",
+    "docs/ART_DIRECTION.md",
+    "docs/DECISION_LOG.md",
+    "docs/DEVELOPMENT_ROADMAP.md",
+    "docs/GAMEPLAY_SYSTEMS.md",
+    "docs/GAME_DESIGN_DOCUMENT.md",
+    "docs/MONSTER_DATABASE.md",
+    "docs/PROTOTYPE_001_SPECIFICATION.md",
+    "docs/TECHNICAL_ARCHITECTURE.md",
+    "docs/UI_UX_DESIGN.md",
+    "src/client/.gitkeep",
+    "src/server/.gitkeep",
+    "src/shared/.gitkeep"
+  ],
+  "recentCommits": [
+    "59ddbde 2026-12-28T14:03:01+08:00 Document Prototype 001 design review and prepare scoped Rojo project"
+  ],
+  "fsck": [],
+  "fsckExit": 0,
+  "lfsVersion": "git-lfs/3.7.1 (GitHub; windows amd64; go 1.25.1; git b84b3384)",
+  "lfsFiles": [],
+  "lfsFilterConfig": [
+    "filter.lfs.clean git-lfs clean -- %f",
+    "filter.lfs.smudge git-lfs smudge -- %f",
+    "filter.lfs.process git-lfs filter-process",
+    "filter.lfs.required true",
+    "filter.lfs.clean git-lfs clean -- %f",
+    "filter.lfs.smudge git-lfs smudge -- %f",
+    "filter.lfs.process git-lfs filter-process",
+    "filter.lfs.required true"
+  ],
+  "github": {
+    "full_name": "TsmHabib03/STEAL-A-NIGHTMARE",
+    "html_url": "https://github.com/TsmHabib03/STEAL-A-NIGHTMARE",
+    "visibility": "public",
+    "default_branch": "main",
+    "size": 0,
+    "pushed_at": "2026-12-28T05:52:20Z",
+    "archived": false
+  },
+  "stagedDiff": []
+}

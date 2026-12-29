@@ -1,14 +1,16 @@
 # Gameplay systems
 
-**Revision 0.2 · [Prototype 001](PROTOTYPE_001_SPECIFICATION.md) proposal · No implementation authorized**
+**Revision 0.5 · Milestone 003.2 test-hook cleanup; multiplayer and persistence failure matrix remain incomplete**
 
-These requirements describe a testable candidate. [Decision status](DECISION_LOG.md) takes precedence. Use [game design](GAME_DESIGN_DOCUMENT.md) for costs, the [monster database](MONSTER_DATABASE.md) for odds, and [architecture](TECHNICAL_ARCHITECTURE.md) for enforcement. All actions require a valid server session and server verification. Durations below are provisional server times.
+These requirements describe the approved test candidate. [Decision status](DECISION_LOG.md) takes precedence. Use [game design](GAME_DESIGN_DOCUMENT.md) for costs, the [monster database](MONSTER_DATABASE.md) for odds, and [architecture](TECHNICAL_ARCHITECTURE.md) for enforcement. The current local slice implements only starter hatch, bound starter placement, online income and a basic HUD. Multiplayer acceptance and durable persistence are not complete. All actions require server verification. Durations below are provisional server times.
 
 ## A. Player management
 
 Progress through joining → profile loading → room reserved → ready → leaving. Allow a retry state before ready. Start gameplay only when the player can participate, the profile is leased and validated, the avatar exists and the room is assigned. Keep loading players neutral. Resume the stored tutorial milestone. On respawn, preserve the room and income, cancel a chase if the character is lost and restore the home marker.
 
 **Check** — a delayed join gets no running grace clock. A returning player gets neither a second grant nor a second room. A failed read never becomes a fresh profile.
+
+**Milestone 003.1A validation** — Studio-only, server-module fixture and profile hooks now support controlled local tests. Two-client isolation and departure behavior remain unexecuted because the available Studio controls did not expose local-server client count. See the [validation report](MILESTONE_003_1A_VALIDATION_REPORT.md).
 
 ## B. Base assignment
 
@@ -24,6 +26,8 @@ At the owner's stand within 8 studs and clear reach, show “Other players can s
 
 **Check** — two identical names never confuse individual IDs. Stale confirmations and attempts to move the bound individual fail. A full bag cannot receive another creature.
 
+**Milestone 003.2 status** — no ordinary-creature grant path is implemented. Temporary Studio fixture creation and persistence inspection hooks were removed from the server modules. Ordinary placement/removal and cross-player rejection remain untested.
+
 ## D. Creature spawning
 
 Derive each visual from authoritative room generation, pedestal, item ID and raid revision. One labeled marker suffices for a future graybox. During carry, leave an alarm outline at the source and move the visible marker to the thief. A failed attempt restores the source. A successful delivery clears it and adds the individual to the winner's storage. Show a pending symbol while resolving. No visual or attachment confers ownership.
@@ -36,6 +40,8 @@ Each placed Tucklet pays 1 Dream Coin per ready second. Storage, loading and off
 
 **Check** — two placed creatures for 10 seconds earn 20. After delivery the starter alone earns 10 over the next 10 seconds. The winner receives no income from storage. A failed save cannot pay both parties.
 
+**Milestone 003.1 inspection** — one shared one-second scheduler walks loaded profiles. Coin/revision increments are reverted when mock Save returns failure. A single placed starter produced a 1/s rate in the client snapshot. Multi-profile independence and exact interval accounting remain unverified.
+
 ## F. Egg stand
 
 One home interaction within 8 studs, clear reach and no conflicting operation. Show price, outcome, capacity and a reason for denial. Spend the one-time 100 coin grant for the Starter Egg. After first placement, if only the bound starter is owned and no transfer is pending, offer “Hatch another Tucklet” for 100 earned coins. Reuse the stand and reveal. This prototype-only repeat offer yields an ordinary individual even if used many times after losses. No additional grant. Revalidate price, revision, eligibility and balance at commit.
@@ -47,6 +53,8 @@ One home interaction within 8 studs, clear reach and no conflicting operation. S
 Treat price, grant consumption, creation of one server-issued ID, binding and receipt as one profile operation. Display a result only after committed success. An interrupted reveal resumes at the correct placement step. Replaying a request returns the same outcome. Use a pending state for unknown saves. Dismissing the panel cannot trigger a new roll.
 
 **Check** — rapid taps and reconnecting during a hatch produce one debit and one individual. A confirmed failure consumes neither.
+
+**Milestone 003.1 inspection** — the synchronous RemoteFunction handler applies a per-player 0.35-second request cooldown and snapshot-based rollback on Save failure. Duplicate hatch, invalid ID, invalid slot, unknown action and starter removal requests were rejected in one-client testing. Same-server rejoin was not exercised. The adapter has no failure injection or cross-server durability.
 
 ## H. Rarity and drop tables
 

@@ -1,0 +1,21 @@
+{
+  "version": "5.3.1",
+  "xyz": [
+    2.4000000953674316,
+    2.4000000953674316,
+    3.0
+  ],
+  "bottom": 0.0,
+  "verts": 722,
+  "tri": 1440,
+  "uv": 1,
+  "materials": 1,
+  "image": [
+    512,
+    512
+  ],
+  "embedded": true,
+  "sidecar": true,
+  "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\blender\\exports\\Nightmare_Egg_v001.fbm\\Nightmare_Egg_v001_Cotton.png",
+  "bytes": 92300
+}

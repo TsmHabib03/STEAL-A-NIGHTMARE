@@ -1,0 +1,41 @@
+{
+  "WriteAccepted": false,
+  "WriteReason": "Unknown",
+  "Record": {
+    "IncomeLedger": {
+      "Applied": 13,
+      "Total": 13,
+      "Token": "processwriter",
+      "Amount": 13,
+      "Sequence": 1,
+      "Generation": 1
+    },
+    "StarterHatched": false,
+    "Receipts": {
+      "PROCESS_OPERATION": {
+        "Fingerprint": "ProcessPurchase:v1",
+        "Revision": 2,
+        "Result": "PROCESS_REWARD"
+      }
+    },
+    "Placements": [],
+    "SchemaVersion": 1,
+    "Coins": 103,
+    "Writer": {
+      "LeaseExpiresAt": 1120,
+      "Token": "processwriter",
+      "Generation": 1
+    },
+    "Creatures": {
+      "PROCESS_REWARD": {
+        "SpeciesId": "NM001",
+        "Bound": false
+      }
+    },
+    "StarterEggAvailable": true,
+    "Revision": 2
+  },
+  "SimulatedStore": true,
+  "Status": "Exported",
+  "LocalRevision": 1
+}

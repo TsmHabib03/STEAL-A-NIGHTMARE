@@ -1,0 +1,234 @@
+[
+  {
+    "path": "docs/evidence/assignment00612/before-accounting.json",
+    "sha256": "CE9AE88BCAA6D31F42DCCEDAFA3815259070EA2B33134823D63586C50A68CEC8"
+  },
+  {
+    "path": "docs/evidence/assignment00612/before-closure.json",
+    "sha256": "719F3810E133CEF0BDBCAA891EBFA0A1B6212BAFC7E7B1787091C3972CA7339A"
+  },
+  {
+    "path": "docs/evidence/assignment00612/before-contract-persistence.json",
+    "sha256": "352FB77A55A8A2927086137F1CEBDAB1D70B2F1798F79785C26501A640CCB519"
+  },
+  {
+    "path": "docs/evidence/assignment00612/before-contract-readiness.json",
+    "sha256": "7EB880D41FCCF177ABA375FD87FC3AF92010839CCAB6048B448CD30B914E6558"
+  },
+  {
+    "path": "docs/evidence/assignment00612/before-controls.json",
+    "sha256": "9EA241C4872E7904C60D077FD38B08876806D3FF0A13D8BD2C488458DE22B59A"
+  },
+  {
+    "path": "docs/evidence/assignment00612/before-existing25.json",
+    "sha256": "2498D9AD664E5B8DFF87CD7355DE815D13DC7E72DFDE1A744DD1EBB7BD4E585A"
+  },
+  {
+    "path": "docs/evidence/assignment00612/before-historical-readiness.json",
+    "sha256": "8D6F76A7D3DB7410F91796142A939E624D5E57F6CDD7C7C1EE2FB0978F1D2438"
+  },
+  {
+    "path": "docs/evidence/assignment00612/before-historical-remediated.json",
+    "sha256": "4F75F807F0E71D93884D04D2FF67DCFAF26428362A6345EB0DF968D73FCF73D4"
+  },
+  {
+    "path": "docs/evidence/assignment00612/before-production.json",
+    "sha256": "917ADF5CEFDB479792E1489377CD9DD5A2EDBA6F493164CB7CBEFCEDFE2C8A70"
+  },
+  {
+    "path": "docs/evidence/assignment00612/before-recovery-gate.json",
+    "sha256": "F8983232C7245CB01396FC831A1E4574EC03DF0D0A73D29DA38459787F2FEC52"
+  },
+  {
+    "path": "docs/evidence/assignment00612/before-recovery.json",
+    "sha256": "08EA8874F7D3006BFD8CC44DCD27EBE4473D7F778496E532C6113406FFBF1021"
+  },
+  {
+    "path": "docs/evidence/assignment00612/before-repair.json",
+    "sha256": "5E73AA2DD9953B89AB42E2B8AD9BABA21AB7E2E6A96EFDF69C577C69CBD64E89"
+  },
+  {
+    "path": "docs/evidence/assignment00612/before-root-review.json",
+    "sha256": "623D19A3BD4A6C017C73E619C627785F4A3C4B1191E8E624218EAF697B80A501"
+  },
+  {
+    "path": "docs/evidence/assignment00612/CASE_RESULTS.md",
+    "sha256": "D8353F4D4C413640E2ACB038509B5CD03DA64B2D0121E0530447AD8C1325CF3B"
+  },
+  {
+    "path": "docs/evidence/assignment00612/development-accounting.json",
+    "sha256": "592DC45F077E8F4F298EF0BC78160DAE078165DF33320A869FF598B0CF3B3852"
+  },
+  {
+    "path": "docs/evidence/assignment00612/development-closure.json",
+    "sha256": "BCF885EA6C9455D2311744CB7D5E5BA9F444FEFE10343DED6957388308D28BEA"
+  },
+  {
+    "path": "docs/evidence/assignment00612/development-contract.json",
+    "sha256": "5CD35106EAB8E678365B7CCEB6FACE169760F0B025667BE7ECB4C57B3DF24D6C"
+  },
+  {
+    "path": "docs/evidence/assignment00612/development-production.json",
+    "sha256": "787B5C2654F13E7A98826A41580C277EB3910629FDD593AD3A06D9D31D63A527"
+  },
+  {
+    "path": "docs/evidence/assignment00612/development-recovery-gate.json",
+    "sha256": "2291E00357ABD46CEB80692161403531603A8274A38412DD3E33821E08DB277F"
+  },
+  {
+    "path": "docs/evidence/assignment00612/development-repair.json",
+    "sha256": "79A2CBC77DBB5F077FE67EC46A4DD06EABA1E198CE358ADCE8708FECCEB0B172"
+  },
+  {
+    "path": "docs/evidence/assignment00612/development-review.json",
+    "sha256": "D69CAA5BA6835FC2F8AC502907200336B7B613D6779F118205D72CF5A5456C5D"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-accounting-run1.json",
+    "sha256": "146C7664BA223EBF5788092D458CD07CB464147E9B631B512A4DCFA313BCC314"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-accounting-run2.json",
+    "sha256": "E6AA295293A53332CF99A121DD094485C369F457B34B4BD918734DB2A25ED341"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-closure-run1.json",
+    "sha256": "1F37D12F1F7C7A2BF90F4D7464FEC8755AE8845ACFF95E22EC4565F94FA5DD99"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-closure-run2.json",
+    "sha256": "2B4B54B361AB002CF990C30FCD1A4A278FF5F5D1DD30FDA433C9202FCA2296CD"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-contract-persistence-run1.json",
+    "sha256": "A9F7AA44A240EECC96F84FECDE0D660C21D43BE27B135BD42941A3F69550452F"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-contract-persistence-run2.json",
+    "sha256": "6A0454FF5E1DCED68457EA7FB09F5CD3E5BE2E4D2AA50FB515D0496C12B464DE"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-contract-readiness-run1.json",
+    "sha256": "EB889B36D05EE4290DDE6B66F7EBD2D4FB5FA5CC2B267C4CCC5E4CA2E0FE7738"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-contract-readiness-run2.json",
+    "sha256": "1198923DB08F00572B541C08A2319F932790508C2E65A050818CED927194FF5D"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-lifecycle-run1.json",
+    "sha256": "BABDABBA78BD590022E380676C33498AADFF8D6D95EF83E9A7E9DDDC334FACB5"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-lifecycle-run2.json",
+    "sha256": "BABDABBA78BD590022E380676C33498AADFF8D6D95EF83E9A7E9DDDC334FACB5"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-production-run1.json",
+    "sha256": "4F272FF1E1861E9991BDCB4A3B08EDA79073CFF5818BE0E6AD6984ED767FCE4F"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-production-run2.json",
+    "sha256": "E4530182CCED5DBB3BE13BEC4530EADDB79CC7D351B60D29F33FC06C87E799DA"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-recovery-gate-run1.json",
+    "sha256": "3532270CA98F8940B40104E50EB348BB73D227337C6ADD2AD0860710C1F86837"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-recovery-gate-run2.json",
+    "sha256": "ABC3996E8107D46A0201255756DF3FF43A00B93756BF325196DA1507272A98D0"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-recovery-run1.json",
+    "sha256": "181DEA3119B8CA9E12B6F04E00B67A9D7FEA7270D4D29E546F9E4089184C2089"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-recovery-run2.json",
+    "sha256": "79C3F5079AB4F29478D939DC2CBC093E60C3EF29507E2CC80C7E94985BE45423"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-reliability-run1.json",
+    "sha256": "61EFE0C1267D70728551DD756350D2CA5CAA3ADE933A70101D11A69C51A5E39B"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-reliability-run2.json",
+    "sha256": "C9430B35BCC847036D6DA7F1CC4478BABCC2735BD7CF71F200F8BD5FDAD829B7"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-repair-run1.json",
+    "sha256": "A678EE790A4A12B39649E698E4C9027196D6FC7D48C584FC94F35B62D757CE86"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-repair-run2.json",
+    "sha256": "97510D084A2BB63A2E271D643740DB2DA524D8D44450FD8026408CE4AF956658"
+  },
+  {
+    "path": "docs/evidence/assignment00612/final-v2-inputs.json",
+    "sha256": "2B50E72EB06A86D887D7AE842B97B3E357BD645AD2B7F033922A2AF3297D6CE5"
+  },
+  {
+    "path": "docs/evidence/assignment00612/iteration2-accounting.json",
+    "sha256": "6246DD32D1124313DDF5D5FDFFCF0E180952367BA4F4359EF952B2D7091AE1D4"
+  },
+  {
+    "path": "docs/evidence/assignment00612/iteration2-closure.json",
+    "sha256": "01081901953DD75555345C40C49E1B82780FA4FE53381B9146A56130CAB71739"
+  },
+  {
+    "path": "docs/evidence/assignment00612/iteration2-contract.json",
+    "sha256": "86D55E5BB2FEAEE75CEB410A3B9F7B52BA897C3ECFE99960357AB0990DE3CC98"
+  },
+  {
+    "path": "docs/evidence/assignment00612/iteration2-lifecycle.json",
+    "sha256": "BABDABBA78BD590022E380676C33498AADFF8D6D95EF83E9A7E9DDDC334FACB5"
+  },
+  {
+    "path": "docs/evidence/assignment00612/iteration2-reliability.json",
+    "sha256": "EB005712827EF58C6411EC29913A6F8A604E073017FE7A56BE95A671D99A8083"
+  },
+  {
+    "path": "docs/evidence/assignment00612/process-identity.json",
+    "sha256": "C5D2EF5489B1789E39DECFD51372DC899A957413A8721206378E764E834EDDA9"
+  },
+  {
+    "path": "docs/evidence/assignment00612/process-read.json",
+    "sha256": "70F0FC65045640C5582B0BA9E242B81798EC3D47A295566976520E63588FEF00"
+  },
+  {
+    "path": "docs/evidence/assignment00612/process-write.json",
+    "sha256": "9E37F5A970970A71F8F888430FED1324D54FB09975757C87D43FE434BA261FCD"
+  },
+  {
+    "path": "docs/evidence/assignment00612/recovery-archive.json",
+    "sha256": "5BA4EB8BACCB6C6CEA0899FEDEC626C7ECF9369921A8758BD4313553CF7F10B8"
+  },
+  {
+    "path": "docs/evidence/assignment00612/repro-before-inputs.json",
+    "sha256": "32E7BA8F0BC9820CEECAC7A15578F67C2C9F689F3CFC47B475BC87BE1F977C01"
+  },
+  {
+    "path": "docs/evidence/assignment00612/runtime-run1.json",
+    "sha256": "60D752CC324B58EA13009ABF6957B9772C0EADDCBD5EF9918E8B9DEB8D22F86D"
+  },
+  {
+    "path": "docs/evidence/assignment00612/runtime-run2.json",
+    "sha256": "8140E279E7786F880E90B4A9BF15940C9165C706724ED99EBBB57AB207B6273A"
+  },
+  {
+    "path": "docs/evidence/assignment00612/source-sha256.json",
+    "sha256": "DC0292AC35216CDC252A92FFAD321CDE835CE25AECE1145B29B9E715C2EBAAB2"
+  },
+  {
+    "path": "docs/evidence/assignment00612/summary.json",
+    "sha256": "3E63AC9EDC2B42E7FDFBA1ADAD4ABB6EBDB4E882D2A915AC5786ECE979C29EBB"
+  },
+  {
+    "path": "docs/evidence/assignment00612/validation.json",
+    "sha256": "AFEB420265E9EDD6DCFA639014975221FC57F5D90AF8449A690B2B1A72EFB06A"
+  },
+  {
+    "path": "docs/evidence/assignment00612/workspace-verification.json",
+    "sha256": "B21EA9D9ABDCDB4AC8325F4FA045BA316A1B960B334499651C1AE6E4263532E3"
+  }
+]

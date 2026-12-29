@@ -1,0 +1,274 @@
+[
+  {
+    "path": "src/server/ProfileService.lua",
+    "sha256": "522642DAB7DD82488C53E598E97A2221FEF00F2128FB55490F0B78FDE0842D09"
+  },
+  {
+    "path": "README.md",
+    "sha256": "9B1D997D92A75068B5F3E2F3637293A9B00E03381600D3A643C89BA48542F7C9"
+  },
+  {
+    "path": "docs/DECISION_LOG.md",
+    "sha256": "D161BF1A55020D5F0E927268213B5CC5DE3238F29C2ECBF9953CE31DE86DE791"
+  },
+  {
+    "path": "docs/ASSIGNMENT_006_11_PERSISTENCE_ACCEPTANCE_CLOSURE_REPORT.md",
+    "sha256": "FE80311F835089E3FC09CD663A4B1EB09367E9975F68754D7F040B622D9555E2"
+  },
+  {
+    "path": "tests/persistence-audit/Accounting_Test.lua",
+    "sha256": "4019FE79D559560237B61B37BFF2A195402055C01292D5D5D6F126FC831C4291"
+  },
+  {
+    "path": "tests/persistence-audit/RecoveryGate_Test.lua",
+    "sha256": "2A5F369ED9E564714B634C5960DBDFEEC0CCD4564B211A3D80D6C9197DE8A609"
+  },
+  {
+    "path": "tests/persistence-audit/PrepareEvidence.py",
+    "sha256": "F202EBD69317ECCC630AB3C1BE40EB734A6830AE3610EE27D1E50C26668E35F2"
+  },
+  {
+    "path": "tests/persistence-audit/test_evidence.py",
+    "sha256": "F405B8BB09F0A7B8287432AF8BC4B8822508071AFC9B3B080340774E85701FA7"
+  },
+  {
+    "path": "tests/persistence-audit/VerifyWorkspace.py",
+    "sha256": "4941C125CF553206F3276F24D63F7CC7DC55CB2E49B42952CA9EAA7D8A425D8D"
+  },
+  {
+    "path": "tests/persistence-audit/BuildHarness.ps1",
+    "sha256": "95260BE14D09111F48861014BDC31D54799FBBD42774FF26348AAD19C55D630C"
+  },
+  {
+    "path": "tests/persistence-audit/README.md",
+    "sha256": "9231CE58ACFB42361DD545CB806049E81CC80B9A35450549D6CF48BE815336D3"
+  },
+  {
+    "path": "docs/evidence/assignment00611/after-inputs.json",
+    "sha256": "46BC465989E8BC38C38E483B06CE327FB95B237277B03BDEA3BA4556AAD83EAA"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-accounting-run1.json",
+    "sha256": "58F185020C343C7635C00424A0928046534EE819FE1AA80206EA83F7E6FA3989"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-accounting-run2.json",
+    "sha256": "D998415A38192A62ED5BB59DFAFBF8A7FDE29CA2402AD296A0CA2EA0B2288993"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-closure-run1.json",
+    "sha256": "2EDE7FE0A9B6E0B1B23ABC4B0D116B19231B5CF1D0988D47C9AD790E036BAD7D"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-closure-run2.json",
+    "sha256": "566E107C4B223924F1F49C1EA9E313CF2C8E915165A647EB1ADB37CCDDE4C232"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-contract-persistence-run1.json",
+    "sha256": "5A64881DE96DAF31655304F1863384C4FD6F24D0F02503FBEBB9EC5EAD37167D"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-contract-persistence-run2.json",
+    "sha256": "17B807BF59176D2A933AF1F6A6A026AD05BDB9DC591D144FBCB1661F87FC1124"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-contract-readiness-run1.json",
+    "sha256": "088041C09FEEDA14185B6973A9B5A9F11A7E87946FCF41E1A5259601A281B788"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-contract-readiness-run2.json",
+    "sha256": "58FEE842CFD972EDB933148FEB942BE8955FE82FC5907A1780DF019DC7D69C88"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-controls-run1.json",
+    "sha256": "21ADE7D3D0A3F552815D2707B1D4EEA0D493D7D6B3CC926BF3D95E837CB99036"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-controls-run2.json",
+    "sha256": "9BCCE79FDF8D52B4B83120AD15DACF6B9043805A137FB95465B38EB62FD9D12F"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-existing25-run1.json",
+    "sha256": "9F84A8A4A1FD17CF2C8864E166164433FAA5056C77968FFF019B24C88329CDE7"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-existing25-run2.json",
+    "sha256": "822600B90DE201E66FF3AD09BD3BEDE6D58D13A86A5216781D30AC0668A8633C"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-historical-readiness-run1.json",
+    "sha256": "369F027C8F31CDB9D02DC583AA3E5AE2B0874AEFE53AEB4AFCCD9975E2C3DBBB"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-historical-readiness-run2.json",
+    "sha256": "3F7ECAC11E6B5C046BD92138983268DE44B8103CEEE2E53F1F495F3DDEB2B86C"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-historical-remediated-run1.json",
+    "sha256": "64946DE2085F227B8420319B2EB340AD883635A00B60581E7A34C8FB1871045B"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-historical-remediated-run2.json",
+    "sha256": "40E42FF319BF2D727EC2B83F04D1B28FA0F620D3451AAFA70579A8D191E6EBF2"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-production-run1.json",
+    "sha256": "85C06DDD99F1F93398847853736558C778ED31B2BFBA1EC9EA72D214DDA5EB13"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-production-run2.json",
+    "sha256": "B5C08B463EE5BAD3B80D9B470F7F001CBD564A22427D9F24B825AA40F8D3A758"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-recovery-gate-run1.json",
+    "sha256": "37EF55405FB2F01F9CB1C331CDF60DB3FAB579E55EEA0F067E664E11E58A6E4E"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-recovery-gate-run2.json",
+    "sha256": "D3C7D0CC5BE3EF59F252BB27338BD0D7CE78596579371AAE9521C96C38B9F4AE"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-recovery-run1.json",
+    "sha256": "26A91493AB056A025C09F5900A0EB26CD4B0E4A04A94472F75AA8B51E9F2410F"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-recovery-run2.json",
+    "sha256": "F9AB0EF802EF8E757F7C98F45DF517506408A33AC779D5DD452F33AFCB26C271"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-root-review-run1.json",
+    "sha256": "E562E05C5E6563B24560F047B0C09940FAD5D4883D8B2340A81077BC309E5799"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline-root-review-run2.json",
+    "sha256": "0611F6778B04BADEB8D38B87ACF7B42C8722C0601362E9E4A21A5360AB9A4995"
+  },
+  {
+    "path": "docs/evidence/assignment00611/baseline.json",
+    "sha256": "EA745997D42DE6D92192A686B00FF52427BDB07F67DF39B904BF987F78695BD2"
+  },
+  {
+    "path": "docs/evidence/assignment00611/before-gates-inputs.json",
+    "sha256": "3CD428C27B12B02262D4AEB3F4FB68E8CD5979ACB38D80D415A08CF4E1D13851"
+  },
+  {
+    "path": "docs/evidence/assignment00611/before-inputs.json",
+    "sha256": "0010C8474BFC6A2C72DB8DB41A5C77B44AED2B529BD57F72D18B705B51EC24A2"
+  },
+  {
+    "path": "docs/evidence/assignment00611/CASE_RESULTS.md",
+    "sha256": "B4D64664274055F8FC5336DD4456935EC174E926CD60E2CE6F3A88DD6B84BE68"
+  },
+  {
+    "path": "docs/evidence/assignment00611/embedded-comparison.json",
+    "sha256": "D9755DAB38B6ACE788B4FB9029D3C5DC6D160142F0CE577E02275C4B4B5E35A8"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-accounting-run1.json",
+    "sha256": "21835C033B39D27375C908D31439657DB6489BFB2F8AB4ABC51386D6D44A37DA"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-accounting-run2.json",
+    "sha256": "24C4E340BCCA275833D79210643D0D790FB8B95371B3E77D3DCC321C06321977"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-closure-run1.json",
+    "sha256": "B9A4461A58B562FD6FB56CB53D78EB89AD406DBEC3D9DA636FBD09FDBE5F411A"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-closure-run2.json",
+    "sha256": "EB65DB5312E398CF64087106E0488AA17B5C977629276057ED6E2A156F0185F3"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-contract-persistence-run1.json",
+    "sha256": "B817E8D1FA78403A5A53D8F27E148A890CB592D2236267D198E3BBDA8E9EFFA2"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-contract-persistence-run2.json",
+    "sha256": "5C1D61B47DC7E36EAFD976D56350783B1850B0F8BC8E61F3E0B4BB5CE4911204"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-contract-readiness-run1.json",
+    "sha256": "D11F2C7A85AC1810C28F927D2F6142FA80EFCED246AF81DC3E0ABAFFCC917901"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-contract-readiness-run2.json",
+    "sha256": "F619977576BA9304BD8180FD3E93DC08C5200FE7EC2E4DC971D5506BAA89CD69"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-controls-run1.json",
+    "sha256": "06F47F922B37BEBFCC63B05799792006749CD423CC4BD29DB10E178090AA1A6D"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-controls-run2.json",
+    "sha256": "005B36A98050DFA332A32C946909D77F01F88781324A513A17A05E2E2D4A7E1E"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-existing25-run1.json",
+    "sha256": "53C96842F8101461F4C4920295A0E6C8FC3A431786D4F59620EEE7815638C814"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-existing25-run2.json",
+    "sha256": "770EA14118D6CF32DB53F7ABD9CB4F6A6FBB17D005A500D29502916B349C031F"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-historical-readiness-run1.json",
+    "sha256": "18D87710C7C6B4C7511114AA984F13B13AE29C1B1F515DE9747DD82D8DE89C08"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-historical-readiness-run2.json",
+    "sha256": "9F9D1681A16156AF0F323BFB4C8FA07B8B4C5F8E3C4567C866E3609BA999CDD2"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-historical-remediated-run1.json",
+    "sha256": "D0BBDE389E842EB0621078C72DED1E76CD966CEA92C4E20EF5B1CFEF8163125E"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-historical-remediated-run2.json",
+    "sha256": "3E49F60B92C2B4D5840A9B81452845D99DCA9FE01C0530C950A2D7DCEBD6D659"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-production-run1.json",
+    "sha256": "60C5259DDB2A943C05D546AA50454274B10FE226455C2FF9992B68768BB6D25E"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-production-run2.json",
+    "sha256": "D0B087444A5AE72FDDC4318F46EB425F40518B82717349BC24D54D6AEABCD7EA"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-recovery-gate-run1.json",
+    "sha256": "884AE1B41F1D47576D162F4A123C71BD6D9926C8350BE87305831B8F324B58AD"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-recovery-gate-run2.json",
+    "sha256": "830F8A433A6DE4B715C0B5A37A39E203C616DEAAF3A3AAABF9F2F8928647001F"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-recovery-run1.json",
+    "sha256": "D414BB158E7D084B9703C57017039BDC8744EED028216BCAD19176C01C4A6EDC"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-recovery-run2.json",
+    "sha256": "9E4C3682D89CB5B6096E1A5153227A2CEFF175BD00AFB20203920325AE6A30BE"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-root-review-run1.json",
+    "sha256": "CF2C2406F9E12E92876BF40E285741FF6F1CE6600B9293E7B7E5AA067EE8B19F"
+  },
+  {
+    "path": "docs/evidence/assignment00611/final-root-review-run2.json",
+    "sha256": "CDE1368672BA7A5CA836F70ACB69E6E31C4DA42E7A7B23E981CD2E5C0BDD4CDE"
+  },
+  {
+    "path": "docs/evidence/assignment00611/summary.json",
+    "sha256": "CD9808AC5DBF042068E06DC54DA40852EDA38926A6CE65E2573E20FE8AB8E500"
+  },
+  {
+    "path": "docs/evidence/assignment00611/validation.json",
+    "sha256": "BF335F4B847757F85EDF9B486DE75A5B490F0DAC7D138D8681D15CE52E639744"
+  },
+  {
+    "path": "docs/evidence/assignment00611/workspace-verification.json",
+    "sha256": "5DD6F24B21C0E6C795C059107429A12B0A55DDB3D7D6C1D25125D982B53A44F6"
+  }
+]

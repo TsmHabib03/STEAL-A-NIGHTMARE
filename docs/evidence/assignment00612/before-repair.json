@@ -1,0 +1,3241 @@
+{
+  "failed": 8,
+  "timeouts": 0,
+  "passed": 0,
+  "filter": "",
+  "status": "Complete",
+  "group": "Repair",
+  "run": 8,
+  "cases": [
+    {
+      "message": "ServerStorage.UnitTest.BarrierAdapter:67: unexpected Update without a planned outcome\nServerStorage.UnitTest.BarrierAdapter:67 function runOperation\nServerStorage.UnitTest.BarrierAdapter:111 function Update\nServerStorage.UnitTest.Case1.ProfileService:106 function commit\nServerStorage.UnitTest.Case1.ProfileService:159 function Mutate\nServerStorage.UnitTest.Cases.Repair_Test:15\nServerStorage.UnitTest.RunUnitTest:12\n cleanup table: 0x53faae697b98fc5f",
+      "notes": [],
+      "name": "D01 pending receipt reconciles and replays exactly once",
+      "diagnostics": {
+        "1": {
+          "playerId": -610001,
+          "template": "ProductionTemplate",
+          "live": {
+            "Coins": 100,
+            "Revision": 0,
+            "Receipts": [],
+            "StarterHatched": false,
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "SchemaVersion": 1,
+            "Placements": []
+          },
+          "adapter": {
+            "nextStep": 2,
+            "calls": {
+              "1": {
+                "userId": -610001,
+                "kind": "Acquire"
+              },
+              "3": {
+                "userId": -610001,
+                "kind": "Acquire"
+              },
+              "2": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "unknown",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -610001,
+                "coins": 90
+              }
+            },
+            "leases": {
+              "-610001": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "unknown",
+                "released": true,
+                "epoch": 1,
+                "userId": -610001,
+                "completed": true,
+                "outcome": "UnknownCommittedUnreadable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Coins": 90,
+            "SchemaVersion": 1,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0291",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "Placements": []
+          }
+        }
+      },
+      "group": "Repair",
+      "status": "fail"
+    },
+    {
+      "message": "ServerStorage.UnitTest.Cases.Repair_Test:24: attempt to call a nil value\nServerStorage.UnitTest.Cases.Repair_Test:24\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "D02 same revision payload disagreement stays pending",
+      "diagnostics": {
+        "1": {
+          "playerId": -610002,
+          "template": "ProductionTemplate",
+          "live": {
+            "Coins": 100,
+            "Revision": 0,
+            "Receipts": [],
+            "StarterHatched": false,
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "SchemaVersion": 1,
+            "Placements": []
+          },
+          "adapter": {
+            "nextStep": 1,
+            "calls": {
+              "1": {
+                "userId": -610002,
+                "kind": "Acquire"
+              },
+              "3": {
+                "userId": -610002,
+                "kind": "Acquire"
+              },
+              "2": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "unknown",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -610002,
+                "coins": 90
+              }
+            },
+            "leases": {
+              "-610002": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "unknown",
+                "released": true,
+                "epoch": 1,
+                "userId": -610002,
+                "completed": true,
+                "outcome": "UnknownUnresolved",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 101,
+            "Placements": [],
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0292",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "Creatures": [],
+            "Receipts": []
+          }
+        }
+      },
+      "group": "Repair",
+      "status": "fail"
+    },
+    {
+      "message": "ServerStorage.UnitTest.BarrierAdapter:67: unexpected Update without a planned outcome\nServerStorage.UnitTest.BarrierAdapter:67 function runOperation\nServerStorage.UnitTest.BarrierAdapter:111 function Update\nServerStorage.UnitTest.Case2.ProfileService:106 function commit\nServerStorage.UnitTest.Case2.ProfileService:159 function Mutate\nServerStorage.UnitTest.Cases.Repair_Test:32\nServerStorage.UnitTest.RunUnitTest:12\n cleanup table: 0x4d60deef2bff977c",
+      "notes": [],
+      "name": "D03 prior receipt is immutable",
+      "diagnostics": {
+        "1": {
+          "playerId": -610003,
+          "template": "ProductionTemplate",
+          "live": {
+            "Placements": [],
+            "Revision": 1,
+            "Receipts": [],
+            "StarterHatched": false,
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "SchemaVersion": 1,
+            "Coins": 90
+          },
+          "adapter": {
+            "nextStep": 2,
+            "calls": {
+              "1": {
+                "userId": -610003,
+                "kind": "Acquire"
+              },
+              "2": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "purchase",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -610003,
+                "coins": 90
+              }
+            },
+            "leases": {
+              "-610003": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "purchase",
+                "released": true,
+                "epoch": 1,
+                "userId": -610003,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Coins": 90,
+            "SchemaVersion": 1,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0293",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "Placements": []
+          }
+        }
+      },
+      "group": "Repair",
+      "status": "fail"
+    },
+    {
+      "message": "ServerStorage.UnitTest.BarrierAdapter:67: unexpected Update without a planned outcome\nServerStorage.UnitTest.BarrierAdapter:67 function runOperation\nServerStorage.UnitTest.BarrierAdapter:111 function Update\nServerStorage.UnitTest.Case2.ProfileService:106 function commit\nServerStorage.UnitTest.Case2.ProfileService:159 function Mutate\nServerStorage.UnitTest.Cases.Repair_Test:42\nServerStorage.UnitTest.RunUnitTest:12\n cleanup table: 0x573b988235e701d6",
+      "notes": [],
+      "name": "D04 receipt capacity preserves all prior outcomes",
+      "diagnostics": {
+        "1": {
+          "playerId": -610004,
+          "template": "ProductionTemplate",
+          "live": {
+            "Placements": [],
+            "Revision": 64,
+            "Receipts": [],
+            "StarterHatched": false,
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "SchemaVersion": 1,
+            "Coins": 100
+          },
+          "adapter": {
+            "nextStep": 65,
+            "calls": {
+              "53": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 51,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write52",
+                "expectedRevision": 51,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "43": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 41,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write42",
+                "expectedRevision": 41,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "63": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 61,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write62",
+                "expectedRevision": 61,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "47": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 45,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write46",
+                "expectedRevision": 45,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "37": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 35,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write36",
+                "expectedRevision": 35,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "57": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 55,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write56",
+                "expectedRevision": 55,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "27": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 25,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write26",
+                "expectedRevision": 25,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "17": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 15,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write16",
+                "expectedRevision": 15,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "13": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 11,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write12",
+                "expectedRevision": 11,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "33": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 31,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write32",
+                "expectedRevision": 31,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "23": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 21,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write22",
+                "expectedRevision": 21,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "42": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 40,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write41",
+                "expectedRevision": 40,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "52": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 50,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write51",
+                "expectedRevision": 50,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "62": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 60,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write61",
+                "expectedRevision": 60,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "36": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 34,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write35",
+                "expectedRevision": 34,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "46": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 44,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write45",
+                "expectedRevision": 44,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "56": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 54,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write55",
+                "expectedRevision": 54,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "16": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 14,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write15",
+                "expectedRevision": 14,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "26": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 24,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write25",
+                "expectedRevision": 24,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "12": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 10,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write11",
+                "expectedRevision": 10,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "22": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 20,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write21",
+                "expectedRevision": 20,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "32": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 30,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write31",
+                "expectedRevision": 30,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "61": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 59,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write60",
+                "expectedRevision": 59,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "51": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 49,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write50",
+                "expectedRevision": 49,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "41": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 39,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write40",
+                "expectedRevision": 39,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "65": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 63,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write64",
+                "expectedRevision": 63,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "55": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 53,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write54",
+                "expectedRevision": 53,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "45": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 43,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write44",
+                "expectedRevision": 43,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "35": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 33,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write34",
+                "expectedRevision": 33,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "59": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 57,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write58",
+                "expectedRevision": 57,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "49": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 47,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write48",
+                "expectedRevision": 47,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "39": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 37,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write38",
+                "expectedRevision": 37,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "29": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 27,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write28",
+                "expectedRevision": 27,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "1": {
+                "userId": -610004,
+                "kind": "Acquire"
+              },
+              "3": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 1,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write2",
+                "expectedRevision": 1,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "2": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write1",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "19": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 17,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write18",
+                "expectedRevision": 17,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "4": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 2,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write3",
+                "expectedRevision": 2,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "7": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 5,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write6",
+                "expectedRevision": 5,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "6": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 4,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write5",
+                "expectedRevision": 4,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "25": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 23,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write24",
+                "expectedRevision": 23,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "15": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 13,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write14",
+                "expectedRevision": 13,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "31": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 29,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write30",
+                "expectedRevision": 29,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "21": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 19,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write20",
+                "expectedRevision": 19,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "11": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 9,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write10",
+                "expectedRevision": 9,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "60": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 58,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write59",
+                "expectedRevision": 58,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "40": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 38,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write39",
+                "expectedRevision": 38,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "50": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 48,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write49",
+                "expectedRevision": 48,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "54": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 52,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write53",
+                "expectedRevision": 52,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "64": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 62,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write63",
+                "expectedRevision": 62,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "34": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 32,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write33",
+                "expectedRevision": 32,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "44": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 42,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write43",
+                "expectedRevision": 42,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "48": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 46,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write47",
+                "expectedRevision": 46,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "58": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 56,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write57",
+                "expectedRevision": 56,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "28": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 26,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write27",
+                "expectedRevision": 26,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "38": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 36,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write37",
+                "expectedRevision": 36,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "18": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 16,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write17",
+                "expectedRevision": 16,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "14": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 12,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write13",
+                "expectedRevision": 12,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "24": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 22,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write23",
+                "expectedRevision": 22,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "5": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 3,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write4",
+                "expectedRevision": 3,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "9": {
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 7,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write8",
+                "expectedRevision": 7,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "20": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 18,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write19",
+                "expectedRevision": 18,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "30": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 28,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write29",
+                "expectedRevision": 28,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "8": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 6,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write7",
+                "expectedRevision": 6,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              },
+              "10": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 8,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write9",
+                "expectedRevision": 8,
+                "kind": "Update",
+                "userId": -610004,
+                "coins": 100
+              }
+            },
+            "leases": {
+              "-610004": true
+            },
+            "steps": {
+              "53": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 52,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write53",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 52,
+                "entered": true
+              },
+              "43": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 42,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write43",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 42,
+                "entered": true
+              },
+              "51": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 50,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write51",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 50,
+                "entered": true
+              },
+              "41": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 40,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write41",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 40,
+                "entered": true
+              },
+              "47": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 46,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write47",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 46,
+                "entered": true
+              },
+              "37": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 36,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write37",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 36,
+                "entered": true
+              },
+              "45": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 44,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write45",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 44,
+                "entered": true
+              },
+              "35": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 34,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write35",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 34,
+                "entered": true
+              },
+              "59": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 58,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write59",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 58,
+                "entered": true
+              },
+              "49": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 48,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write49",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 48,
+                "entered": true
+              },
+              "39": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 38,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write39",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 38,
+                "entered": true
+              },
+              "29": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 28,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write29",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 28,
+                "entered": true
+              },
+              "64": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 63,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write64",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 63,
+                "entered": true
+              },
+              "63": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 62,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write63",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 62,
+                "entered": true
+              },
+              "62": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 61,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write62",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 61,
+                "entered": true
+              },
+              "61": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 60,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write61",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 60,
+                "entered": true
+              },
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write1",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "60": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 59,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write60",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 59,
+                "entered": true
+              },
+              "3": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 2,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write3",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 2,
+                "entered": true
+              },
+              "2": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 1,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write2",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 1,
+                "entered": true
+              },
+              "5": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 4,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write5",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 4,
+                "entered": true
+              },
+              "4": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 3,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write4",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 3,
+                "entered": true
+              },
+              "7": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 6,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write7",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 6,
+                "entered": true
+              },
+              "6": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 5,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write6",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 5,
+                "entered": true
+              },
+              "9": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 8,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write9",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 8,
+                "entered": true
+              },
+              "8": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 7,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write8",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 7,
+                "entered": true
+              },
+              "27": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 26,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write27",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 26,
+                "entered": true
+              },
+              "17": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 16,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write17",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 16,
+                "entered": true
+              },
+              "13": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 12,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write13",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 12,
+                "entered": true
+              },
+              "21": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 20,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write21",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 20,
+                "entered": true
+              },
+              "11": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 10,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write11",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 10,
+                "entered": true
+              },
+              "23": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 22,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write23",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 22,
+                "entered": true
+              },
+              "42": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 41,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write42",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 41,
+                "entered": true
+              },
+              "52": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 51,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write52",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 51,
+                "entered": true
+              },
+              "40": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 39,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write40",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 39,
+                "entered": true
+              },
+              "50": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 49,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write50",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 49,
+                "entered": true
+              },
+              "36": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 35,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write36",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 35,
+                "entered": true
+              },
+              "46": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 45,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write46",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 45,
+                "entered": true
+              },
+              "34": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 33,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write34",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 33,
+                "entered": true
+              },
+              "44": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 43,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write44",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 43,
+                "entered": true
+              },
+              "48": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 47,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write48",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 47,
+                "entered": true
+              },
+              "58": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 57,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write58",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 57,
+                "entered": true
+              },
+              "28": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 27,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write28",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 27,
+                "entered": true
+              },
+              "38": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 37,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write38",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 37,
+                "entered": true
+              },
+              "57": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 56,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write57",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 56,
+                "entered": true
+              },
+              "56": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 55,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write56",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 55,
+                "entered": true
+              },
+              "55": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 54,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write55",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 54,
+                "entered": true
+              },
+              "54": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 53,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write54",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 53,
+                "entered": true
+              },
+              "33": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 32,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write33",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 32,
+                "entered": true
+              },
+              "32": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 31,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write32",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 31,
+                "entered": true
+              },
+              "31": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 30,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write31",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 30,
+                "entered": true
+              },
+              "30": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 29,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write30",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 29,
+                "entered": true
+              },
+              "15": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 14,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write15",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 14,
+                "entered": true
+              },
+              "18": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 17,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write18",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 17,
+                "entered": true
+              },
+              "19": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 18,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write19",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 18,
+                "entered": true
+              },
+              "25": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 24,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 100
+                },
+                "label": "write25",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 24,
+                "entered": true
+              },
+              "14": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 13,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write14",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 13,
+                "entered": true
+              },
+              "24": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 23,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write24",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 23,
+                "entered": true
+              },
+              "16": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 15,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write16",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 15,
+                "entered": true
+              },
+              "26": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 25,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write26",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 25,
+                "entered": true
+              },
+              "20": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 19,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write20",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 19,
+                "entered": true
+              },
+              "12": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 11,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write12",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 11,
+                "entered": true
+              },
+              "22": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 21,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write22",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 21,
+                "entered": true
+              },
+              "10": {
+                "raised": false,
+                "proposed": {
+                  "Coins": 100,
+                  "Revision": 9,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "StarterEggAvailable": true,
+                  "Creatures": [],
+                  "SchemaVersion": 1,
+                  "Placements": []
+                },
+                "label": "write10",
+                "released": true,
+                "epoch": 1,
+                "userId": -610004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 9,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "stored": {
+            "Revision": 64,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Placements": [],
+            "SchemaVersion": 1,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0294",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "Coins": 100
+          }
+        }
+      },
+      "group": "Repair",
+      "status": "fail"
+    },
+    {
+      "message": "ServerStorage.UnitTest.RunUnitTest:29: expected falsy\nServerStorage.UnitTest.RunUnitTest:29 function falsy\nServerStorage.UnitTest.Cases.Repair_Test:52\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "D05 invalid stored revision rejects Load",
+      "diagnostics": {
+        "1": {
+          "playerId": -630001,
+          "subject": "Game",
+          "stored": {
+            "Revision": -1,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Coins": 100,
+            "SchemaVersion": 1,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0295",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Placements": [],
+            "StarterEggAvailable": true
+          },
+          "adapter": {
+            "nextStep": 0,
+            "calls": {
+              "1": {
+                "userId": -630001,
+                "kind": "Acquire"
+              },
+              "3": {
+                "userId": -630001,
+                "kind": "Acquire"
+              },
+              "2": {
+                "userId": -630001,
+                "kind": "Release"
+              }
+            },
+            "leases": {
+              "-630001": true
+            },
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "closed": true
+            },
+            "2": {
+              "Coins": 100,
+              "Revision": -1,
+              "Receipts": [],
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Placements": []
+            }
+          }
+        }
+      },
+      "group": "Repair",
+      "status": "fail"
+    },
+    {
+      "message": "ServerStorage.UnitTest.BarrierAdapter:161: injected release exception after side effect\nServerStorage.UnitTest.BarrierAdapter:161\nServerStorage.UnitTest.BarrierAdapter:88\nServerStorage.UnitTest.BarrierAdapter:73 function runOperation\nServerStorage.UnitTest.BarrierAdapter:156 function Release\nServerStorage.UnitTest.Case2.ProfileService:203 function Close\nServerStorage.UnitTest.Cases.Repair_Test:57\nServerStorage.UnitTest.RunUnitTest:12\n\nServerStorage.UnitTest.BarrierAdapter:92 function runOperation\nServerStorage.UnitTest.BarrierAdapter:156 function Release\nServerStorage.UnitTest.Case2.ProfileService:203 function Close\nServerStorage.UnitTest.Cases.Repair_Test:57\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "D06 Release exception permits explicit Close retry",
+      "diagnostics": {
+        "1": {
+          "playerId": -610005,
+          "template": "ProductionTemplate",
+          "live": {
+            "Coins": 100,
+            "Revision": 0,
+            "Receipts": [],
+            "StarterHatched": false,
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "SchemaVersion": 1,
+            "Placements": []
+          },
+          "adapter": {
+            "nextStep": 0,
+            "calls": {
+              "1": {
+                "userId": -610005,
+                "kind": "Acquire"
+              },
+              "2": {
+                "kind": "Release",
+                "userId": -610005,
+                "label": "release"
+              }
+            },
+            "leases": [],
+            "steps": {
+              "1": {
+                "raised": true,
+                "label": "release",
+                "released": true,
+                "epoch": 1,
+                "userId": -610005,
+                "completed": true,
+                "outcome": "ThrowAfterCommit",
+                "kind": "Release",
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 100,
+            "Placements": [],
+            "Writer": {
+              "LeaseExpiresAt": 0,
+              "Token": "lease0296",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "Creatures": [],
+            "Receipts": []
+          }
+        }
+      },
+      "group": "Repair",
+      "status": "fail"
+    },
+    {
+      "message": "ServerStorage.UnitTest.Cases.Repair_Test:67: attempt to call a nil value\nServerStorage.UnitTest.Cases.Repair_Test:67\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "D07 unresolved outcome does not block another player",
+      "diagnostics": {
+        "1": {
+          "playerId": -610006,
+          "template": "ProductionTemplate",
+          "live": {
+            "Coins": 100,
+            "Revision": 0,
+            "Receipts": [],
+            "StarterHatched": false,
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "SchemaVersion": 1,
+            "Placements": []
+          },
+          "adapter": {
+            "nextStep": 2,
+            "calls": {
+              "1": {
+                "userId": -610006,
+                "kind": "Acquire"
+              },
+              "3": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "unknown",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -610006,
+                "coins": 90
+              },
+              "2": {
+                "userId": -710006,
+                "kind": "Acquire"
+              },
+              "5": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 97
+                },
+                "label": "second",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -710006,
+                "coins": 97
+              },
+              "4": {
+                "userId": -610006,
+                "kind": "Acquire"
+              }
+            },
+            "leases": {
+              "-710006": true,
+              "-610006": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "unknown",
+                "released": true,
+                "epoch": 1,
+                "userId": -610006,
+                "completed": true,
+                "outcome": "UnknownCommittedUnreadable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "2": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 97
+                },
+                "label": "second",
+                "released": true,
+                "epoch": 1,
+                "userId": -710006,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Coins": 90,
+            "SchemaVersion": 1,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0297",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "Placements": []
+          }
+        }
+      },
+      "group": "Repair",
+      "status": "fail"
+    },
+    {
+      "message": "ServerStorage.UnitTest.BarrierAdapter:67: unexpected Update without a planned outcome\nServerStorage.UnitTest.BarrierAdapter:67 function runOperation\nServerStorage.UnitTest.BarrierAdapter:111 function Update\nServerStorage.UnitTest.Case2.ProfileService:106 function commit\nServerStorage.UnitTest.Case2.ProfileService:159 function Mutate\nServerStorage.UnitTest.Cases.Repair_Test:76\nServerStorage.UnitTest.RunUnitTest:12\n cleanup table: 0xd2602f55a2ecde75",
+      "notes": [],
+      "name": "D08 fresh service restores receipt and journal without replay",
+      "diagnostics": {
+        "1": {
+          "playerId": -630002,
+          "subject": "Game",
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Coins": 90,
+            "SchemaVersion": 1,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0298",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "Placements": [],
+            "Creatures": []
+          },
+          "adapter": {
+            "nextStep": 2,
+            "calls": {
+              "1": {
+                "userId": -630002,
+                "kind": "Acquire"
+              },
+              "3": {
+                "userId": -630002,
+                "kind": "Acquire"
+              },
+              "2": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "purchase",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630002,
+                "coins": 90
+              }
+            },
+            "leases": {
+              "-630002": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "purchase",
+                "released": true,
+                "epoch": 1,
+                "userId": -630002,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "Placements": [],
+              "Revision": 1,
+              "Receipts": [],
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 103
+            },
+            "2": {
+              "Coins": 90,
+              "Revision": 1,
+              "Receipts": [],
+              "StarterHatched": false,
+              "StarterEggAvailable": true,
+              "Creatures": [],
+              "SchemaVersion": 1,
+              "Placements": []
+            }
+          }
+        }
+      },
+      "group": "Repair",
+      "status": "fail"
+    }
+  ],
+  "rawSha256": "B55144E44494F19BE024EB16626731CACB6FCCE307A5CF29F584F1E1177FF460"
+}

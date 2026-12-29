@@ -130,3 +130,9 @@ Planning only. Persistence remains the session-memory `MockPersistence` adapter.
 ## Workspace graybox as built · Milestone 002.1
 
 The live courtyard is under Workspace.SAN_Prototype001_GrayboxCourtyard, outside Rojo-managed paths. It contains six radial routes, six plot folders, 18 pedestal markers, six centered 20-stud entrance openings and a central market/spawn zone. The root Baseplate is preserved. Route widths are 14 studs, with lengths 26 studs for plots 01 and 04 and approximately 20.59 studs for the remaining plots. Sign parts are positioned off the route centerlines. The Milestone 002.1 snapshot is `STEAL-A-NIGHTMARE-Prototype-001.rbxl`. The current Studio place with Milestone 003 scripts is `Place1.rbxl`.
+
+## Current local persistence implementation · 2026-12-29
+
+The earlier prototype limitations in this document describe the historical baseline. Current root source now includes exception-safe profile queues, pending transaction reconciliation, immutable operation receipts, explicit receipt migration, a same-key income journal and bounded gameplay income scheduling. CollectionService uses PersistenceLifecycleService to own scheduling and departure/shutdown ordering. Pending earnings are shown separately from spendable coins.
+
+The Mock uses the shared adapter contract and remains volatile. DataStore connection stays lazy and StorageConfig selects Mock. Local acceptance and simulated separate-process recovery passed. Durable backend behavior, multi-server correctness, actual budgets and cross-profile transfers remain unaccepted. See the [repair report](ASSIGNMENT_006_12_PERSISTENCE_REPAIR_REPORT.md) for the exact limits, source files and backend gate.

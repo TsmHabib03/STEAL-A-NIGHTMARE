@@ -1,5 +1,6 @@
 --!strict
 local Players = game:GetService("Players")
+local HttpService = game:GetService("HttpService")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local Workspace = game:GetService("Workspace")
 
@@ -9,13 +10,16 @@ local ProfileService = require(script.Parent:WaitForChild("ProfileService"))
 local CreatureModel = require(script.Parent:WaitForChild("CreatureModel"))
 local CreatureAnimationService = require(script.Parent:WaitForChild("CreatureAnimationService"))
 
+local StorageConfig = require(script.Parent.StorageConfig)
+local PersistenceLifecycleService = require(script.Parent.PersistenceLifecycleService)
+local PersistencePolicy = require(script.Parent.PersistencePolicy)
+local persistence = PersistenceLifecycleService.new(ProfileService, {Now = os.clock, Spawn = task.spawn, Wait = task.wait}, PersistencePolicy)
+
 local CollectionService = {}
 local playerPlots: {[Player]: Folder} = {}
 local plotOwners: {[Folder]: Player} = {}
 local displays: {[string]: Model} = {}
 local lastRequest: {[Player]: number} = {}
-local nextCreatureId = 0
-local hatchReceipts: {[Player]: {[string]: string}} = {}
 
 local function deepCopy(value: any): any
 	if type(value) ~= "table" then return value end
@@ -136,8 +140,11 @@ local function snapshot(player: Player): any
 		end
 	end
 	table.sort(creatures, function(a, b) return a.Id < b.Id end)
+	local income = persistence:GetStatus(player)
 	return {
 		Ready = true,
+		PendingCoins = income and math.floor(income.Pending) or 0,
+		PersistencePending = income and (income.BatchAmount ~= nil or income.Error ~= nil) or false,
 		Coins = data.Coins,
 		Rate = getRate(data),
 		StarterEggAvailable = data.StarterEggAvailable,
@@ -205,6 +212,7 @@ local function validateAction(player: Player, payload: any): (boolean, string?)
 end
 
 local function handleRequest(player: Player, payload: any): any
+	if persistence:IsClosing() then return {Ok = false, Message = "Server is saving. Please reconnect."} end
 	if type(payload) == "table" and payload.Action == "GetState" then
 		return {Ok = true, State = snapshot(player)}
 	end
@@ -217,18 +225,12 @@ local function handleRequest(player: Player, payload: any): any
 	local message: string
 
 	if action == "HatchStarter" then
-		local operationId = if type(payload.OperationId) == "string" and #payload.OperationId <= 80 then payload.OperationId else ""
-		if operationId ~= "" and type(data.Receipts) == "table" and data.Receipts[operationId] then
-			return {Ok = true, Message = "Starter Egg already hatched.", State = snapshot(player)}
+		local operationId = payload.OperationId
+		if type(operationId) ~= "string" or #operationId == 0 or #operationId > 80 then
+			return {Ok = false, Message = "A valid operation ID is required.", State = snapshot(player)}
 		end
-		if operationId ~= "" and hatchReceipts[player] and hatchReceipts[player][operationId] then
-			return {Ok = true, Message = "Starter Egg already hatched.", State = snapshot(player)}
-		end
-		if not data.StarterEggAvailable or data.StarterHatched then return {Ok = false, Message = "Your Starter Egg has already been used.", State = snapshot(player)} end
-		if data.Coins < Config.StarterEggCost then return {Ok = false, Message = "You need 100 Dream Coins to hatch the Starter Egg.", State = snapshot(player)} end
-		if ownedCount(data) >= Config.MaxOwnedCreatures then return {Ok = false, Message = "Your collection is full.", State = snapshot(player)} end
-		nextCreatureId += 1
-		local id = string.format("C%08d_%d", nextCreatureId, player.UserId)
+		-- Allocate once outside UpdateAsync. Receipt replay returns the saved ID.
+		local id = "C_" .. HttpService:GenerateGUID(false)
 		local ok, mutationError = ProfileService.Mutate(player, function(nextData)
 			if not nextData.StarterEggAvailable or nextData.StarterHatched then return false, "AlreadyHatched", nil end
 			if nextData.Coins < Config.StarterEggCost then return false, "InsufficientCoins", nil end
@@ -237,16 +239,9 @@ local function handleRequest(player: Player, payload: any): any
 			nextData.StarterEggAvailable = false
 			nextData.StarterHatched = true
 			nextData.Creatures[id] = {SpeciesId = "NM001", Bound = true}
-			if operationId ~= "" then
-				nextData.Receipts[operationId] = id
-				local receiptCount = 0
-				for _ in pairs(nextData.Receipts) do receiptCount += 1 end
-				if receiptCount > 64 then nextData.Receipts[operationId] = nil; return false, "ReceiptLimit", nil end
-			end
 			return true, nil, id
-		end)
+		end, {Id = operationId, Fingerprint = "HatchStarter:v1"})
 		if not ok then return {Ok = false, Message = "Save outcome could not be confirmed. Check your collection before retrying. " .. tostring(mutationError), State = snapshot(player)} end
-		if operationId ~= "" then hatchReceipts[player] = hatchReceipts[player] or {}; hatchReceipts[player][operationId] = id end
 		message = "Starter Egg hatched. Your guaranteed Common Tucklet is ready."
 	elseif action == "Place" then
 		local id, slot = payload.CreatureId, payload.Slot
@@ -266,6 +261,7 @@ local function handleRequest(player: Player, payload: any): any
 			return true, nil, nil
 		end)
 		if not ok then return {Ok = false, Message = "Save failed. Placement was not changed.", State = snapshot(player)} end
+		persistence:SetRate(player, getRate(ProfileService.Get(player)))
 		rebuildDisplays(player)
 		message = "Tucklet placed. It now earns 1 Dream Coin per second."
 	elseif action == "Remove" then
@@ -280,6 +276,7 @@ local function handleRequest(player: Player, payload: any): any
 			return true, nil, nil
 		end)
 		if not ok then return {Ok = false, Message = "Save failed. Placement was not changed.", State = snapshot(player)} end
+		persistence:SetRate(player, getRate(ProfileService.Get(player)))
 		rebuildDisplays(player)
 		message = "Tucklet returned to your collection."
 	else
@@ -292,7 +289,7 @@ end
 request.OnServerInvoke = handleRequest
 
 local function onPlayerAdded(player: Player)
-	if not ProfileService.PrepareMockProfile(player) then
+	if StorageConfig.Adapter == "Mock" and not ProfileService.PrepareMockProfile(player) then
 		warn("Nightmare profile unavailable. This Studio mock adapter cannot load this account.")
 		return
 	end
@@ -300,12 +297,15 @@ local function onPlayerAdded(player: Player)
 		player:GetPropertyChangedSignal("Presence"):Wait()
 	end
 	if player.Parent ~= Players then return end
+	if persistence:IsClosing() then return end
 	local loaded, loadError = ProfileService.Load(player)
 	if not loaded then player:Kick("Your collection is unavailable (" .. tostring(loadError) .. "). Please retry."); return end
 	local data = ProfileService.Get(player)
 	if not data or not validProfile(data) then ProfileService.Close(player); player:Kick("Your collection data needs recovery. No changes were made."); return end
+	local tracked, trackError = persistence:Track(player, getRate(data))
+	if not tracked then ProfileService.Close(player); player:Kick("Persistence unavailable (" .. tostring(trackError) .. "). Please retry."); return end
 	local plot = allocatePlot(player)
-	if not plot then ProfileService.Close(player); player:Kick("All six plots are currently occupied. Please try another server."); return end
+	if not plot then persistence:BeginClose(player); player:Kick("All six plots are currently occupied. Please try another server."); return end
 	plot:SetAttribute("OwnerName", player.DisplayName)
 	rebuildDisplays(player)
 	sendSnapshot(player, "Welcome home. Your Starter Egg and 100 Dream Coins are ready.")
@@ -313,7 +313,8 @@ end
 
 local function onPlayerRemoving(player: Player)
 	local plot = playerPlots[player]
-	ProfileService.Close(player)
+	local accepted, reason = persistence:BeginClose(player)
+	if not accepted then warn("[Persistence] departure remains pending " .. tostring(reason)) end
 	if plot then
 		for slot = 1, 3 do destroyDisplay(plot.Name, slot) end
 		plot:SetAttribute("AssignedUserId", nil)
@@ -321,7 +322,7 @@ local function onPlayerRemoving(player: Player)
 		plotOwners[plot] = nil
 	end
 	lastRequest[player] = nil
-	hatchReceipts[player] = nil
+	playerPlots[player] = nil
 end
 
 Players.PlayerAdded:Connect(onPlayerAdded)
@@ -329,23 +330,16 @@ Players.PlayerRemoving:Connect(onPlayerRemoving)
 for _, player in ipairs(Players:GetPlayers()) do task.spawn(onPlayerAdded, player) end
 
 task.spawn(function()
-	while true do
+	while not persistence:IsClosing() do
 		task.wait(Config.IncomeIntervalSeconds)
-		for _, player in ipairs(Players:GetPlayers()) do
-			local data = ProfileService.Get(player)
-			if data then
-			local rate = getRate(data)
-			if rate > 0 then
-				ProfileService.AddIncome(player, rate)
-				sendSnapshot(player, nil)
-			end
-			end
-		end
+		persistence:Pump()
+		for _, player in ipairs(Players:GetPlayers()) do sendSnapshot(player, nil) end
 	end
 end)
 
 game:BindToClose(function()
-	ProfileService.Shutdown()
+	local completed, reason = persistence:Shutdown(StorageConfig.ShutdownSeconds)
+	if not completed then warn("[Persistence] shutdown incomplete " .. tostring(reason)) end
 end)
 
 return CollectionService

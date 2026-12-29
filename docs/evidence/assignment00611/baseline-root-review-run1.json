@@ -1,0 +1,565 @@
+{
+  "failed": 7,
+  "timeouts": 0,
+  "passed": 1,
+  "filter": "",
+  "status": "Complete",
+  "group": "RootReview",
+  "run": 8,
+  "cases": [
+    {
+      "message": "ServerStorage.UnitTest.RunUnitTest:26: expected 7, got 107\nServerStorage.UnitTest.RunUnitTest:26 function equal\nServerStorage.UnitTest.Cases.RootReview_Test:15\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "J01 production Mock supports root service debit and Flush",
+      "diagnostics": {
+        "1": "ServerStorage.UnitTest.Fixture:76: attempt to call a nil value"
+      },
+      "group": "RootReview",
+      "status": "fail"
+    },
+    {
+      "notes": {
+        "1": "returned=true error=nil liveRevision=1 storedRevision=1 liveCoins=100 storedCoins=0"
+      },
+      "name": "J02 root service accepts DataStoreAdapter committed gameplay record",
+      "diagnostics": {
+        "1": {
+          "playerId": -610002,
+          "template": "RootNativeTemplate",
+          "live": {
+            "Revision": 1,
+            "LeaseToken": "TEST_LEASE_0565",
+            "StarterHatched": true,
+            "Receipts": {
+              "TEST_ONLY_DEBIT": "TEST_ONLY_NM001"
+            },
+            "Placements": [],
+            "SchemaVersion": 1,
+            "Generation": 1,
+            "LeaseExpiresAt": 1798548405,
+            "StarterEggAvailable": false,
+            "Creatures": {
+              "TEST_ONLY_NM001": {
+                "SpeciesId": "NM001",
+                "Bound": true
+              }
+            },
+            "Coins": 100
+          },
+          "adapter": {
+            "records": {
+              "Review_-610002": {
+                "Revision": 1,
+                "LeaseToken": "TEST_LEASE_0565",
+                "StarterHatched": true,
+                "Receipts": {
+                  "TEST_ONLY_DEBIT": "TEST_ONLY_NM001"
+                },
+                "Placements": [],
+                "SchemaVersion": 1,
+                "Generation": 1,
+                "LeaseExpiresAt": 1798548405,
+                "StarterEggAvailable": false,
+                "Creatures": {
+                  "TEST_ONLY_NM001": {
+                    "SpeciesId": "NM001",
+                    "Bound": true
+                  }
+                },
+                "Coins": 0
+              }
+            },
+            "calls": {
+              "1": {
+                "method": "UpdateAsync",
+                "key": "Review_-610002"
+              },
+              "2": {
+                "method": "UpdateAsync",
+                "key": "Review_-610002"
+              }
+            },
+            "users": {
+              "Review_-610002": []
+            },
+            "metadata": {
+              "Review_-610002": []
+            }
+          },
+          "stored": {
+            "Revision": 1,
+            "LeaseToken": "TEST_LEASE_0565",
+            "StarterHatched": true,
+            "Receipts": {
+              "TEST_ONLY_DEBIT": "TEST_ONLY_NM001"
+            },
+            "Placements": [],
+            "SchemaVersion": 1,
+            "Generation": 1,
+            "LeaseExpiresAt": 1798548405,
+            "StarterEggAvailable": false,
+            "Creatures": {
+              "TEST_ONLY_NM001": {
+                "SpeciesId": "NM001",
+                "Bound": true
+              }
+            },
+            "Coins": 0
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RootReview"
+    },
+    {
+      "message": "ServerStorage.UnitTest.Cases.RootReview_Test:6: Conflict\nServerStorage.UnitTest.Cases.RootReview_Test:6\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": {
+        "1": "first=false/Unknown retry=false/Conflict retained=true"
+      },
+      "name": "J03 DataStoreAdapter Release is idempotent after ambiguous success",
+      "diagnostics": {
+        "1": {
+          "playerId": -610003,
+          "template": "RootNativeTemplate",
+          "live": {
+            "Coins": 100,
+            "Revision": 0,
+            "Receipts": [],
+            "StarterHatched": false,
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "SchemaVersion": 1,
+            "Placements": []
+          },
+          "adapter": {
+            "records": {
+              "Review_-610003": {
+                "Revision": 0,
+                "LeaseToken": "TEST_LEASE_0566",
+                "StarterHatched": false,
+                "SchemaVersion": 1,
+                "Coins": 100,
+                "StarterEggAvailable": true,
+                "Generation": 1,
+                "LeaseExpiresAt": 0,
+                "Creatures": [],
+                "Placements": [],
+                "Receipts": []
+              }
+            },
+            "calls": {
+              "1": {
+                "method": "UpdateAsync",
+                "key": "Review_-610003"
+              },
+              "3": {
+                "method": "UpdateAsync",
+                "key": "Review_-610003"
+              },
+              "2": {
+                "method": "UpdateAsync",
+                "key": "Review_-610003"
+              }
+            },
+            "users": {
+              "Review_-610003": []
+            },
+            "metadata": {
+              "Review_-610003": []
+            }
+          },
+          "stored": {
+            "Revision": 0,
+            "LeaseToken": "TEST_LEASE_0566",
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 100,
+            "StarterEggAvailable": true,
+            "Generation": 1,
+            "LeaseExpiresAt": 0,
+            "Creatures": [],
+            "Placements": [],
+            "Receipts": []
+          }
+        }
+      },
+      "group": "RootReview",
+      "status": "fail"
+    },
+    {
+      "message": "ServerStorage.UnitTest.RunUnitTest:26: expected Committed, got Conflict\nServerStorage.UnitTest.RunUnitTest:26 function equal\nServerStorage.UnitTest.Cases.RootReview_Test:50\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": {
+        "1": "fresh-server acquisition=Conflict"
+      },
+      "name": "J04 released DataStore record permits a fresh server generation",
+      "diagnostics": {
+        "1": {
+          "playerId": -610004,
+          "adapter": {
+            "records": {
+              "Review_-610004": {
+                "Revision": 0,
+                "LeaseToken": "TEST_LEASE_0567",
+                "StarterHatched": false,
+                "SchemaVersion": 1,
+                "Coins": 100,
+                "StarterEggAvailable": true,
+                "Generation": 1,
+                "LeaseExpiresAt": 0,
+                "Creatures": [],
+                "Placements": [],
+                "Receipts": []
+              }
+            },
+            "calls": {
+              "1": {
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              "3": {
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              "2": {
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              }
+            },
+            "users": {
+              "Review_-610004": []
+            },
+            "metadata": {
+              "Review_-610004": []
+            }
+          },
+          "template": "RootNativeTemplate",
+          "stored": {
+            "Revision": 0,
+            "LeaseToken": "TEST_LEASE_0567",
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 100,
+            "StarterEggAvailable": true,
+            "Generation": 1,
+            "LeaseExpiresAt": 0,
+            "Creatures": [],
+            "Placements": [],
+            "Receipts": []
+          }
+        }
+      },
+      "group": "RootReview",
+      "status": "fail"
+    },
+    {
+      "message": "ServerStorage.UnitTest.RunUnitTest:29: expected falsy\nServerStorage.UnitTest.RunUnitTest:29 function falsy\nServerStorage.UnitTest.Cases.RootReview_Test:69\nServerStorage.UnitTest.RunUnitTest:12\n cleanup ServerStorage.UnitTest.BarrierAdapter:67: unexpected Update without a planned outcome\nServerStorage.UnitTest.BarrierAdapter:67 function runOperation\nServerStorage.UnitTest.BarrierAdapter:111 function Update\nServerStorage.UnitTest.Case1.ProfileService:93 function commit\nServerStorage.UnitTest.Case1.ProfileService:179 function Close\nServerStorage.UnitTest.Case1.ProfileService:196 function Shutdown\nServerStorage.UnitTest.Fixture:24\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": {
+        "1": "shutdown=true loaded=true loadError=nil writable=true"
+      },
+      "name": "J05 Shutdown prevents an in flight Load from becoming writable",
+      "diagnostics": {
+        "1": {
+          "playerId": -610005,
+          "template": "ProductionTemplate",
+          "live": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Coins": 100,
+            "SchemaVersion": 1,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "TEST_LEASE_0568",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "Placements": []
+          },
+          "adapter": {
+            "nextStep": 1,
+            "calls": {
+              "1": {
+                "kind": "Acquire",
+                "userId": -610005,
+                "label": "load"
+              },
+              "2": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 99
+                },
+                "label": "after-shutdown",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -610005,
+                "coins": 99
+              }
+            },
+            "leases": {
+              "-610005": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "label": "load",
+                "released": true,
+                "epoch": 1,
+                "userId": -610005,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Acquire",
+                "entered": true
+              },
+              "2": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 99
+                },
+                "label": "after-shutdown",
+                "released": true,
+                "epoch": 1,
+                "userId": -610005,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Coins": 99,
+            "SchemaVersion": 1,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "TEST_LEASE_0568",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "Placements": []
+          }
+        }
+      },
+      "group": "RootReview",
+      "status": "fail"
+    },
+    {
+      "message": "ServerStorage.UnitTest.Cases.RootReview_Test:6: UnexpectedReplay\nServerStorage.UnitTest.Cases.RootReview_Test:6\nServerStorage.UnitTest.RunUnitTest:12\n cleanup ServerStorage.UnitTest.BarrierAdapter:67: unexpected Update without a planned outcome\nServerStorage.UnitTest.BarrierAdapter:67 function runOperation\nServerStorage.UnitTest.BarrierAdapter:111 function Update\nServerStorage.UnitTest.Case1.ProfileService:93 function commit\nServerStorage.UnitTest.Case1.ProfileService:179 function Close\nServerStorage.UnitTest.Case1.ProfileService:196 function Shutdown\nServerStorage.UnitTest.Fixture:24\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": {
+        "1": "legacy replay=false/UnexpectedReplay transformInvoked=true"
+      },
+      "name": "J06 legacy hatch receipt replays through proposed operation API",
+      "diagnostics": {
+        "1": {
+          "playerId": -610006,
+          "template": "ProductionTemplate",
+          "live": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "Receipts": {
+              "LEGACY": "saved-result"
+            },
+            "Coins": 100,
+            "SchemaVersion": 1,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "TEST_LEASE_0569",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "Placements": []
+          },
+          "adapter": {
+            "nextStep": 1,
+            "calls": {
+              "1": {
+                "userId": -610006,
+                "kind": "Acquire"
+              },
+              "2": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "LEGACY": "saved-result"
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "legacy",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -610006,
+                "coins": 90
+              }
+            },
+            "leases": {
+              "-610006": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "LEGACY": "saved-result"
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "legacy",
+                "released": true,
+                "epoch": 1,
+                "userId": -610006,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "Receipts": {
+              "LEGACY": "saved-result"
+            },
+            "Coins": 90,
+            "SchemaVersion": 1,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "TEST_LEASE_0569",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "Placements": []
+          }
+        }
+      },
+      "group": "RootReview",
+      "status": "fail"
+    },
+    {
+      "message": "ServerStorage.UnitTest.RunUnitTest:26: expected Conflict, got Committed\nServerStorage.UnitTest.RunUnitTest:26 function equal\nServerStorage.UnitTest.Cases.RootReview_Test:99\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": {
+        "1": "post-release Update=Committed"
+      },
+      "name": "J07 production Mock rejects Update after Release",
+      "diagnostics": {
+        "1": "ServerStorage.UnitTest.Fixture:76: attempt to call a nil value"
+      },
+      "group": "RootReview",
+      "status": "fail"
+    },
+    {
+      "message": "ServerStorage.UnitTest.RunUnitTest:26: expected 1, got 0\nServerStorage.UnitTest.RunUnitTest:26 function equal\nServerStorage.UnitTest.Cases.RootReview_Test:111\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": {
+        "1": "Acquire=Committed retainedUserIds=0 retainedMetadata=nil"
+      },
+      "name": "J08 DataStoreAdapter preserves existing user IDs and metadata",
+      "diagnostics": {
+        "1": {
+          "playerId": -610008,
+          "template": "RootNativeTemplate",
+          "live": {
+            "Coins": 100,
+            "Revision": 0,
+            "Receipts": [],
+            "StarterHatched": false,
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "SchemaVersion": 1,
+            "Placements": []
+          },
+          "adapter": {
+            "records": {
+              "Review_-610008": {
+                "Revision": 0,
+                "StarterHatched": false,
+                "SchemaVersion": 1,
+                "Coins": 100,
+                "Placements": [],
+                "Writer": {
+                  "LeaseExpiresAt": 1798548405,
+                  "Token": "TEST_LEASE_0570",
+                  "Generation": 1
+                },
+                "Creatures": [],
+                "StarterEggAvailable": true,
+                "Receipts": []
+              }
+            },
+            "calls": {
+              "1": {
+                "method": "UpdateAsync",
+                "key": "Review_-610008"
+              },
+              "2": {
+                "method": "UpdateAsync",
+                "key": "Review_-610008"
+              }
+            },
+            "users": {
+              "Review_-610008": []
+            },
+            "metadata": {
+              "Review_-610008": []
+            }
+          },
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 100,
+            "Placements": [],
+            "Writer": {
+              "LeaseExpiresAt": 1798548405,
+              "Token": "TEST_LEASE_0570",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "Receipts": []
+          }
+        }
+      },
+      "group": "RootReview",
+      "status": "fail"
+    }
+  ],
+  "rawSha256": "84DF3BF5DF26E08D8F1FB6206DC9FAFF5771AC65A4AED3EC4E7038071A10CEC1"
+}

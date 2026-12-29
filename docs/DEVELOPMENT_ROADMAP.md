@@ -87,3 +87,7 @@ In the isolated Studio place, the Tucklet mesh was corrected from the prior 17.7
 ## Milestone 002.1 pathway repair · 2026-12-28
 
 All six 14-stud-wide routes now connect the central courtyard to their matching plot. Each plot has a centered 20-stud opening formed by two 18-stud inner-boundary parts. All six hub-to-plot avatar navigation checks passed in Play mode. Studio is back in Edit mode and Output had no reported errors. The as-built hierarchy, route lengths and local save status are recorded in the [Prototype 001 specification](PROTOTYPE_001_SPECIFICATION.md).
+
+## Current persistence gate · 2026-12-29
+
+Local root transaction recovery, immutable receipts, journal-backed income scheduling and lifecycle ownership passed the acceptance suite twice. See [repair report](ASSIGNMENT_006_12_PERSISTENCE_REPAIR_REPORT.md). Mock remains active. The next persistence gate is an explicitly approved disposable-universe plan followed by real reconnect, writer conflict, budget, shutdown and recovery tests. Multi-client, touch and device-performance checks remain pending. Multiplayer stealing and ownership transfers require separate design and implementation approval.

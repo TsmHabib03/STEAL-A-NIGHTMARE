@@ -1,0 +1,12 @@
+{
+  "Revision": 3,
+  "CreatureCount": 1,
+  "LedgerApplied": 20,
+  "Coins": 110,
+  "TransformInvoked": false,
+  "LedgerTotal": 20,
+  "Status": "Restored",
+  "SimulatedExpiry": true,
+  "ReceiptResult": "PROCESS_REWARD",
+  "SimulatedStore": true
+}

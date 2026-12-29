@@ -1,0 +1,55 @@
+{
+  "localAcceptance": "PASS",
+  "dataStoreReadiness": "BLOCKED",
+  "finalRuns": [
+    {
+      "executed": 217,
+      "passed": 217,
+      "failed": 0,
+      "unexpectedTimeouts": 0
+    },
+    {
+      "executed": 217,
+      "passed": 217,
+      "failed": 0,
+      "unexpectedTimeouts": 0
+    }
+  ],
+  "pythonTests": {
+    "passed": 14,
+    "failed": 0
+  },
+  "animationRuntimeRuns": [
+    {
+      "passed": 28,
+      "samples": 660,
+      "wraps": 3,
+      "tracks": 1,
+      "pivotDrift": 0
+    },
+    {
+      "passed": 28,
+      "samples": 486,
+      "wraps": 3,
+      "tracks": 1,
+      "pivotDrift": 0
+    }
+  ],
+  "separateProcessRecovery": "PASS with exported injected-store record and simulated lease expiry",
+  "rootBuild": "PASS",
+  "harnessBuild": "PASS",
+  "documentationLinks": "PASS for seven affected documents",
+  "whitespace": "PASS",
+  "secretScan": {
+    "findings": 0,
+    "config": ".gitleaks.toml",
+    "report": []
+  },
+  "unperformed": [
+    "Live Roblox DataStore",
+    "Multi-client and multi-server acceptance",
+    "Touch and low-end performance acceptance"
+  ],
+  "publicationPerformed": false,
+  "assetUploadPerformed": false
+}

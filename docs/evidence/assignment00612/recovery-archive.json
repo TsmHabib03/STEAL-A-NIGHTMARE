@@ -1,0 +1,18 @@
+{
+  "baselineHead": "ad42c30cf87aeedf6b677e08f3b099b6162b0834",
+  "branch": "main",
+  "commitCreated": false,
+  "pushPerformed": false,
+  "newFilesArchived": 146,
+  "archiveFiles": [
+    {
+      "path": "new-files.zip",
+      "sha256": "B3AE076D1DE6AC44D2447BDD6986B236960BFCA04602CC7608D473F28B6A95A9"
+    },
+    {
+      "path": "scoped.patch",
+      "sha256": "75C9509DEC7A812E758C1C0D322F59457E48C838339D481F3950ED44834E5CC9"
+    }
+  ],
+  "snapshotStage": "Created before the validated source checkpoint"
+}

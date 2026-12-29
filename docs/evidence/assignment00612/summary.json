@@ -1,0 +1,26 @@
+{
+  "captures": 45,
+  "executions": 980,
+  "unexpectedRunnerTimeouts": 0,
+  "baselineExecutions": 303,
+  "finalPerRun": 217,
+  "finalRepeats": 2,
+  "finalFamilies": {
+    "recovery": 50,
+    "accounting": 16,
+    "repair": 8,
+    "lifecycle": 5,
+    "recovery-gate": 12,
+    "contract-persistence": 25,
+    "contract-readiness": 8,
+    "closure": 35,
+    "reliability": 25,
+    "production": 33
+  },
+  "failedIntermediateCases": {
+    "development-accounting": 5,
+    "development-closure": 1,
+    "development-contract": 2
+  },
+  "coverageNote": "Case counts include overlapping historical assertions, fixture diagnostics and subject aliases. Repeats are not independent coverage."
+}

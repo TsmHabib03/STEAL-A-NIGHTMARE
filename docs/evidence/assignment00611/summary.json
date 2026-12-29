@@ -1,0 +1,162 @@
+{
+  "captures": 48,
+  "executions": 1180,
+  "unexpectedRunnerTimeouts": 0,
+  "beforePerRun": {
+    "cases": 295,
+    "passed": 252,
+    "failed": 43
+  },
+  "afterPerRun": {
+    "cases": 295,
+    "passed": 274,
+    "failed": 21
+  },
+  "changes": [
+    {
+      "family": "recovery",
+      "name": "Control reproduces production debit refund",
+      "before": "pass",
+      "after": "fail"
+    },
+    {
+      "family": "controls",
+      "name": "Root P04 failed save retains income",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "controls",
+      "name": "Root P05 retry after failed save and reload",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "controls",
+      "name": "Root P11 departure during held transaction",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "controls",
+      "name": "Root P18 concurrent players remain independent",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "controls",
+      "name": "Root P21 failed Flush with concurrent income",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "controls",
+      "name": "Root P23 successful 100 coin debit",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "accounting",
+      "name": "A01 successful debit has matching live and stored balances",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "accounting",
+      "name": "A02 commit preserves income after its snapshot",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "accounting",
+      "name": "A03 income during yielding transform survives staging",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "accounting",
+      "name": "A04 failed Flush retains its original income",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "accounting",
+      "name": "A05 failed Flush retains concurrent income",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "accounting",
+      "name": "A07 queued Flush rechecks clean state under queue ownership",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "accounting",
+      "name": "A08 success preserves only income newer than the Flush snapshot",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "accounting",
+      "name": "A10 failed mutation leaves no partial debit or creature",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "accounting",
+      "name": "A11 ambiguous committed debit after prior revision reconciles",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "accounting",
+      "name": "A12 ambiguous committed Flush after prior revision reconciles",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "accounting",
+      "name": "A13 ambiguous absent write retries the same revision",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "accounting",
+      "name": "A14 failed Flush followed by mutation retains all earnings",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "accounting",
+      "name": "A15 invalid income never changes live or persisted balance",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "accounting",
+      "name": "A16 normal legacy hatch receipt and safe integer income remain supported",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "root-review",
+      "name": "J01 production Mock supports root service debit and Flush",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "recovery-gate",
+      "name": "ProductionTemplate B01 transform exception permits a subsequent save",
+      "before": "fail",
+      "after": "pass"
+    },
+    {
+      "family": "recovery-gate",
+      "name": "ProductionTemplate B05 transform cannot persist an invalid negative balance",
+      "before": "fail",
+      "after": "pass"
+    }
+  ],
+  "note": "All failures retained. The refund negative control changes to FAIL because the debit is corrected."
+}

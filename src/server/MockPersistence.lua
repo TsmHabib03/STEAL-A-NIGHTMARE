@@ -1,53 +1,28 @@
 --!strict
--- In-memory adapter for Studio and deterministic local tests. Never durable.
-local MockPersistence = {}
-local records: {[number]: any} = {}
-local failures = {Load = 0, Save = 0, Release = 0}
-
-local function copy(value: any): any
+-- Volatile mock using the same adapter callbacks. Nothing here is durable.
+local DataStoreAdapter = require(script.Parent.DataStoreAdapter)
+local function clone(value: any): any
 	if type(value) ~= "table" then return value end
 	local result = {}
-	for key, item in pairs(value) do result[copy(key)] = copy(item) end
+	for key, item in pairs(value) do result[key] = clone(item) end
 	return result
 end
-
-function MockPersistence.Acquire(_self: any, userId: number, token: string, generation: number, leaseSeconds: number): (string, any?)
-	if failures.Load > 0 then failures.Load -= 1; return "Unavailable", "Injected load failure" end
-	local record = records[userId]
-	local now = os.time()
-	if record and record.Writer and record.Writer.LeaseExpiresAt == 0 and record.Writer.Token ~= token then record.Writer = nil end
-	if record and record.Writer and record.Writer.Token ~= token and (record.Writer.LeaseExpiresAt or 0) > now then return "Conflict", nil end
-	if record and record.Writer and record.Writer.Token == token and record.Writer.Generation == generation then return "Committed", copy(record) end
-	if not record then
-		record = {SchemaVersion = 1, Revision = 0, Coins = 100, StarterEggAvailable = true, StarterHatched = false, Creatures = {}, Placements = {}, Receipts = {}}
-	end
-	record = copy(record)
-	record.Writer = {Token = token, Generation = generation, LeaseExpiresAt = now + leaseSeconds}
-	record.Revision = record.Revision or 0
-	records[userId] = copy(record)
-	return "Committed", record
+local records: any = {}
+local store: any = {}
+function store:UpdateAsync(key: string, callback: (any, any) -> ...any): any
+	local old = records[key]
+	local info = if old then {
+		GetUserIds = function() return clone(old.Users) end,
+		GetMetadata = function() return clone(old.Metadata) end,
+	} else nil
+	local value, users, metadata = callback(old and clone(old.Value), info)
+	if value == nil then return nil end
+	records[key] = {Value = clone(value), Users = clone(users), Metadata = clone(metadata)}
+	return clone(value)
 end
-
-function MockPersistence.Update(_self: any, userId: number, token: string, generation: number, expectedRevision: number, nextRecord: any): (string, any?)
-	local record = records[userId]
-	if not record or not record.Writer or record.Writer.Token ~= token or record.Writer.Generation ~= generation then return "Conflict", nil end
-	if record.Revision ~= expectedRevision then return "Conflict", nil end
-	if failures.Save > 0 then failures.Save -= 1; return "Unavailable", "Injected save failure" end
-	local saved = copy(nextRecord)
-	saved.Revision = expectedRevision + 1
-	saved.Writer = copy(record.Writer)
-	saved.Writer.LeaseExpiresAt = os.time() + 120
-	records[userId] = copy(saved)
-	return "Committed", saved
+local adapter = DataStoreAdapter.new("VOLATILE_ONLY", "User_", 120, {Store = store})
+function adapter:record(userId: number): any
+	local entry = records["User_" .. tostring(userId)]
+	return entry and clone(entry.Value)
 end
-
-function MockPersistence.Release(_self: any, userId: number, token: string, generation: number): string
-	local record = records[userId]
-	if not record or not record.Writer or record.Writer.Token ~= token or record.Writer.Generation ~= generation then return "Conflict" end
-	if failures.Release > 0 then failures.Release -= 1; return "Unavailable" end
-	record.Writer.LeaseExpiresAt = 0
-	records[userId] = copy(record)
-	return "Committed"
-end
-
-return MockPersistence
+return adapter

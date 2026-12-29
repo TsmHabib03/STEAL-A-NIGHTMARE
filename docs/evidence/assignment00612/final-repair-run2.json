@@ -1,0 +1,1525 @@
+{
+  "failed": 0,
+  "timeouts": 0,
+  "passed": 8,
+  "filter": "",
+  "status": "Complete",
+  "group": "Repair",
+  "run": 8,
+  "cases": [
+    {
+      "notes": {
+        "1": "live=90 stored=90 revision=1",
+        "2": "live=90 stored=90 revision=1"
+      },
+      "name": "D01 pending receipt reconciles and replays exactly once",
+      "diagnostics": {
+        "1": {
+          "playerId": -610001,
+          "template": "ProductionTemplate",
+          "live": {
+            "Placements": [],
+            "Revision": 1,
+            "Receipts": {
+              "REPAIR_PURCHASE": {
+                "Fingerprint": "Purchase:NM001:10:v1",
+                "Revision": 1,
+                "Result": "reward"
+              }
+            },
+            "StarterHatched": false,
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "SchemaVersion": 1,
+            "Coins": 90
+          },
+          "adapter": {
+            "nextStep": 1,
+            "calls": {
+              "1": {
+                "userId": -610001,
+                "kind": "Acquire"
+              },
+              "4": {
+                "userId": -610001,
+                "kind": "Acquire"
+              },
+              "3": {
+                "userId": -610001,
+                "kind": "Acquire"
+              },
+              "2": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "REPAIR_PURCHASE": {
+                      "Fingerprint": "Purchase:NM001:10:v1",
+                      "Revision": 1,
+                      "Result": "reward"
+                    }
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "unknown",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -610001,
+                "coins": 90
+              }
+            },
+            "leases": {
+              "-610001": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "REPAIR_PURCHASE": {
+                      "Fingerprint": "Purchase:NM001:10:v1",
+                      "Revision": 1,
+                      "Result": "reward"
+                    }
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "unknown",
+                "released": true,
+                "epoch": 1,
+                "userId": -610001,
+                "completed": true,
+                "outcome": "UnknownCommittedUnreadable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 90,
+            "IncomeLedger": {
+              "Applied": 0,
+              "Total": 0,
+              "Token": "",
+              "Amount": 0,
+              "Sequence": 0,
+              "Generation": 0
+            },
+            "StarterEggAvailable": true,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0838",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Placements": [],
+            "Receipts": {
+              "REPAIR_PURCHASE": {
+                "Fingerprint": "Purchase:NM001:10:v1",
+                "Revision": 1,
+                "Result": "reward"
+              }
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "Repair"
+    },
+    {
+      "notes": [],
+      "name": "D02 same revision payload disagreement stays pending",
+      "diagnostics": {
+        "1": {
+          "playerId": -610002,
+          "template": "ProductionTemplate",
+          "live": {
+            "Placements": [],
+            "Revision": 0,
+            "Receipts": [],
+            "StarterHatched": false,
+            "StarterEggAvailable": true,
+            "Creatures": [],
+            "SchemaVersion": 1,
+            "Coins": 100
+          },
+          "adapter": {
+            "nextStep": 1,
+            "calls": {
+              "1": {
+                "userId": -610002,
+                "kind": "Acquire"
+              },
+              "4": {
+                "userId": -610002,
+                "kind": "Acquire"
+              },
+              "3": {
+                "userId": -610002,
+                "kind": "Acquire"
+              },
+              "2": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "unknown",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -610002,
+                "coins": 90
+              }
+            },
+            "leases": {
+              "-610002": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "unknown",
+                "released": true,
+                "epoch": 1,
+                "userId": -610002,
+                "completed": true,
+                "outcome": "UnknownUnresolved",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Coins": 101,
+            "SchemaVersion": 1,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0839",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Placements": [],
+            "StarterEggAvailable": true
+          }
+        }
+      },
+      "status": "pass",
+      "group": "Repair"
+    },
+    {
+      "notes": {
+        "1": "live=90 stored=90 revision=1"
+      },
+      "name": "D03 prior receipt is immutable",
+      "diagnostics": {
+        "1": {
+          "playerId": -610003,
+          "template": "ProductionTemplate",
+          "live": {
+            "Placements": [],
+            "Revision": 1,
+            "Receipts": {
+              "REPAIR_PURCHASE": {
+                "Fingerprint": "Purchase:NM001:10:v1",
+                "Revision": 1,
+                "Result": "reward"
+              }
+            },
+            "StarterHatched": false,
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "SchemaVersion": 1,
+            "Coins": 90
+          },
+          "adapter": {
+            "nextStep": 1,
+            "calls": {
+              "1": {
+                "userId": -610003,
+                "kind": "Acquire"
+              },
+              "2": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "REPAIR_PURCHASE": {
+                      "Fingerprint": "Purchase:NM001:10:v1",
+                      "Revision": 1,
+                      "Result": "reward"
+                    }
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "purchase",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -610003,
+                "coins": 90
+              }
+            },
+            "leases": {
+              "-610003": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "REPAIR_PURCHASE": {
+                      "Fingerprint": "Purchase:NM001:10:v1",
+                      "Revision": 1,
+                      "Result": "reward"
+                    }
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "purchase",
+                "released": true,
+                "epoch": 1,
+                "userId": -610003,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 90,
+            "Placements": [],
+            "Receipts": {
+              "REPAIR_PURCHASE": {
+                "Fingerprint": "Purchase:NM001:10:v1",
+                "Revision": 1,
+                "Result": "reward"
+              }
+            },
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0840",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "IncomeLedger": {
+              "Applied": 0,
+              "Total": 0,
+              "Token": "",
+              "Amount": 0,
+              "Sequence": 0,
+              "Generation": 0
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "Repair"
+    },
+    {
+      "notes": {
+        "1": "live=100 stored=100 revision=64"
+      },
+      "name": "D04 receipt capacity preserves all prior outcomes",
+      "diagnostics": {
+        "1": {
+          "playerId": -610004,
+          "template": "ProductionTemplate",
+          "live": {
+            "Placements": [],
+            "Revision": 64,
+            "Receipts": {
+              "OP57": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 57,
+                "Result": 57
+              },
+              "OP30": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 30,
+                "Result": 30
+              },
+              "OP1": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 1,
+                "Result": 1
+              },
+              "OP64": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 64,
+                "Result": 64
+              },
+              "OP62": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 62,
+                "Result": 62
+              },
+              "OP53": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 53,
+                "Result": 53
+              },
+              "OP49": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 49,
+                "Result": 49
+              },
+              "OP22": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 22,
+                "Result": 22
+              },
+              "OP4": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 4,
+                "Result": 4
+              },
+              "OP29": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 29,
+                "Result": 29
+              },
+              "OP60": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 60,
+                "Result": 60
+              },
+              "OP16": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 16,
+                "Result": 16
+              },
+              "OP26": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 26,
+                "Result": 26
+              },
+              "OP52": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 52,
+                "Result": 52
+              },
+              "OP48": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 48,
+                "Result": 48
+              },
+              "OP8": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 8,
+                "Result": 8
+              },
+              "OP43": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 43,
+                "Result": 43
+              },
+              "OP56": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 56,
+                "Result": 56
+              },
+              "OP40": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 40,
+                "Result": 40
+              },
+              "OP50": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 50,
+                "Result": 50
+              },
+              "OP33": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 33,
+                "Result": 33
+              },
+              "OP18": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 18,
+                "Result": 18
+              },
+              "OP45": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 45,
+                "Result": 45
+              },
+              "OP24": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 24,
+                "Result": 24
+              },
+              "OP21": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 21,
+                "Result": 21
+              },
+              "OP36": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 36,
+                "Result": 36
+              },
+              "OP20": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 20,
+                "Result": 20
+              },
+              "OP32": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 32,
+                "Result": 32
+              },
+              "OP7": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 7,
+                "Result": 7
+              },
+              "OP23": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 23,
+                "Result": 23
+              },
+              "OP31": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 31,
+                "Result": 31
+              },
+              "OP61": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 61,
+                "Result": 61
+              },
+              "OP15": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 15,
+                "Result": 15
+              },
+              "OP11": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 11,
+                "Result": 11
+              },
+              "OP39": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 39,
+                "Result": 39
+              },
+              "OP54": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 54,
+                "Result": 54
+              },
+              "OP37": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 37,
+                "Result": 37
+              },
+              "OP59": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 59,
+                "Result": 59
+              },
+              "OP13": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 13,
+                "Result": 13
+              },
+              "OP38": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 38,
+                "Result": 38
+              },
+              "OP44": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 44,
+                "Result": 44
+              },
+              "OP27": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 27,
+                "Result": 27
+              },
+              "OP17": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 17,
+                "Result": 17
+              },
+              "OP14": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 14,
+                "Result": 14
+              },
+              "OP3": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 3,
+                "Result": 3
+              },
+              "OP41": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 41,
+                "Result": 41
+              },
+              "OP55": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 55,
+                "Result": 55
+              },
+              "OP6": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 6,
+                "Result": 6
+              },
+              "OP19": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 19,
+                "Result": 19
+              },
+              "OP63": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 63,
+                "Result": 63
+              },
+              "OP35": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 35,
+                "Result": 35
+              },
+              "OP42": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 42,
+                "Result": 42
+              },
+              "OP5": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 5,
+                "Result": 5
+              },
+              "OP2": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 2,
+                "Result": 2
+              },
+              "OP9": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 9,
+                "Result": 9
+              },
+              "OP58": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 58,
+                "Result": 58
+              },
+              "OP10": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 10,
+                "Result": 10
+              },
+              "OP46": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 46,
+                "Result": 46
+              },
+              "OP51": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 51,
+                "Result": 51
+              },
+              "OP25": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 25,
+                "Result": 25
+              },
+              "OP28": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 28,
+                "Result": 28
+              },
+              "OP47": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 47,
+                "Result": 47
+              },
+              "OP12": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 12,
+                "Result": 12
+              },
+              "OP34": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 34,
+                "Result": 34
+              }
+            },
+            "StarterHatched": false,
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "SchemaVersion": 1,
+            "Coins": 100
+          },
+          "adapter": {
+            "nextStep": 64,
+            "calls": "[Complex Table]",
+            "leases": {
+              "-610004": true
+            },
+            "steps": "[Complex Table]",
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "stored": {
+            "IncomeLedger": {
+              "Applied": 0,
+              "Total": 0,
+              "Token": "",
+              "Amount": 0,
+              "Sequence": 0,
+              "Generation": 0
+            },
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 100,
+            "Receipts": {
+              "OP57": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 57,
+                "Result": 57
+              },
+              "OP30": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 30,
+                "Result": 30
+              },
+              "OP1": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 1,
+                "Result": 1
+              },
+              "OP64": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 64,
+                "Result": 64
+              },
+              "OP62": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 62,
+                "Result": 62
+              },
+              "OP53": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 53,
+                "Result": 53
+              },
+              "OP49": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 49,
+                "Result": 49
+              },
+              "OP22": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 22,
+                "Result": 22
+              },
+              "OP4": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 4,
+                "Result": 4
+              },
+              "OP29": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 29,
+                "Result": 29
+              },
+              "OP60": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 60,
+                "Result": 60
+              },
+              "OP16": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 16,
+                "Result": 16
+              },
+              "OP26": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 26,
+                "Result": 26
+              },
+              "OP52": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 52,
+                "Result": 52
+              },
+              "OP48": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 48,
+                "Result": 48
+              },
+              "OP8": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 8,
+                "Result": 8
+              },
+              "OP43": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 43,
+                "Result": 43
+              },
+              "OP56": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 56,
+                "Result": 56
+              },
+              "OP40": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 40,
+                "Result": 40
+              },
+              "OP50": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 50,
+                "Result": 50
+              },
+              "OP33": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 33,
+                "Result": 33
+              },
+              "OP18": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 18,
+                "Result": 18
+              },
+              "OP45": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 45,
+                "Result": 45
+              },
+              "OP24": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 24,
+                "Result": 24
+              },
+              "OP21": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 21,
+                "Result": 21
+              },
+              "OP36": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 36,
+                "Result": 36
+              },
+              "OP20": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 20,
+                "Result": 20
+              },
+              "OP32": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 32,
+                "Result": 32
+              },
+              "OP7": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 7,
+                "Result": 7
+              },
+              "OP23": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 23,
+                "Result": 23
+              },
+              "OP31": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 31,
+                "Result": 31
+              },
+              "OP61": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 61,
+                "Result": 61
+              },
+              "OP15": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 15,
+                "Result": 15
+              },
+              "OP11": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 11,
+                "Result": 11
+              },
+              "OP39": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 39,
+                "Result": 39
+              },
+              "OP54": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 54,
+                "Result": 54
+              },
+              "OP37": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 37,
+                "Result": 37
+              },
+              "OP59": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 59,
+                "Result": 59
+              },
+              "OP13": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 13,
+                "Result": 13
+              },
+              "OP38": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 38,
+                "Result": 38
+              },
+              "OP44": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 44,
+                "Result": 44
+              },
+              "OP27": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 27,
+                "Result": 27
+              },
+              "OP17": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 17,
+                "Result": 17
+              },
+              "OP14": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 14,
+                "Result": 14
+              },
+              "OP3": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 3,
+                "Result": 3
+              },
+              "OP41": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 41,
+                "Result": 41
+              },
+              "OP55": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 55,
+                "Result": 55
+              },
+              "OP6": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 6,
+                "Result": 6
+              },
+              "OP19": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 19,
+                "Result": 19
+              },
+              "OP63": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 63,
+                "Result": 63
+              },
+              "OP35": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 35,
+                "Result": 35
+              },
+              "OP42": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 42,
+                "Result": 42
+              },
+              "OP5": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 5,
+                "Result": 5
+              },
+              "OP2": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 2,
+                "Result": 2
+              },
+              "OP9": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 9,
+                "Result": 9
+              },
+              "OP58": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 58,
+                "Result": 58
+              },
+              "OP10": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 10,
+                "Result": 10
+              },
+              "OP46": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 46,
+                "Result": 46
+              },
+              "OP51": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 51,
+                "Result": 51
+              },
+              "OP25": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 25,
+                "Result": 25
+              },
+              "OP28": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 28,
+                "Result": 28
+              },
+              "OP47": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 47,
+                "Result": 47
+              },
+              "OP12": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 12,
+                "Result": 12
+              },
+              "OP34": {
+                "Fingerprint": "Noop:v1",
+                "Revision": 34,
+                "Result": 34
+              }
+            },
+            "StarterEggAvailable": true,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0841",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Revision": 64,
+            "Placements": []
+          }
+        }
+      },
+      "status": "pass",
+      "group": "Repair"
+    },
+    {
+      "notes": [],
+      "name": "D05 invalid stored revision rejects Load",
+      "diagnostics": {
+        "1": {
+          "playerId": -630001,
+          "subject": "Game",
+          "stored": {
+            "Revision": -1,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Coins": 100,
+            "SchemaVersion": 1,
+            "Writer": {
+              "LeaseExpiresAt": 0,
+              "Token": "lease0842",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Placements": [],
+            "StarterEggAvailable": true
+          },
+          "adapter": {
+            "nextStep": 0,
+            "calls": {
+              "1": {
+                "userId": -630001,
+                "kind": "Acquire"
+              },
+              "4": {
+                "userId": -630001,
+                "kind": "Release"
+              },
+              "3": {
+                "userId": -630001,
+                "kind": "Acquire"
+              },
+              "2": {
+                "userId": -630001,
+                "kind": "Release"
+              }
+            },
+            "leases": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "closed": true
+            },
+            "2": {
+              "closed": true
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "Repair"
+    },
+    {
+      "notes": [],
+      "name": "D06 Release exception permits explicit Close retry",
+      "diagnostics": {
+        "1": {
+          "playerId": -610005,
+          "adapter": {
+            "nextStep": 0,
+            "calls": {
+              "1": {
+                "userId": -610005,
+                "kind": "Acquire"
+              },
+              "3": {
+                "userId": -610005,
+                "kind": "Release"
+              },
+              "2": {
+                "kind": "Release",
+                "userId": -610005,
+                "label": "release"
+              }
+            },
+            "leases": [],
+            "steps": {
+              "1": {
+                "raised": true,
+                "label": "release",
+                "released": true,
+                "epoch": 1,
+                "userId": -610005,
+                "completed": true,
+                "outcome": "ThrowAfterCommit",
+                "kind": "Release",
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "template": "ProductionTemplate",
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 100,
+            "Placements": [],
+            "Writer": {
+              "LeaseExpiresAt": 0,
+              "Token": "lease0843",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "Creatures": [],
+            "Receipts": []
+          }
+        }
+      },
+      "status": "pass",
+      "group": "Repair"
+    },
+    {
+      "notes": [],
+      "name": "D07 unresolved outcome does not block another player",
+      "diagnostics": {
+        "1": {
+          "playerId": -610006,
+          "template": "ProductionTemplate",
+          "live": {
+            "Placements": [],
+            "Revision": 1,
+            "Receipts": {
+              "REPAIR_PURCHASE": {
+                "Fingerprint": "Purchase:NM001:10:v1",
+                "Revision": 1
+              }
+            },
+            "StarterHatched": false,
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "SchemaVersion": 1,
+            "Coins": 90
+          },
+          "adapter": {
+            "nextStep": 2,
+            "calls": {
+              "1": {
+                "userId": -610006,
+                "kind": "Acquire"
+              },
+              "3": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "REPAIR_PURCHASE": {
+                      "Fingerprint": "Purchase:NM001:10:v1",
+                      "Revision": 1
+                    }
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "unknown",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -610006,
+                "coins": 90
+              },
+              "2": {
+                "userId": -710006,
+                "kind": "Acquire"
+              },
+              "5": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 97
+                },
+                "label": "second",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -710006,
+                "coins": 97
+              },
+              "4": {
+                "userId": -610006,
+                "kind": "Acquire"
+              },
+              "6": {
+                "userId": -610006,
+                "kind": "Acquire"
+              }
+            },
+            "leases": {
+              "-710006": true,
+              "-610006": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "REPAIR_PURCHASE": {
+                      "Fingerprint": "Purchase:NM001:10:v1",
+                      "Revision": 1
+                    }
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "unknown",
+                "released": true,
+                "epoch": 1,
+                "userId": -610006,
+                "completed": true,
+                "outcome": "UnknownCommittedUnreadable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "2": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 97
+                },
+                "label": "second",
+                "released": true,
+                "epoch": 1,
+                "userId": -710006,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 90,
+            "IncomeLedger": {
+              "Applied": 0,
+              "Total": 0,
+              "Token": "",
+              "Amount": 0,
+              "Sequence": 0,
+              "Generation": 0
+            },
+            "StarterEggAvailable": true,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0844",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Placements": [],
+            "Receipts": {
+              "REPAIR_PURCHASE": {
+                "Fingerprint": "Purchase:NM001:10:v1",
+                "Revision": 1
+              }
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "Repair"
+    },
+    {
+      "notes": [],
+      "name": "D08 fresh service restores receipt and journal without replay",
+      "diagnostics": {
+        "1": {
+          "playerId": -630002,
+          "subject": "Game",
+          "stored": {
+            "IncomeLedger": {
+              "Applied": 0,
+              "Total": 13,
+              "Token": "lease0845",
+              "Amount": 13,
+              "Sequence": 1,
+              "Generation": 1
+            },
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 90,
+            "Revision": 1,
+            "Creatures": [],
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0846",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "Receipts": {
+              "REPAIR_PURCHASE": {
+                "Fingerprint": "Purchase:NM001:10:v1",
+                "Revision": 1,
+                "Result": "reward"
+              }
+            },
+            "Placements": []
+          },
+          "adapter": {
+            "nextStep": 1,
+            "calls": {
+              "1": {
+                "userId": -630002,
+                "kind": "Acquire"
+              },
+              "4": {
+                "userId": -630002,
+                "kind": "Acquire"
+              },
+              "3": {
+                "sequence": 1,
+                "kind": "CreditIncome",
+                "userId": -630002,
+                "amount": 13
+              },
+              "2": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "REPAIR_PURCHASE": {
+                      "Fingerprint": "Purchase:NM001:10:v1",
+                      "Revision": 1,
+                      "Result": "reward"
+                    }
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "purchase",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630002,
+                "coins": 90
+              }
+            },
+            "leases": {
+              "-630002": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "REPAIR_PURCHASE": {
+                      "Fingerprint": "Purchase:NM001:10:v1",
+                      "Revision": 1,
+                      "Result": "reward"
+                    }
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "purchase",
+                "released": true,
+                "epoch": 1,
+                "userId": -630002,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "Placements": [],
+              "Revision": 1,
+              "Receipts": {
+                "REPAIR_PURCHASE": {
+                  "Fingerprint": "Purchase:NM001:10:v1",
+                  "Revision": 1,
+                  "Result": "reward"
+                }
+              },
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 103
+            },
+            "2": {
+              "Placements": [],
+              "Revision": 1,
+              "Receipts": {
+                "REPAIR_PURCHASE": {
+                  "Fingerprint": "Purchase:NM001:10:v1",
+                  "Revision": 1,
+                  "Result": "reward"
+                }
+              },
+              "StarterHatched": false,
+              "StarterEggAvailable": true,
+              "Creatures": [],
+              "SchemaVersion": 1,
+              "Coins": 103
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "Repair"
+    }
+  ],
+  "rawSha256": "00EADD971AA85097C175892EECDA91FA48037DC92D7C11FE08FD59B980992E95"
+}

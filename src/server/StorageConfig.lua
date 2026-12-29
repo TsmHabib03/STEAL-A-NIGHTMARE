@@ -7,6 +7,8 @@ return table.freeze({
 	LeaseSeconds = 120,
 	SaveDebounceSeconds = 10,
 	CheckpointSeconds = 60,
+	QueueTimeoutSeconds = 1,
+	ShutdownSeconds = 25,
 	RetryLimit = 4,
 	RetryBaseSeconds = 0.25,
 })

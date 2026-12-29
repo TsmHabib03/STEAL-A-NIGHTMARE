@@ -1,0 +1,47 @@
+{
+  "failed": 0,
+  "timeouts": 0,
+  "passed": 5,
+  "filter": "",
+  "status": "Complete",
+  "group": "Lifecycle",
+  "run": 5,
+  "cases": [
+    {
+      "notes": [],
+      "name": "E01 lifecycle shutdown drains whole earned coins",
+      "diagnostics": [],
+      "status": "pass",
+      "group": "Lifecycle"
+    },
+    {
+      "notes": [],
+      "name": "E02 unavailable income keeps shutdown incomplete",
+      "diagnostics": [],
+      "status": "pass",
+      "group": "Lifecycle"
+    },
+    {
+      "notes": [],
+      "name": "E03 shutdown retry reconciles one retained batch",
+      "diagnostics": [],
+      "status": "pass",
+      "group": "Lifecycle"
+    },
+    {
+      "notes": [],
+      "name": "E04 departed profile frees scheduler capacity",
+      "diagnostics": [],
+      "status": "pass",
+      "group": "Lifecycle"
+    },
+    {
+      "notes": [],
+      "name": "E05 failed departure stays retained for retry",
+      "diagnostics": [],
+      "status": "pass",
+      "group": "Lifecycle"
+    }
+  ],
+  "rawSha256": "CD4D6FE41BA8D1408C5E5F85BC352061E09FF9DBB8BB9995E3653092A92999AB"
+}

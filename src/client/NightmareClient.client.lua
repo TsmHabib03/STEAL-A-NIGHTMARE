@@ -8,6 +8,12 @@ local stateChanged = remotes:WaitForChild("StateChanged") :: RemoteEvent
 
 local selectedCreatureId: string? = nil
 local currentState: any = nil
+local pendingHatchId: string? = nil
+local function coinText(state: any): string
+	local pending = state.PendingCoins or 0
+	return string.format("Dream Coins · %d  (+%d/s)%s", state.Coins or 0, state.Rate or 0,
+		if pending > 0 then string.format(" · %d saving", pending) else "")
+end
 local busy = false
 
 local gui = Instance.new("ScreenGui")
@@ -176,7 +182,7 @@ local function invoke(payload: any)
 	if currentState then
 		task.defer(function()
 			if currentState then
-				coinsLabel.Text = string.format("Dream Coins · %d  (+%d/s)", currentState.Coins or 0, currentState.Rate or 0)
+				coinsLabel.Text = coinText(currentState)
 				plotLabel.Text = currentState.Plot and ("Your home · " .. currentState.Plot:gsub("_", " ")) or "Waiting for a plot"
 				hatchRow.Visible = currentState.StarterEggAvailable == true
 			end
@@ -187,7 +193,7 @@ end
 local function render(state: any, message: string?)
 	if type(state) ~= "table" then return end
 	currentState = state
-	coinsLabel.Text = state.Ready and string.format("Dream Coins · %d  (+%d/s)", state.Coins or 0, state.Rate or 0) or "Dream Coins · loading"
+	coinsLabel.Text = state.Ready and coinText(state) or "Dream Coins · loading"
 	plotLabel.Text = state.Plot and ("Your home · " .. state.Plot:gsub("_", " ")) or "Finding your plot…"
 	hatchRow.Visible = state.StarterEggAvailable == true
 	if message and message ~= "" then statusLabel.Text = message end
@@ -228,9 +234,13 @@ end
 
 eggButton.Activated:Connect(function()
 	statusLabel.Text = "Warming the egg…"
-	local operationId = game:GetService("HttpService"):GenerateGUID(false)
+	pendingHatchId = pendingHatchId or game:GetService("HttpService"):GenerateGUID(false)
+	local operationId = pendingHatchId
 	local ok, result = pcall(function() return request:InvokeServer({Action = "HatchStarter", OperationId = operationId}) end)
-	if ok and type(result) == "table" then render(result.State, result.Message) else statusLabel.Text = "Hatch request failed. Try again." end
+	if ok and type(result) == "table" then
+		if result.Ok then pendingHatchId = nil end
+		render(result.State, result.Message)
+	else statusLabel.Text = "Hatch outcome pending. Retry to check the same request." end
 end)
 
 actionButton.Activated:Connect(function()

@@ -67,3 +67,11 @@ Use `git log --oneline --decorate` to identify assignment checkpoints. Revert an
 - **Evidence** — use `references/screenshots`, `references/videos` and `references/research` for permitted supporting materials. Reserve `tests` for future checks. The written test plan lives in the roadmap.
 
 Review the proposed exposure, replacement, capacity and disconnect rules before implementation. Design review does not authorize gameplay work.
+
+## Initial Assignment 006.11 persistence audit
+
+The [persistence acceptance closure report](docs/ASSIGNMENT_006_11_PERSISTENCE_ACCEPTANCE_CLOSURE_REPORT.md) retains the initial blocked audit and a final verification addendum. The original audit kept changes local while recovery gates were failing. The following section records the subsequently verified local repair.
+
+## Current local persistence verification
+
+The [repair and verification report](docs/ASSIGNMENT_006_12_PERSISTENCE_REPAIR_REPORT.md) supersedes the local blockers in the initial 006.11 audit. Current root source passed 217/217 case executions twice, separate-process simulated recovery and offline gameplay/animation regression. Mock remains selected. DataStore readiness remains BLOCKED pending an explicitly approved target-universe plan and backend validation. No multiplayer ownership-transfer implementation or Roblox publication is authorized by this checkpoint.

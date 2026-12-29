@@ -1,0 +1,142 @@
+[
+  {
+    "path": "src/client/NightmareClient.client.lua",
+    "sha256": "73A380D8142D12A76130914B4B09DA611889C80CB96C8F467E1945A7489B3676"
+  },
+  {
+    "path": "src/server/CollectionService.lua",
+    "sha256": "C24F1B93F8248B145D672006933D57524C105C0E3DF1F8DA0AEDBF0CB900D4D7"
+  },
+  {
+    "path": "src/server/CreatureAnimationConfig.lua",
+    "sha256": "E4AF68B049AD61783A6C168B67C908F41BE47EB956FA9BEC9C2240C18E9BD03F"
+  },
+  {
+    "path": "src/server/CreatureAnimationService.lua",
+    "sha256": "963CDCBA8B27AAC7712124119E86301E0B92C8085E068FD58302E5E0C4A992D4"
+  },
+  {
+    "path": "src/server/CreatureModel.lua",
+    "sha256": "7F43CB394F40330C0699A064C1B04C19CC9C507B0E13A66E08EAA203BFF32B70"
+  },
+  {
+    "path": "src/server/DataStoreAdapter.lua",
+    "sha256": "98CACE0AD372BB7EEC6859D9D2843369C7ED535086C5B242E05014B4C0F5D7E6"
+  },
+  {
+    "path": "src/server/IncomeJournal.lua",
+    "sha256": "3EE55CC7ACD2964188833BF214E22EA64374B613F7F6F44954D699C5687F4C2D"
+  },
+  {
+    "path": "src/server/IncomeSchedulerService.lua",
+    "sha256": "85F8D8D22AED25A189A87A637ECEFCB99B19A4218F0F9A766032E290E93D74A6"
+  },
+  {
+    "path": "src/server/MockPersistence.lua",
+    "sha256": "587006CAC68A0E936D6AAA0A69600FBF7ABD18410FD948E836EDC99A29B12A5C"
+  },
+  {
+    "path": "src/server/NightmareServer.server.lua",
+    "sha256": "8F7F69D7A38648E876CA1072A2D583E726F4AEFCBF5AF83D9D1BA59D6868DF75"
+  },
+  {
+    "path": "src/server/PersistenceBudget.lua",
+    "sha256": "4FF21526CC2358DDCA83B7309D5D5555C29F264657B2FADFC2C9779407D04424"
+  },
+  {
+    "path": "src/server/PersistenceLifecycleService.lua",
+    "sha256": "BAEEFC9AABE362C7D29E945F4A1BE8D71078D8AFD8E48A2C0385E948CF988429"
+  },
+  {
+    "path": "src/server/PersistencePolicy.lua",
+    "sha256": "25D6B3D32D27FB3DCF7EB143422C5CBBE2A01599F7F24505C798654280ADC449"
+  },
+  {
+    "path": "src/server/ProfileService.lua",
+    "sha256": "07BDDB23E6C92FB519DC3CA69DFD6D63DEA87C730E0B8412A2A77435541E04D9"
+  },
+  {
+    "path": "src/server/ReceiptMigration.lua",
+    "sha256": "7A91F0AD5D707F482AE0C53F762AFAF5F10C56ED17289B997FEEAF006950758E"
+  },
+  {
+    "path": "src/server/StorageConfig.lua",
+    "sha256": "C7CB7A81E16C2D41E788B498BEB14D4851660F17A2B51751315EBC3D717F1A9A"
+  },
+  {
+    "path": "src/shared/CreatureDefinitions.lua",
+    "sha256": "9EE5078DFF088DE20869E94376C1B481CC84BB1356B42E2DA520373EF4B54CF8"
+  },
+  {
+    "path": "src/shared/GameConfig.lua",
+    "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+  },
+  {
+    "path": "tests/persistence-repair/BuildHarness.ps1",
+    "sha256": "0CBE6B93DCE37EFA45D3D37A3975E8FB22E6BD98BB6AF13E1F6CB347D48C3131"
+  },
+  {
+    "path": "tests/persistence-repair/GameplayPersistence.server.lua",
+    "sha256": "5486C078895A37209E8AD40C997B9472D59C96A9AE60C37B487BD26B36DE6468"
+  },
+  {
+    "path": "tests/persistence-repair/Lifecycle_Test.lua",
+    "sha256": "6579DFFEEED498C3D5EAD24BDB6B6B661E93108EEE91C98F77CD3EF3B9F79292"
+  },
+  {
+    "path": "tests/persistence-repair/ObserveAnimation.client.command.lua",
+    "sha256": "F8FD4779D835D86F8069379B24FEF32FDFA2A1DF515DAF2C5BCA9A85C8D1A753"
+  },
+  {
+    "path": "tests/persistence-repair/PrepareEvidence.py",
+    "sha256": "7D9AE48361E70425B4FBDF0B4BDD227ACA6881047537669E6E9C2E5D6168278C"
+  },
+  {
+    "path": "tests/persistence-repair/PrepareRuntime.py",
+    "sha256": "E198A332F08910622A42EADC40F75BBDBDE97C61E0E806D2C9D13E17747C12FF"
+  },
+  {
+    "path": "tests/persistence-repair/ProcessRead.command.lua",
+    "sha256": "E90A69C3EDCCC8B317B7B518673AFDF7BB942A602D67050C70BE49D55B93E4EA"
+  },
+  {
+    "path": "tests/persistence-repair/ProcessWrite.command.lua",
+    "sha256": "86008EF5A82C39886BF28A5E37BD15B8F905323C8FA4091A76369D92D075A8B5"
+  },
+  {
+    "path": "tests/persistence-repair/README.md",
+    "sha256": "BB6404180FE72C54E80CF822D0672A1270BE47EFF07AC16E8B48CE132F57E5D2"
+  },
+  {
+    "path": "tests/persistence-repair/Repair_Test.lua",
+    "sha256": "9B629C906B325548129C099F7A0F0F16F20CD45C82C209725EC870AB8D936047"
+  },
+  {
+    "path": "tests/persistence-repair/test_runtime.py",
+    "sha256": "7F30A5109F615910B1F2B8A71ACFD696AF20F5BA63596AF9CF8823F3A48FDDD3"
+  },
+  {
+    "path": "tests/persistence-repair/VerifyWorkspace.py",
+    "sha256": "37A0D6B3E0CD48AB96B8479403310C5678B8D61B7CEF2CE49C84C6B38EF58D73"
+  },
+  {
+    "path": "tests/persistence-repair/fixtures/ProfileService-ad42c30.lua",
+    "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+  },
+  {
+    "path": "tests/persistence-repair/fixtures/Before00612/DataStoreAdapter.lua",
+    "sha256": "1AE9D978E21BC13928F67DC86951ED753AE5FD69D39A222839BD1988398279A8"
+  },
+  {
+    "path": "tests/persistence-repair/fixtures/Before00612/MockPersistence.lua",
+    "sha256": "1C7C7A8DA69C97673499FB3AC8A497F6D043DB0565AD2850CE376D24932D2E0E"
+  },
+  {
+    "path": "tests/persistence-repair/fixtures/Before00612/ProfileService.lua",
+    "sha256": "522642DAB7DD82488C53E598E97A2221FEF00F2128FB55490F0B78FDE0842D09"
+  },
+  {
+    "path": "tests/persistence-repair/fixtures/Before00612/StorageConfig.lua",
+    "sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+  }
+]

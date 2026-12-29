@@ -1,0 +1,13 @@
+{
+  "writerProcessId": 7564,
+  "readerProcessId": 1720,
+  "readerStarted": "2026-12-29T21:42:52.4802414+08:00",
+  "writerWindow": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment00612\\final-v2\\Harness.rbxl - Roblox Studio",
+  "note": "Saved and closed the writer. New process 1720 loaded the seeded local file after the old disposable baseline process exited. No visual QA process was modified.",
+  "writerExited": true,
+  "readerCommand": "\"C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment00612\\process-reader\\Harness.rbxl\"",
+  "firstReaderStarted": "2026-12-29T21:37:24.1668672+08:00",
+  "readerStudioId": "631fdb61-96d0-4f20-bdc1-bcfd71c01b0a",
+  "readerWindow": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment00612\\process-reader\\Harness.rbxl - Roblox Studio",
+  "profileNormalizedSha256": "0D86FFBAA6F0385F408BBA60EFB5DD2DE9694C7E249C3D091FF2D0C0B4944DC7"
+}

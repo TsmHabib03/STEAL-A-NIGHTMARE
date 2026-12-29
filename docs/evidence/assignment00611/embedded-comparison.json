@@ -1,0 +1,14 @@
+[
+  {
+    "path": "ServerScriptService.NightmareServer.ProfileService",
+    "utf8Sha256": "DE6D61FA3A9AE5FC25FB4C5B6B8C0488960BDEFE3EA477B79DBEBA967E333076",
+    "matchesBaselineRootNormalized": false,
+    "normalizedSha256": "DE6D61FA3A9AE5FC25FB4C5B6B8C0488960BDEFE3EA477B79DBEBA967E333076",
+    "matchesIsolatedProposalNormalized": true,
+    "isolatedSource": "Assignment006-Isolated/src/server/ProfileService.lua"
+  },
+  {
+    "path": "ServerScriptService.NightmareServer.StorageConfig",
+    "utf8Sha256": "8CB893F659724A4C8E3B455070CD1A6820B5E1A2E9419B467C22994FC2CC7C7F"
+  }
+]

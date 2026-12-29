@@ -1,0 +1,22 @@
+{
+  "verdict": "BLOCKED",
+  "commitCreated": false,
+  "pushed": false,
+  "head": "ad42c30cf87aeedf6b677e08f3b099b6162b0834",
+  "branch": "main",
+  "freshSuiteCaptures": 48,
+  "caseExecutions": 1180,
+  "unexpectedRunnerTimeouts": 0,
+  "evidenceValidatorUnitTests": 6,
+  "inspectorUnitTests": 6,
+  "rootBuild": "PASS",
+  "harnessBuild": "PASS",
+  "workspaceVerification": "PASS",
+  "reportLinks": "PASS",
+  "diffCheck": "PASS",
+  "secretScan": "PASS_NO_LEAKS",
+  "liveDataStoreCalls": false,
+  "robloxUploads": false,
+  "robloxPublication": false,
+  "remainingAcceptanceFailures": true
+}

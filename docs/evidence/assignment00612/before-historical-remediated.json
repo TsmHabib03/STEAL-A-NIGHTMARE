@@ -1,0 +1,3541 @@
+{
+  "failed": 1,
+  "timeouts": 0,
+  "passed": 24,
+  "filter": "",
+  "status": "Complete",
+  "group": "RemediatedPersistence",
+  "run": 25,
+  "cases": [
+    {
+      "notes": [],
+      "name": "Readiness0066 P01 new profile",
+      "diagnostics": {
+        "1": {
+          "playerId": -630001,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 100,
+            "Placements": [],
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0184",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "Creatures": [],
+            "Receipts": []
+          },
+          "adapter": {
+            "nextStep": 0,
+            "calls": {
+              "1": {
+                "userId": -630001,
+                "kind": "Acquire"
+              }
+            },
+            "leases": {
+              "-630001": true
+            },
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "Placements": [],
+              "Revision": 0,
+              "Receipts": [],
+              "StarterHatched": false,
+              "StarterEggAvailable": true,
+              "Creatures": [],
+              "SchemaVersion": 1,
+              "Coins": 100
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": [],
+      "name": "Readiness0066 P02 existing profile",
+      "diagnostics": {
+        "1": {
+          "playerId": -630002,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 12,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Coins": 337,
+            "SchemaVersion": 1,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0185",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Placements": [],
+            "StarterEggAvailable": true
+          },
+          "adapter": {
+            "nextStep": 0,
+            "calls": {
+              "1": {
+                "userId": -630002,
+                "kind": "Acquire"
+              },
+              "3": {
+                "userId": -630002,
+                "kind": "Acquire"
+              },
+              "2": {
+                "userId": -630002,
+                "kind": "Release"
+              }
+            },
+            "leases": {
+              "-630002": true
+            },
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "closed": true
+            },
+            "2": {
+              "Placements": [],
+              "Revision": 12,
+              "Receipts": [],
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 337
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": [],
+      "name": "Readiness0066 P03 successful save and reload",
+      "diagnostics": {
+        "1": {
+          "playerId": -630003,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 113,
+            "IncomeLedger": {
+              "Applied": 13,
+              "Total": 13,
+              "Token": "lease0186",
+              "Amount": 13,
+              "Sequence": 1,
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0187",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Placements": [],
+            "Receipts": []
+          },
+          "adapter": {
+            "nextStep": 1,
+            "calls": {
+              "1": {
+                "userId": -630003,
+                "kind": "Acquire"
+              },
+              "3": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "save",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630003,
+                "coins": 113
+              },
+              "2": {
+                "sequence": 1,
+                "kind": "CreditIncome",
+                "userId": -630003,
+                "amount": 13
+              },
+              "5": {
+                "userId": -630003,
+                "kind": "Acquire"
+              },
+              "4": {
+                "userId": -630003,
+                "kind": "Release"
+              }
+            },
+            "leases": {
+              "-630003": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "save",
+                "released": true,
+                "epoch": 1,
+                "userId": -630003,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "closed": true
+            },
+            "2": {
+              "Placements": [],
+              "Revision": 1,
+              "Receipts": [],
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 113
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": {
+        "1": "live=113 stored=100"
+      },
+      "name": "Readiness0066 P04 failed save retains income",
+      "diagnostics": {
+        "1": {
+          "playerId": -630004,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 100,
+            "Placements": [],
+            "StarterEggAvailable": true,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0188",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Receipts": [],
+            "IncomeLedger": {
+              "Applied": 0,
+              "Total": 13,
+              "Token": "lease0188",
+              "Amount": 13,
+              "Sequence": 1,
+              "Generation": 1
+            }
+          },
+          "adapter": {
+            "nextStep": 4,
+            "calls": {
+              "1": {
+                "userId": -630004,
+                "kind": "Acquire"
+              },
+              "3": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "failed1",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630004,
+                "coins": 113
+              },
+              "2": {
+                "sequence": 1,
+                "kind": "CreditIncome",
+                "userId": -630004,
+                "amount": 13
+              },
+              "5": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "failed2",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630004,
+                "coins": 113
+              },
+              "4": {
+                "userId": -630004,
+                "kind": "Acquire"
+              },
+              "7": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "failed3",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630004,
+                "coins": 113
+              },
+              "6": {
+                "userId": -630004,
+                "kind": "Acquire"
+              },
+              "9": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "failed4",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630004,
+                "coins": 113
+              },
+              "8": {
+                "userId": -630004,
+                "kind": "Acquire"
+              },
+              "10": {
+                "userId": -630004,
+                "kind": "Acquire"
+              }
+            },
+            "leases": {
+              "-630004": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "failed1",
+                "released": true,
+                "epoch": 1,
+                "userId": -630004,
+                "completed": true,
+                "outcome": "Unavailable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "4": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "failed4",
+                "released": true,
+                "epoch": 1,
+                "userId": -630004,
+                "completed": true,
+                "outcome": "Unavailable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "3": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "failed3",
+                "released": true,
+                "epoch": 1,
+                "userId": -630004,
+                "completed": true,
+                "outcome": "Unavailable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "2": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "failed2",
+                "released": true,
+                "epoch": 1,
+                "userId": -630004,
+                "completed": true,
+                "outcome": "Unavailable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "Placements": [],
+              "Revision": 0,
+              "Receipts": [],
+              "StarterHatched": false,
+              "StarterEggAvailable": true,
+              "Creatures": [],
+              "SchemaVersion": 1,
+              "Coins": 113
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": [],
+      "name": "Readiness0066 P05 retry after failed save and reload",
+      "diagnostics": {
+        "1": {
+          "playerId": -630005,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 113,
+            "IncomeLedger": {
+              "Applied": 13,
+              "Total": 13,
+              "Token": "lease0189",
+              "Amount": 13,
+              "Sequence": 1,
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0190",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Placements": [],
+            "Receipts": []
+          },
+          "adapter": {
+            "nextStep": 5,
+            "calls": {
+              "1": {
+                "userId": -630005,
+                "kind": "Acquire"
+              },
+              "3": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "failed1",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630005,
+                "coins": 113
+              },
+              "2": {
+                "sequence": 1,
+                "kind": "CreditIncome",
+                "userId": -630005,
+                "amount": 13
+              },
+              "5": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "failed2",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630005,
+                "coins": 113
+              },
+              "4": {
+                "userId": -630005,
+                "kind": "Acquire"
+              },
+              "7": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "failed3",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630005,
+                "coins": 113
+              },
+              "6": {
+                "userId": -630005,
+                "kind": "Acquire"
+              },
+              "9": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "failed4",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630005,
+                "coins": 113
+              },
+              "8": {
+                "userId": -630005,
+                "kind": "Acquire"
+              },
+              "13": {
+                "userId": -630005,
+                "kind": "Acquire"
+              },
+              "12": {
+                "userId": -630005,
+                "kind": "Release"
+              },
+              "11": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "retry",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630005,
+                "coins": 113
+              },
+              "10": {
+                "userId": -630005,
+                "kind": "Acquire"
+              }
+            },
+            "leases": {
+              "-630005": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "failed1",
+                "released": true,
+                "epoch": 1,
+                "userId": -630005,
+                "completed": true,
+                "outcome": "Unavailable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "3": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "failed3",
+                "released": true,
+                "epoch": 1,
+                "userId": -630005,
+                "completed": true,
+                "outcome": "Unavailable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "2": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "failed2",
+                "released": true,
+                "epoch": 1,
+                "userId": -630005,
+                "completed": true,
+                "outcome": "Unavailable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "5": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "retry",
+                "released": true,
+                "epoch": 1,
+                "userId": -630005,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "4": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "failed4",
+                "released": true,
+                "epoch": 1,
+                "userId": -630005,
+                "completed": true,
+                "outcome": "Unavailable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "closed": true
+            },
+            "2": {
+              "Placements": [],
+              "Revision": 1,
+              "Receipts": [],
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 113
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": [],
+      "name": "Readiness0066 P06 player departure saves before reload",
+      "diagnostics": {
+        "1": {
+          "playerId": -630006,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 113,
+            "IncomeLedger": {
+              "Applied": 13,
+              "Total": 13,
+              "Token": "lease0191",
+              "Amount": 13,
+              "Sequence": 1,
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0192",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Placements": [],
+            "Receipts": []
+          },
+          "adapter": {
+            "nextStep": 1,
+            "calls": {
+              "1": {
+                "userId": -630006,
+                "kind": "Acquire"
+              },
+              "3": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "departure",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630006,
+                "coins": 113
+              },
+              "2": {
+                "sequence": 1,
+                "kind": "CreditIncome",
+                "userId": -630006,
+                "amount": 13
+              },
+              "5": {
+                "userId": -630006,
+                "kind": "Acquire"
+              },
+              "4": {
+                "userId": -630006,
+                "kind": "Release"
+              }
+            },
+            "leases": {
+              "-630006": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "departure",
+                "released": true,
+                "epoch": 1,
+                "userId": -630006,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "closed": true
+            },
+            "2": {
+              "Placements": [],
+              "Revision": 1,
+              "Receipts": [],
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 113
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": [],
+      "name": "Readiness0066 P07 departure failure then successful retry",
+      "diagnostics": {
+        "1": {
+          "playerId": -630007,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 115,
+            "IncomeLedger": {
+              "Applied": 15,
+              "Total": 15,
+              "Token": "lease0193",
+              "Amount": 15,
+              "Sequence": 1,
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0194",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Placements": [],
+            "Receipts": []
+          },
+          "adapter": {
+            "nextStep": 5,
+            "calls": {
+              "1": {
+                "userId": -630007,
+                "kind": "Acquire"
+              },
+              "3": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 115
+                },
+                "label": "failed1",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630007,
+                "coins": 115
+              },
+              "2": {
+                "sequence": 1,
+                "kind": "CreditIncome",
+                "userId": -630007,
+                "amount": 15
+              },
+              "5": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 115
+                },
+                "label": "failed2",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630007,
+                "coins": 115
+              },
+              "4": {
+                "userId": -630007,
+                "kind": "Acquire"
+              },
+              "7": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 115
+                },
+                "label": "failed3",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630007,
+                "coins": 115
+              },
+              "6": {
+                "userId": -630007,
+                "kind": "Acquire"
+              },
+              "9": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 115
+                },
+                "label": "failed4",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630007,
+                "coins": 115
+              },
+              "8": {
+                "userId": -630007,
+                "kind": "Acquire"
+              },
+              "13": {
+                "userId": -630007,
+                "kind": "Acquire"
+              },
+              "12": {
+                "userId": -630007,
+                "kind": "Release"
+              },
+              "11": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 115
+                },
+                "label": "retry",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630007,
+                "coins": 115
+              },
+              "10": {
+                "userId": -630007,
+                "kind": "Acquire"
+              }
+            },
+            "leases": {
+              "-630007": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 115
+                },
+                "label": "failed1",
+                "released": true,
+                "epoch": 1,
+                "userId": -630007,
+                "completed": true,
+                "outcome": "Unavailable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "3": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 115
+                },
+                "label": "failed3",
+                "released": true,
+                "epoch": 1,
+                "userId": -630007,
+                "completed": true,
+                "outcome": "Unavailable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "2": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 115
+                },
+                "label": "failed2",
+                "released": true,
+                "epoch": 1,
+                "userId": -630007,
+                "completed": true,
+                "outcome": "Unavailable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "5": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 115
+                },
+                "label": "retry",
+                "released": true,
+                "epoch": 1,
+                "userId": -630007,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "4": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 115
+                },
+                "label": "failed4",
+                "released": true,
+                "epoch": 1,
+                "userId": -630007,
+                "completed": true,
+                "outcome": "Unavailable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "closed": true
+            },
+            "2": {
+              "Placements": [],
+              "Revision": 1,
+              "Receipts": [],
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 115
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": [],
+      "name": "Readiness0066 P08 shutdown saves loaded profiles",
+      "diagnostics": {
+        "1": {
+          "playerId": -630008,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 107,
+            "IncomeLedger": {
+              "Applied": 7,
+              "Total": 7,
+              "Token": "lease0195",
+              "Amount": 7,
+              "Sequence": 1,
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0196",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Placements": [],
+            "Receipts": []
+          },
+          "adapter": {
+            "nextStep": 2,
+            "calls": {
+              "1": {
+                "userId": -630008,
+                "kind": "Acquire"
+              },
+              "3": {
+                "sequence": 1,
+                "kind": "CreditIncome",
+                "userId": -630008,
+                "amount": 7
+              },
+              "2": {
+                "userId": -730008,
+                "kind": "Acquire"
+              },
+              "5": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 111
+                },
+                "label": "shutdown1",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -730008,
+                "coins": 111
+              },
+              "4": {
+                "sequence": 1,
+                "kind": "CreditIncome",
+                "userId": -730008,
+                "amount": 11
+              },
+              "7": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 107
+                },
+                "label": "shutdown2",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630008,
+                "coins": 107
+              },
+              "6": {
+                "userId": -730008,
+                "kind": "Release"
+              },
+              "9": {
+                "userId": -630008,
+                "kind": "Acquire"
+              },
+              "8": {
+                "userId": -630008,
+                "kind": "Release"
+              },
+              "10": {
+                "userId": -730008,
+                "kind": "Acquire"
+              }
+            },
+            "leases": {
+              "-630008": true,
+              "-730008": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 111
+                },
+                "label": "shutdown1",
+                "released": true,
+                "epoch": 1,
+                "userId": -730008,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "2": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 107
+                },
+                "label": "shutdown2",
+                "released": true,
+                "epoch": 1,
+                "userId": -630008,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "closed": true
+            },
+            "2": {
+              "Placements": [],
+              "Revision": 1,
+              "Receipts": [],
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 107
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": [],
+      "name": "Readiness0066 P09 shutdown rejects later Load",
+      "diagnostics": {
+        "1": {
+          "playerId": -630009,
+          "adapter": {
+            "nextStep": 0,
+            "calls": [],
+            "leases": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Readiness0066",
+          "liveSessions": {
+            "1": {
+              "closed": true
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "message": "ServerStorage.UnitTest.Cases.RemediatedPersistence_Test:6: PendingLoads\nServerStorage.UnitTest.Cases.RemediatedPersistence_Test:6\nServerStorage.UnitTest.Cases.RemediatedPersistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Readiness0066 P10 shutdown fences pending Load",
+      "diagnostics": {
+        "1": {
+          "playerId": -630010,
+          "adapter": {
+            "nextStep": 0,
+            "calls": {
+              "1": {
+                "kind": "Acquire",
+                "userId": -630010,
+                "label": "load"
+              }
+            },
+            "leases": [],
+            "steps": {
+              "1": {
+                "completed": false,
+                "entered": true,
+                "outcome": "Committed",
+                "label": "load",
+                "released": false,
+                "epoch": 1,
+                "userId": -630010,
+                "kind": "Acquire"
+              }
+            },
+            "epoch": 1,
+            "active": 1,
+            "closed": false
+          },
+          "subject": "Readiness0066",
+          "liveSessions": {
+            "1": {
+              "closed": true
+            }
+          }
+        }
+      },
+      "group": "RemediatedPersistence",
+      "status": "fail"
+    },
+    {
+      "notes": [],
+      "name": "Readiness0066 P11 departure during held transaction",
+      "diagnostics": {
+        "1": {
+          "playerId": -630011,
+          "subject": "Readiness0066",
+          "stored": {
+            "IncomeLedger": {
+              "Applied": 7,
+              "Total": 7,
+              "Token": "lease0197",
+              "Amount": 7,
+              "Sequence": 1,
+              "Generation": 1
+            },
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 97,
+            "Placements": [],
+            "Revision": 2,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0198",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "Creatures": [],
+            "Receipts": []
+          },
+          "adapter": {
+            "nextStep": 2,
+            "calls": {
+              "1": {
+                "userId": -630011,
+                "kind": "Acquire"
+              },
+              "3": {
+                "sequence": 1,
+                "kind": "CreditIncome",
+                "userId": -630011,
+                "amount": 7
+              },
+              "2": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "transaction",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630011,
+                "coins": 90
+              },
+              "5": {
+                "userId": -630011,
+                "kind": "Release"
+              },
+              "4": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 1,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 97
+                },
+                "label": "departure",
+                "expectedRevision": 1,
+                "kind": "Update",
+                "userId": -630011,
+                "coins": 97
+              },
+              "6": {
+                "userId": -630011,
+                "kind": "Acquire"
+              }
+            },
+            "leases": {
+              "-630011": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "transaction",
+                "released": true,
+                "epoch": 1,
+                "userId": -630011,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "2": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 1,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 97
+                },
+                "label": "departure",
+                "released": true,
+                "epoch": 1,
+                "userId": -630011,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 1,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "closed": true
+            },
+            "2": {
+              "Placements": [],
+              "Revision": 2,
+              "Receipts": [],
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 97
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": [],
+      "name": "Readiness0066 P12 interrupted committed transaction reloads",
+      "diagnostics": {
+        "1": {
+          "playerId": -630012,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 90,
+            "IncomeLedger": {
+              "Applied": 0,
+              "Total": 0,
+              "Token": "",
+              "Amount": 0,
+              "Sequence": 0,
+              "Generation": 0
+            },
+            "StarterEggAvailable": true,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0199",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Placements": [],
+            "Receipts": []
+          },
+          "adapter": {
+            "nextStep": 1,
+            "calls": {
+              "1": {
+                "userId": -630012,
+                "kind": "Acquire"
+              },
+              "4": {
+                "userId": -630012,
+                "kind": "Acquire"
+              },
+              "3": {
+                "userId": -630012,
+                "kind": "Acquire"
+              },
+              "2": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "unknown",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630012,
+                "coins": 90
+              }
+            },
+            "leases": {
+              "-630012": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "unknown",
+                "released": true,
+                "epoch": 1,
+                "userId": -630012,
+                "completed": true,
+                "outcome": "UnknownCommittedUnreadable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "Placements": [],
+              "Revision": 0,
+              "Receipts": [],
+              "StarterHatched": false,
+              "StarterEggAvailable": true,
+              "Creatures": [],
+              "SchemaVersion": 1,
+              "Coins": 100
+            },
+            "2": {
+              "Placements": [],
+              "Revision": 1,
+              "Receipts": [],
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 90
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": [],
+      "name": "Readiness0066 P13 interrupted uncommitted transaction reloads",
+      "diagnostics": {
+        "1": {
+          "playerId": -630013,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Coins": 100,
+            "SchemaVersion": 1,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0200",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Placements": [],
+            "StarterEggAvailable": true
+          },
+          "adapter": {
+            "nextStep": 1,
+            "calls": {
+              "1": {
+                "userId": -630013,
+                "kind": "Acquire"
+              },
+              "4": {
+                "userId": -630013,
+                "kind": "Acquire"
+              },
+              "3": {
+                "userId": -630013,
+                "kind": "Acquire"
+              },
+              "2": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "unknown",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630013,
+                "coins": 90
+              }
+            },
+            "leases": {
+              "-630013": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "unknown",
+                "released": true,
+                "epoch": 1,
+                "userId": -630013,
+                "completed": true,
+                "outcome": "UnknownUnresolved",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "Placements": [],
+              "Revision": 0,
+              "Receipts": [],
+              "StarterHatched": false,
+              "StarterEggAvailable": true,
+              "Creatures": [],
+              "SchemaVersion": 1,
+              "Coins": 100
+            },
+            "2": {
+              "Placements": [],
+              "Revision": 0,
+              "Receipts": [],
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 100
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": [],
+      "name": "Readiness0066 P14 duplicate receipt after reload",
+      "diagnostics": {
+        "1": {
+          "playerId": -630014,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 90,
+            "IncomeLedger": {
+              "Applied": 0,
+              "Total": 0,
+              "Token": "",
+              "Amount": 0,
+              "Sequence": 0,
+              "Generation": 0
+            },
+            "StarterEggAvailable": true,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0201",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Placements": [],
+            "Receipts": {
+              "TEST_ONLY_PURCHASE_1": {
+                "Fingerprint": "Purchase:NM001:10:v1",
+                "Revision": 1,
+                "Result": "reward"
+              }
+            }
+          },
+          "adapter": {
+            "nextStep": 1,
+            "calls": {
+              "1": {
+                "userId": -630014,
+                "kind": "Acquire"
+              },
+              "4": {
+                "userId": -630014,
+                "kind": "Acquire"
+              },
+              "3": {
+                "userId": -630014,
+                "kind": "Release"
+              },
+              "2": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "TEST_ONLY_PURCHASE_1": {
+                      "Fingerprint": "Purchase:NM001:10:v1",
+                      "Revision": 1,
+                      "Result": "reward"
+                    }
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "purchase",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630014,
+                "coins": 90
+              }
+            },
+            "leases": {
+              "-630014": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "TEST_ONLY_PURCHASE_1": {
+                      "Fingerprint": "Purchase:NM001:10:v1",
+                      "Revision": 1,
+                      "Result": "reward"
+                    }
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "purchase",
+                "released": true,
+                "epoch": 1,
+                "userId": -630014,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "2": {
+                "completed": false,
+                "outcome": "Committed",
+                "label": "close-if-dirty",
+                "released": true,
+                "kind": "Update",
+                "epoch": 1,
+                "entered": false
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "closed": true
+            },
+            "2": {
+              "Placements": [],
+              "Revision": 1,
+              "Receipts": {
+                "TEST_ONLY_PURCHASE_1": {
+                  "Fingerprint": "Purchase:NM001:10:v1",
+                  "Revision": 1,
+                  "Result": "reward"
+                }
+              },
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 90
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": [],
+      "name": "Readiness0066 P15 receipt after later revision and reload",
+      "diagnostics": {
+        "1": {
+          "playerId": -630015,
+          "subject": "Readiness0066",
+          "stored": {
+            "IncomeLedger": {
+              "Applied": 6,
+              "Total": 6,
+              "Token": "lease0202",
+              "Amount": 6,
+              "Sequence": 1,
+              "Generation": 1
+            },
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 96,
+            "Placements": [],
+            "Revision": 2,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0203",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "Creatures": [],
+            "Receipts": {
+              "TEST_ONLY_PURCHASE_1": {
+                "Fingerprint": "Purchase:NM001:10:v1",
+                "Revision": 1,
+                "Result": "reward"
+              }
+            }
+          },
+          "adapter": {
+            "nextStep": 2,
+            "calls": {
+              "1": {
+                "userId": -630015,
+                "kind": "Acquire"
+              },
+              "3": {
+                "sequence": 1,
+                "kind": "CreditIncome",
+                "userId": -630015,
+                "amount": 6
+              },
+              "2": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "TEST_ONLY_PURCHASE_1": {
+                      "Fingerprint": "Purchase:NM001:10:v1",
+                      "Revision": 1,
+                      "Result": "reward"
+                    }
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "purchase",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630015,
+                "coins": 90
+              },
+              "5": {
+                "userId": -630015,
+                "kind": "Release"
+              },
+              "4": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 1,
+                  "Receipts": {
+                    "TEST_ONLY_PURCHASE_1": {
+                      "Fingerprint": "Purchase:NM001:10:v1",
+                      "Revision": 1,
+                      "Result": "reward"
+                    }
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 96
+                },
+                "label": "save",
+                "expectedRevision": 1,
+                "kind": "Update",
+                "userId": -630015,
+                "coins": 96
+              },
+              "6": {
+                "userId": -630015,
+                "kind": "Acquire"
+              }
+            },
+            "leases": {
+              "-630015": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "TEST_ONLY_PURCHASE_1": {
+                      "Fingerprint": "Purchase:NM001:10:v1",
+                      "Revision": 1,
+                      "Result": "reward"
+                    }
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "purchase",
+                "released": true,
+                "epoch": 1,
+                "userId": -630015,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "2": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 1,
+                  "Receipts": {
+                    "TEST_ONLY_PURCHASE_1": {
+                      "Fingerprint": "Purchase:NM001:10:v1",
+                      "Revision": 1,
+                      "Result": "reward"
+                    }
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 96
+                },
+                "label": "save",
+                "released": true,
+                "epoch": 1,
+                "userId": -630015,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 1,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "closed": true
+            },
+            "2": {
+              "Placements": [],
+              "Revision": 2,
+              "Receipts": {
+                "TEST_ONLY_PURCHASE_1": {
+                  "Fingerprint": "Purchase:NM001:10:v1",
+                  "Revision": 1,
+                  "Result": "reward"
+                }
+              },
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 96
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": [],
+      "name": "Readiness0066 P16 receipt fingerprint mismatch",
+      "diagnostics": {
+        "1": {
+          "playerId": -630016,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 90,
+            "Placements": [],
+            "Receipts": {
+              "TEST_ONLY_PURCHASE_1": {
+                "Fingerprint": "Purchase:NM001:10:v1",
+                "Revision": 1,
+                "Result": "reward"
+              }
+            },
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0204",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "IncomeLedger": {
+              "Applied": 0,
+              "Total": 0,
+              "Token": "",
+              "Amount": 0,
+              "Sequence": 0,
+              "Generation": 0
+            }
+          },
+          "adapter": {
+            "nextStep": 1,
+            "calls": {
+              "1": {
+                "userId": -630016,
+                "kind": "Acquire"
+              },
+              "2": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "TEST_ONLY_PURCHASE_1": {
+                      "Fingerprint": "Purchase:NM001:10:v1",
+                      "Revision": 1,
+                      "Result": "reward"
+                    }
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "purchase",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630016,
+                "coins": 90
+              }
+            },
+            "leases": {
+              "-630016": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "TEST_ONLY_PURCHASE_1": {
+                      "Fingerprint": "Purchase:NM001:10:v1",
+                      "Revision": 1,
+                      "Result": "reward"
+                    }
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "purchase",
+                "released": true,
+                "epoch": 1,
+                "userId": -630016,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "Placements": [],
+              "Revision": 1,
+              "Receipts": {
+                "TEST_ONLY_PURCHASE_1": {
+                  "Fingerprint": "Purchase:NM001:10:v1",
+                  "Revision": 1,
+                  "Result": "reward"
+                }
+              },
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 90
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": [],
+      "name": "Readiness0066 P17 conflicting revision fences stale write",
+      "diagnostics": {
+        "1": {
+          "playerId": -630017,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Coins": 130,
+            "SchemaVersion": 1,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0205",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Placements": [],
+            "StarterEggAvailable": true
+          },
+          "adapter": {
+            "nextStep": 1,
+            "calls": {
+              "1": {
+                "userId": -630017,
+                "kind": "Acquire"
+              },
+              "3": {
+                "userId": -630017,
+                "kind": "Acquire"
+              },
+              "2": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "conflict",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630017,
+                "coins": 90
+              }
+            },
+            "leases": {
+              "-630017": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "conflict",
+                "released": true,
+                "epoch": 1,
+                "userId": -630017,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "Placements": [],
+              "Revision": 0,
+              "Receipts": [],
+              "StarterHatched": false,
+              "StarterEggAvailable": true,
+              "Creatures": [],
+              "SchemaVersion": 1,
+              "Coins": 100
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": [],
+      "name": "Readiness0066 P18 concurrent players remain independent",
+      "diagnostics": {
+        "1": {
+          "playerId": -630018,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 90,
+            "Placements": [],
+            "Receipts": [],
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0206",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "IncomeLedger": {
+              "Applied": 0,
+              "Total": 0,
+              "Token": "",
+              "Amount": 0,
+              "Sequence": 0,
+              "Generation": 0
+            }
+          },
+          "adapter": {
+            "nextStep": 2,
+            "calls": {
+              "1": {
+                "userId": -630018,
+                "kind": "Acquire"
+              },
+              "4": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 98
+                },
+                "label": "second",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -730018,
+                "coins": 98
+              },
+              "3": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "first",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630018,
+                "coins": 90
+              },
+              "2": {
+                "userId": -730018,
+                "kind": "Acquire"
+              }
+            },
+            "leases": {
+              "-630018": true,
+              "-730018": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "first",
+                "released": true,
+                "epoch": 1,
+                "userId": -630018,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "2": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 98
+                },
+                "label": "second",
+                "released": true,
+                "epoch": 1,
+                "userId": -730018,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "Placements": [],
+              "Revision": 1,
+              "Receipts": [],
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 90
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": [],
+      "name": "Readiness0066 P19 active session ownership conflict",
+      "diagnostics": {
+        "1": {
+          "playerId": -630019,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 100,
+            "Placements": [],
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0207",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "Creatures": [],
+            "Receipts": []
+          },
+          "adapter": {
+            "nextStep": 0,
+            "calls": {
+              "1": {
+                "userId": -630019,
+                "kind": "Acquire"
+              },
+              "2": {
+                "userId": -630019,
+                "kind": "Acquire"
+              }
+            },
+            "leases": {
+              "-630019": true
+            },
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "Placements": [],
+              "Revision": 0,
+              "Receipts": [],
+              "StarterHatched": false,
+              "StarterEggAvailable": true,
+              "Creatures": [],
+              "SchemaVersion": 1,
+              "Coins": 100
+            },
+            "2": {
+              "closed": true
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": [],
+      "name": "Readiness0066 P20 stale writer after explicit handoff",
+      "diagnostics": {
+        "1": {
+          "playerId": -630020,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Coins": 100,
+            "SchemaVersion": 1,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0208",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Placements": [],
+            "StarterEggAvailable": true
+          },
+          "adapter": {
+            "nextStep": 1,
+            "calls": {
+              "1": {
+                "userId": -630020,
+                "kind": "Acquire"
+              },
+              "4": {
+                "proposed": {
+                  "Revision": 0,
+                  "StarterHatched": false,
+                  "SchemaVersion": 1,
+                  "Coins": 100,
+                  "Placements": [],
+                  "Writer": {
+                    "LeaseExpiresAt": 120,
+                    "Token": "lease0209",
+                    "Generation": 1
+                  },
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "Receipts": []
+                },
+                "label": "stale",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630020,
+                "coins": 100
+              },
+              "3": {
+                "userId": -630020,
+                "kind": "Acquire"
+              },
+              "2": {
+                "userId": -630020,
+                "kind": "Release"
+              }
+            },
+            "leases": {
+              "-630020": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Revision": 0,
+                  "StarterHatched": false,
+                  "SchemaVersion": 1,
+                  "Coins": 100,
+                  "Placements": [],
+                  "Writer": {
+                    "LeaseExpiresAt": 120,
+                    "Token": "lease0209",
+                    "Generation": 1
+                  },
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "Receipts": []
+                },
+                "label": "stale",
+                "released": true,
+                "epoch": 1,
+                "userId": -630020,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "closed": true
+            },
+            "2": {
+              "Placements": [],
+              "Revision": 0,
+              "Receipts": [],
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 100
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": [],
+      "name": "Readiness0066 P21 failed Flush with concurrent income",
+      "diagnostics": {
+        "1": {
+          "playerId": -630021,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 100,
+            "Placements": [],
+            "StarterEggAvailable": true,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0210",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "IncomeLedger": {
+              "Applied": 0,
+              "Total": 13,
+              "Token": "lease0210",
+              "Amount": 3,
+              "Sequence": 2,
+              "Generation": 1
+            },
+            "Receipts": []
+          },
+          "adapter": {
+            "nextStep": 4,
+            "calls": {
+              "1": {
+                "userId": -630021,
+                "kind": "Acquire"
+              },
+              "3": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 110
+                },
+                "label": "failed1",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630021,
+                "coins": 110
+              },
+              "2": {
+                "sequence": 1,
+                "kind": "CreditIncome",
+                "userId": -630021,
+                "amount": 10
+              },
+              "5": {
+                "userId": -630021,
+                "kind": "Acquire"
+              },
+              "4": {
+                "sequence": 2,
+                "kind": "CreditIncome",
+                "userId": -630021,
+                "amount": 3
+              },
+              "7": {
+                "userId": -630021,
+                "kind": "Acquire"
+              },
+              "6": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 110
+                },
+                "label": "failed2",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630021,
+                "coins": 110
+              },
+              "9": {
+                "userId": -630021,
+                "kind": "Acquire"
+              },
+              "8": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 110
+                },
+                "label": "failed3",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630021,
+                "coins": 110
+              },
+              "11": {
+                "userId": -630021,
+                "kind": "Acquire"
+              },
+              "10": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 110
+                },
+                "label": "failed4",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630021,
+                "coins": 110
+              }
+            },
+            "leases": {
+              "-630021": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 110
+                },
+                "label": "failed1",
+                "released": true,
+                "epoch": 1,
+                "userId": -630021,
+                "completed": true,
+                "outcome": "Unavailable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "4": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 110
+                },
+                "label": "failed4",
+                "released": true,
+                "epoch": 1,
+                "userId": -630021,
+                "completed": true,
+                "outcome": "Unavailable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "3": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 110
+                },
+                "label": "failed3",
+                "released": true,
+                "epoch": 1,
+                "userId": -630021,
+                "completed": true,
+                "outcome": "Unavailable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "2": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 110
+                },
+                "label": "failed2",
+                "released": true,
+                "epoch": 1,
+                "userId": -630021,
+                "completed": true,
+                "outcome": "Unavailable",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "Placements": [],
+              "Revision": 0,
+              "Receipts": [],
+              "StarterHatched": false,
+              "StarterEggAvailable": true,
+              "Creatures": [],
+              "SchemaVersion": 1,
+              "Coins": 113
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": [],
+      "name": "Readiness0066 P22 repeated Flush and income are conserved",
+      "diagnostics": {
+        "1": {
+          "playerId": -630022,
+          "subject": "Readiness0066",
+          "stored": {
+            "IncomeLedger": {
+              "Applied": 15,
+              "Total": 15,
+              "Token": "lease0211",
+              "Amount": 3,
+              "Sequence": 3,
+              "Generation": 1
+            },
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 115,
+            "Revision": 3,
+            "Receipts": [],
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0212",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "Placements": []
+          },
+          "adapter": {
+            "nextStep": 3,
+            "calls": {
+              "1": {
+                "userId": -630022,
+                "kind": "Acquire"
+              },
+              "3": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 110
+                },
+                "label": "save",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630022,
+                "coins": 110
+              },
+              "2": {
+                "sequence": 1,
+                "kind": "CreditIncome",
+                "userId": -630022,
+                "amount": 10
+              },
+              "5": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 1,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 112
+                },
+                "label": "held",
+                "expectedRevision": 1,
+                "kind": "Update",
+                "userId": -630022,
+                "coins": 112
+              },
+              "4": {
+                "sequence": 2,
+                "kind": "CreditIncome",
+                "userId": -630022,
+                "amount": 2
+              },
+              "7": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 2,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 115
+                },
+                "label": "remaining",
+                "expectedRevision": 2,
+                "kind": "Update",
+                "userId": -630022,
+                "coins": 115
+              },
+              "6": {
+                "sequence": 3,
+                "kind": "CreditIncome",
+                "userId": -630022,
+                "amount": 3
+              },
+              "9": {
+                "userId": -630022,
+                "kind": "Acquire"
+              },
+              "8": {
+                "userId": -630022,
+                "kind": "Release"
+              }
+            },
+            "leases": {
+              "-630022": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 110
+                },
+                "label": "save",
+                "released": true,
+                "epoch": 1,
+                "userId": -630022,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              },
+              "3": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 2,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 115
+                },
+                "label": "remaining",
+                "released": true,
+                "epoch": 1,
+                "userId": -630022,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 2,
+                "entered": true
+              },
+              "2": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 1,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 112
+                },
+                "label": "held",
+                "released": true,
+                "epoch": 1,
+                "userId": -630022,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 1,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "closed": true
+            },
+            "2": {
+              "Placements": [],
+              "Revision": 3,
+              "Receipts": [],
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 115
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": {
+        "1": "live=0 stored=0"
+      },
+      "name": "Readiness0066 P23 successful 100 coin debit",
+      "diagnostics": {
+        "1": {
+          "playerId": -630023,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 0,
+            "Placements": [],
+            "Receipts": [],
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0213",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "IncomeLedger": {
+              "Applied": 0,
+              "Total": 0,
+              "Token": "",
+              "Amount": 0,
+              "Sequence": 0,
+              "Generation": 0
+            }
+          },
+          "adapter": {
+            "nextStep": 1,
+            "calls": {
+              "1": {
+                "userId": -630023,
+                "kind": "Acquire"
+              },
+              "2": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 0
+                },
+                "label": "debit",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630023,
+                "coins": 0
+              }
+            },
+            "leases": {
+              "-630023": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 0
+                },
+                "label": "debit",
+                "released": true,
+                "epoch": 1,
+                "userId": -630023,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "Placements": [],
+              "Revision": 1,
+              "Receipts": [],
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 0
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": {
+        "1": "acceptedIncome=13 reloaded=113 expected=113"
+      },
+      "name": "Readiness0066 P24 acknowledged income survives interruption",
+      "diagnostics": {
+        "1": {
+          "playerId": -630024,
+          "subject": "Readiness0066",
+          "stored": {
+            "IncomeLedger": {
+              "Applied": 0,
+              "Total": 13,
+              "Token": "lease0214",
+              "Amount": 13,
+              "Sequence": 1,
+              "Generation": 1
+            },
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 100,
+            "Receipts": [],
+            "Revision": 0,
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0215",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "Creatures": [],
+            "Placements": []
+          },
+          "adapter": {
+            "nextStep": 0,
+            "calls": {
+              "1": {
+                "userId": -630024,
+                "kind": "Acquire"
+              },
+              "3": {
+                "userId": -630024,
+                "kind": "Acquire"
+              },
+              "2": {
+                "sequence": 1,
+                "kind": "CreditIncome",
+                "userId": -630024,
+                "amount": 13
+              }
+            },
+            "leases": {
+              "-630024": true
+            },
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "Placements": [],
+              "Revision": 0,
+              "Receipts": [],
+              "StarterHatched": false,
+              "StarterEggAvailable": true,
+              "Creatures": [],
+              "SchemaVersion": 1,
+              "Coins": 113
+            },
+            "2": {
+              "Placements": [],
+              "Revision": 0,
+              "Receipts": [],
+              "StarterHatched": false,
+              "StarterEggAvailable": true,
+              "Creatures": [],
+              "SchemaVersion": 1,
+              "Coins": 113
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    },
+    {
+      "notes": {
+        "1": "BOUNDARY distinct mock instance resets the committed 113 balance to new-profile 100"
+      },
+      "name": "Readiness0066 P25 boundary fresh mock has no durability",
+      "diagnostics": {
+        "1": {
+          "playerId": -630025,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 113,
+            "Placements": [],
+            "Receipts": [],
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0216",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "IncomeLedger": {
+              "Applied": 13,
+              "Total": 13,
+              "Token": "lease0216",
+              "Amount": 13,
+              "Sequence": 1,
+              "Generation": 1
+            }
+          },
+          "adapter": {
+            "nextStep": 1,
+            "calls": {
+              "1": {
+                "userId": -630025,
+                "kind": "Acquire"
+              },
+              "3": {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "save",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630025,
+                "coins": 113
+              },
+              "2": {
+                "sequence": 1,
+                "kind": "CreditIncome",
+                "userId": -630025,
+                "amount": 13
+              }
+            },
+            "leases": {
+              "-630025": true
+            },
+            "steps": {
+              "1": {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": [],
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 113
+                },
+                "label": "save",
+                "released": true,
+                "epoch": 1,
+                "userId": -630025,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            },
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "Placements": [],
+              "Revision": 1,
+              "Receipts": [],
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 113
+            }
+          }
+        },
+        "2": {
+          "playerId": -630026,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 100,
+            "Placements": [],
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "lease0217",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "Creatures": [],
+            "Receipts": []
+          },
+          "adapter": {
+            "nextStep": 0,
+            "calls": {
+              "1": {
+                "userId": -630026,
+                "kind": "Acquire"
+              }
+            },
+            "leases": {
+              "-630026": true
+            },
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": {
+            "1": {
+              "Placements": [],
+              "Revision": 0,
+              "Receipts": [],
+              "StarterHatched": false,
+              "StarterEggAvailable": true,
+              "Creatures": [],
+              "SchemaVersion": 1,
+              "Coins": 100
+            }
+          }
+        }
+      },
+      "status": "pass",
+      "group": "RemediatedPersistence"
+    }
+  ],
+  "rawSha256": "5143373DDB2936A32C9D8BD0F27D42D81582E6F76BFBBC3FC26583D571FC8F48"
+}

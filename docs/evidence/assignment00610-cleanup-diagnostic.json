@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "[{\"State\":\"Stopped\",\"Count\":0,\"Beat\":1,\"TrackParent\":\"nil\",\"Weight\":0.08333337306976319,\"Playing\":false,\"Case\":1},{\"State\":\"Stopped\",\"Count\":0,\"Beat\":2,\"TrackParent\":\"nil\",\"Weight\":0.08333337306976319,\"Playing\":false,\"Case\":1},{\"State\":\"Stopped\",\"Count\":0,\"Beat\":3,\"TrackParent\":\"nil\",\"Weight\":0.08333337306976319,\"Playing\":false,\"Case\":1},{\"State\":\"Stopped\",\"Count\":0,\"Beat\":4,\"TrackParent\":\"nil\",\"Weight\":0.08333337306976319,\"Playing\":false,\"Case\":1},{\"State\":\"Stopped\",\"Count\":1,\"Beat\":1,\"TrackParent\":\"nil\",\"Weight\":0.1111111044883728,\"Playing\":false,\"Case\":2},{\"State\":\"Stopped\",\"Count\":1,\"Beat\":2,\"TrackParent\":\"nil\",\"Weight\":0.1111111044883728,\"Playing\":false,\"Case\":2},{\"State\":\"Stopped\",\"Count\":1,\"Beat\":3,\"TrackParent\":\"nil\",\"Weight\":0.1111111044883728,\"Playing\":false,\"Case\":2},{\"State\":\"Stopped\",\"Count\":1,\"Beat\":4,\"TrackParent\":\"nil\",\"Weight\":0.1111111044883728,\"Playing\":false,\"Case\":2},{\"State\":\"Stopped\",\"Count\":1,\"Beat\":1,\"TrackParent\":\"nil\",\"Weight\":0.1111111044883728,\"Playing\":false,\"Case\":3},{\"State\":\"Stopped\",\"Count\":1,\"Beat\":2,\"TrackParent\":\"nil\",\"Weight\":0.1111111044883728,\"Playing\":false,\"Case\":3},{\"State\":\"Stopped\",\"Count\":1,\"Beat\":3,\"TrackParent\":\"nil\",\"Weight\":0.1111111044883728,\"Playing\":false,\"Case\":3},{\"State\":\"Stopped\",\"Count\":1,\"Beat\":4,\"TrackParent\":\"nil\",\"Weight\":0.1111111044883728,\"Playing\":false,\"Case\":3}]"
+    }
+  ],
+  "isError": false
+}

@@ -11,6 +11,17 @@
         "$ignoreUnknownInstances": true
       }
     },
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "$ignoreUnknownInstances": true,
+      "NightmareAnimations": {
+        "$className": "Folder",
+        "$ignoreUnknownInstances": true,
+        "TuckletIdleCandidate01": {
+          "$path": "assets/animations/NM001_Tucklet_Breathing_TR_0068_Candidate01/NM001_Tucklet_Breathing_TR_0068_Candidate01.rbxmx"
+        }
+      }
+    },
     "ServerScriptService": {
       "$className": "ServerScriptService",
       "$ignoreUnknownInstances": true,

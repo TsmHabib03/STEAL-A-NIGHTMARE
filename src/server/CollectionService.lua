@@ -7,6 +7,7 @@ local Config = require(ReplicatedStorage:WaitForChild("NightmareShared"):WaitFor
 local Definitions = require(ReplicatedStorage.NightmareShared:WaitForChild("CreatureDefinitions"))
 local ProfileService = require(script.Parent:WaitForChild("ProfileService"))
 local CreatureModel = require(script.Parent:WaitForChild("CreatureModel"))
+local CreatureAnimationService = require(script.Parent:WaitForChild("CreatureAnimationService"))
 
 local CollectionService = {}
 local playerPlots: {[Player]: Folder} = {}
@@ -157,7 +158,10 @@ end
 local function destroyDisplay(plotName: string, slot: number)
 	local key = plotName .. ":" .. tostring(slot)
 	local model = displays[key]
-	if model then model:Destroy() displays[key] = nil end
+	if model then
+		CreatureAnimationService.Stop(model)
+		model:Destroy() displays[key] = nil
+	end
 end
 
 local function rebuildDisplays(player: Player)
@@ -177,6 +181,7 @@ local function rebuildDisplays(player: Player)
 			local markerTop = marker.CFrame * CFrame.new(0, marker.Size.Y / 2, 0)
 			creature:PivotTo(markerTop)
 			creature.Parent = Workspace
+			CreatureAnimationService.Start(creature)
 			displays[plot.Name .. ":" .. tostring(slot)] = creature
 		end
 	end

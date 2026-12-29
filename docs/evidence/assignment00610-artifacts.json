@@ -1,0 +1,118 @@
+[
+  {
+    "path": "README.md",
+    "sha256": "27BB84575E4DC3A2A38CF18311F34D6661512D4177457086A74DC6629DD37C44"
+  },
+  {
+    "path": "default.project.json",
+    "sha256": "FF88A4F7ECAEED2A0357EDBCCA5400DC8FE9B0E89614ED50BD0FFF896FF96A44"
+  },
+  {
+    "path": "docs/ASSIGNMENT_006_10_TUCKLET_IDLE_INTEGRATION_REPORT.md",
+    "sha256": "51800E3A41EA07387CB9E623251839BFE6BE92F104C71700C444EE3C44DF1247"
+  },
+  {
+    "path": "docs/DECISION_LOG.md",
+    "sha256": "43DDE1C169B13B9AB0BC5A287BEA6143AE1F4A8A5A4029DCCB8ED1B6574BAB95"
+  },
+  {
+    "path": "docs/evidence/assignment00610-baseline.json",
+    "sha256": "CC21A260DD62F04282C7F2622AD1E7CBCDF43D87540B230049F967D0AE5E772D"
+  },
+  {
+    "path": "docs/evidence/assignment00610-capability-client.json",
+    "sha256": "DF1D647B7C800DE3DDF7FD6D0BC194B0DD87E84496AE6BA2DF66A2CE9DFDBBD6"
+  },
+  {
+    "path": "docs/evidence/assignment00610-capability-server.json",
+    "sha256": "4FDF059BC706C33C619A2849DBF077ED20B1369694BDB7D8B4C4ECB161B61E2A"
+  },
+  {
+    "path": "docs/evidence/assignment00610-cleanup-diagnostic.json",
+    "sha256": "25141F9C03393817EBCC7D709F63F2DC7EB43B1A0122D6C805E58F5342BFA9A4"
+  },
+  {
+    "path": "docs/evidence/assignment00610-cleanup.json",
+    "sha256": "06DB12C2AB22BC2F6183124AC17869BBA20EEBEBD646862269A83C17E01F3989"
+  },
+  {
+    "path": "docs/evidence/assignment00610-deadline.json",
+    "sha256": "3A2B080F7284BDA4F9390DE0D269CC7C0D0D0F8D4E80B4A24C597927BED80B02"
+  },
+  {
+    "path": "docs/evidence/assignment00610-first-runtime.json",
+    "sha256": "A9D8B3C00649530C016346D7DE3E35F9C5B4051AD8B133FB0EFBD58515FC92EC"
+  },
+  {
+    "path": "docs/evidence/assignment00610-inventory.json",
+    "sha256": "701D1FDEB9020878E4B1CB41987009654799F921E3FC6DB71C6C8297D5A62148"
+  },
+  {
+    "path": "docs/evidence/assignment00610-play-blank.jpg",
+    "sha256": "4B5022CE468C8E6EBF8CFC260CAF38A501016843FE514EABD19953BA508FBDE6"
+  },
+  {
+    "path": "docs/evidence/assignment00610-repeat-runtime.json",
+    "sha256": "CE6BAD33F54139EFE5DB3305558DD740051E085D60A759C853DA49AABA1BA30B"
+  },
+  {
+    "path": "docs/evidence/assignment00610-runtime.json",
+    "sha256": "B835E83C8AFC277EB37A52003ABB67AB489631F91642A7F9420CDDEB455D481C"
+  },
+  {
+    "path": "docs/evidence/assignment00610-tooling.json",
+    "sha256": "3BB3E18C99E011CB33142A53D02EF47D731F4B336EDD7749E69EC77FD3A943A7"
+  },
+  {
+    "path": "src/server/CollectionService.lua",
+    "sha256": "05104D76BF86DA4F096D8D1D54546E09802AD9A06A0FBD99811B3C6CCD91F934"
+  },
+  {
+    "path": "src/server/CreatureAnimationConfig.lua",
+    "sha256": "E4AF68B049AD61783A6C168B67C908F41BE47EB956FA9BEC9C2240C18E9BD03F"
+  },
+  {
+    "path": "src/server/CreatureAnimationService.lua",
+    "sha256": "963CDCBA8B27AAC7712124119E86301E0B92C8085E068FD58302E5E0C4A992D4"
+  },
+  {
+    "path": "tests/tucklet-integration/Deadline.server.lua",
+    "sha256": "4BFD5ECFFFFB4F0585E72658DCAB41FEB124F18800C0727FA6757D51687E5044"
+  },
+  {
+    "path": "tests/tucklet-integration/Gameplay.client.command.lua",
+    "sha256": "FD29B37044F2F0646D372352C74BB426BD812DFA941F7BAABAC1C00C21826640"
+  },
+  {
+    "path": "tests/tucklet-integration/Install.command.lua",
+    "sha256": "EFF3ED35C7D05B5424215F4C5CF1634B279451C4A0CE231C0871D3F134928469"
+  },
+  {
+    "path": "tests/tucklet-integration/InstallDeadline.command.lua",
+    "sha256": "C2FE09FFE8E366DAC5C52F4A7CF58FBA8AF818BAB3F1C2D943FB31EB05069E4E"
+  },
+  {
+    "path": "tests/tucklet-integration/InstallTests.command.lua",
+    "sha256": "DCAFA6B9E9B2A0B301892F3D3827C19783527B1C5FF07B05BE82DDDF03E922BD"
+  },
+  {
+    "path": "tests/tucklet-integration/Observe.client.command.lua",
+    "sha256": "62F8AA2B81EE7216C9F81D9CB094BC741C7BC5FC86E3DB49743566D81728224B"
+  },
+  {
+    "path": "tests/tucklet-integration/PrepareRuntime.py",
+    "sha256": "D242B79B88B65AEEEC665A6112780CB3E59D8AE0B9530D0ACE087C7D7F1E218D"
+  },
+  {
+    "path": "tests/tucklet-integration/README.md",
+    "sha256": "5B5A3180636E8454497AE66C3A4B66A30512521BE170D809200A074B418FB142"
+  },
+  {
+    "path": "tests/tucklet-integration/RuntimeChecks.server.lua",
+    "sha256": "A0973CA82E431A85CB9FC8C9210DCE2D4678611A6A282E6059978C9E8E90F8FD"
+  },
+  {
+    "path": "tests/tucklet-integration/VerifyIntegration.py",
+    "sha256": "40999C4937BB3AB8C59BC93E8F28B60A2B7A67A23A39AB6C63C35BA94BD929E8"
+  }
+]

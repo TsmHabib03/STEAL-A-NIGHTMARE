@@ -1,0 +1,23 @@
+{
+  "verdict": "PASS",
+  "scope": "Automatic local Studio integration only",
+  "hostedPlayback": "BLOCKED_NO_AUTHORIZED_PUBLISHED_ASSET",
+  "visualCapture": "WORLD_BLANK",
+  "maxTransformError": 7.859060570782235e-05,
+  "repeatedPhasePairs": 2,
+  "maxRepeatedPhaseDelta": 9.313225746154785e-08,
+  "checks": [
+    "Preserved 607 tracked baseline files including all original assets, Candidate01, FULLMAP, protected backups and persistence source",
+    "Preserved all 16 concurrent untracked file hashes and the tracked concurrent QA baseline",
+    "Collection changes consist solely of presentation-service import, spawn hook and cleanup hook",
+    "Rojo maps the unchanged approved XML and all 485 installed poses exactly match its encoded values",
+    "Two independent fresh Play sessions each pass all 28 regular-script lifecycle and injected-failure checks",
+    "Actual client output has 496 bone samples, three wraps, one track, moving Puff, fixed other bones and zero pivot drift",
+    "Client transforms match Candidate01 within measured sampling/replication precision and repeated phases do not accumulate deformation",
+    "Measured local startup fits the five-second bound and the 0.15-second fade reaches full weight monotonically",
+    "Fresh hatch, 100-coin debit, placement, grounded alignment, continuing income, replay guard and fixture cleanup pass",
+    "Tested Studio source matches root source, clip decoding agrees, test controls are removed and Studio is stopped",
+    "The real five-second watchdog rejects an injected 5.2-second load and destroys its late track",
+    "All recorded assignment artifact hashes match"
+  ]
+}

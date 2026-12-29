@@ -1,0 +1,52 @@
+{
+  "commands": [
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_inspect_rbxl.py",
+        "-v"
+      ],
+      "exitCode": 0,
+      "output": "test_lz4 (test_inspect_rbxl.InspectionTests.test_lz4) ... ok\ntest_missing_source_rejected (test_inspect_rbxl.InspectionTests.test_missing_source_rejected) ... ok\ntest_truncation_rejected (test_inspect_rbxl.InspectionTests.test_truncation_rejected) ... ok\ntest_uncompressed (test_inspect_rbxl.InspectionTests.test_uncompressed) ... ok\ntest_xml (test_inspect_rbxl.InspectionTests.test_xml) ... ok\ntest_zstd (test_inspect_rbxl.InspectionTests.test_zstd) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.010s\n\nOK\n"
+    },
+    {
+      "command": [
+        "rojo",
+        "build",
+        "default.project.json",
+        "--output",
+        "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment00610-08fe405e454141e2bc6266fb14800187\\source-build.rbxl"
+      ],
+      "exitCode": 0,
+      "output": "Building project 'STEAL-A-NIGHTMARE'\nBuilt project to source-build.rbxl\n"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exitCode": 0,
+      "output": ""
+    }
+  ],
+  "rojoXml": {
+    "frames": 97,
+    "poses": 485,
+    "maximumEncodedError": 3.4068678012033615e-07
+  },
+  "gitleaks": {
+    "findings": 0,
+    "output": "8:19PM INF scanned ~155726823 bytes (155.73 MB) in 6.62s\n8:19PM INF no leaks found\n"
+  },
+  "standaloneLuauAnalysis": "NOT_RUN",
+  "hostedAssetValidation": "NOT_RUN_NO_UPLOAD_AUTHORIZATION",
+  "finalStudio": "Edit, no marked test controls",
+  "noStudioSave": true
+}

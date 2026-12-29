@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"ScriptDisabled\":false,\"Tracks\":{\"1\":{\"Priority\":\"Enum.AnimationPriority.Idle\",\"Looped\":true,\"Length\":4,\"AnimationId\":\"518d666edb92994c7263faf20c9cbc58\",\"Playing\":true}},\"RegularScript\":\"Script\"}"
+    }
+  ],
+  "isError": false
+}

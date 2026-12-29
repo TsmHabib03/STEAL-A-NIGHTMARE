@@ -1,0 +1,24 @@
+{
+  "stage": "hatch",
+  "response": {
+    "Ok": true,
+    "Message": "Starter Egg hatched. Your guaranteed Common Tucklet is ready.",
+    "State": {
+      "Plot": "Plot_01",
+      "Revision": 1,
+      "StarterHatched": true,
+      "Rate": 0,
+      "Coins": 0,
+      "Placements": [],
+      "Creatures": [
+        {
+          "Id": "C00000001_12314797418",
+          "SpeciesId": "NM001",
+          "Bound": true
+        }
+      ],
+      "StarterEggAvailable": false,
+      "Ready": true
+    }
+  }
+}

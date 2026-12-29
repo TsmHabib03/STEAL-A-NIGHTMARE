@@ -14,7 +14,7 @@ The owner identified `Economy-0061-Isolated.rbxl` in Windows Temp as the working
 
 Assignment 007.1 authorizes the first complete project checkpoint on `main` in [GitHub](https://github.com/TsmHabib03/STEAL-A-NIGHTMARE). See the [tracking and cleanup report](docs/ASSIGNMENT_007_1_GITHUB_MAIN_AND_CLEANUP_REPORT.md) for exact commit/push verification, file inventory and restore results. The [earlier 007 report](docs/ASSIGNMENT_007_PROJECT_CONSOLIDATION_REPORT.md) preserves the pre-checkpoint audit.
 
-FULLMAP already embeds the earlier isolated proposal and mock test controls. Root source differs. The main scene is a preserved local prototype baseline with known economy and presentation limits. [Economy integration remains blocked](docs/ASSIGNMENT_006_1R_J_INTEGRATION_READINESS.md). Do not bulk-sync either root or isolated source over the scene to resolve that difference.
+FULLMAP already embeds the earlier isolated proposal and mock test controls. Root persistence still differs. [Assignment 006.3](docs/ASSIGNMENT_006_3_PERSISTENCE_AND_MAIN_READINESS.md) reuses the approved Tucklet template, pedestal alignment and Egg preview in three root presentation scripts. A disposable FULLMAP copy passed the local static display, hatch, placement, income and HUD checks. Runtime idle, durable persistence and economy integration remain **BLOCKED**. I's 50-case regression passed twice, while broader persistence acceptance passed 36/50 and adapter readiness passed 1/8 in both runs. Do not bulk-sync either root or isolated source over the scene to resolve that difference.
 
 ## Authoritative development workflow
 

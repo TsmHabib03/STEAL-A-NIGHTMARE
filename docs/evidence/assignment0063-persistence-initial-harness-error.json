@@ -1,0 +1,1161 @@
+{
+  "status": "Complete",
+  "timeouts": 0,
+  "passed": 0,
+  "filter": "",
+  "group": "Persistence",
+  "failed": 50,
+  "cases": [
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P01 new profile",
+      "diagnostics": [
+        {
+          "playerId": -630001,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P02 existing profile",
+      "diagnostics": [
+        {
+          "playerId": -630002,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P03 successful save and reload",
+      "diagnostics": [
+        {
+          "playerId": -630003,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P04 failed save retains income",
+      "diagnostics": [
+        {
+          "playerId": -630004,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P05 retry after failed save and reload",
+      "diagnostics": [
+        {
+          "playerId": -630005,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P06 player departure saves before reload",
+      "diagnostics": [
+        {
+          "playerId": -630006,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P07 departure failure then successful retry",
+      "diagnostics": [
+        {
+          "playerId": -630007,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P08 shutdown saves loaded profiles",
+      "diagnostics": [
+        {
+          "playerId": -630008,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P09 shutdown rejects later Load",
+      "diagnostics": [
+        {
+          "playerId": -630009,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P10 shutdown fences pending Load",
+      "diagnostics": [
+        {
+          "playerId": -630010,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P11 departure during held transaction",
+      "diagnostics": [
+        {
+          "playerId": -630011,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P12 interrupted committed transaction reloads",
+      "diagnostics": [
+        {
+          "playerId": -630012,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P13 interrupted uncommitted transaction reloads",
+      "diagnostics": [
+        {
+          "playerId": -630013,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P14 duplicate receipt after reload",
+      "diagnostics": [
+        {
+          "playerId": -630014,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P15 receipt after later revision and reload",
+      "diagnostics": [
+        {
+          "playerId": -630015,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P16 receipt fingerprint mismatch",
+      "diagnostics": [
+        {
+          "playerId": -630016,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P17 conflicting revision fences stale write",
+      "diagnostics": [
+        {
+          "playerId": -630017,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P18 concurrent players remain independent",
+      "diagnostics": [
+        {
+          "playerId": -630018,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P19 active session ownership conflict",
+      "diagnostics": [
+        {
+          "playerId": -630019,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P20 stale writer after explicit handoff",
+      "diagnostics": [
+        {
+          "playerId": -630020,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P21 failed Flush with concurrent income",
+      "diagnostics": [
+        {
+          "playerId": -630021,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P22 repeated Flush and income are conserved",
+      "diagnostics": [
+        {
+          "playerId": -630022,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P23 successful 100 coin debit",
+      "diagnostics": [
+        {
+          "playerId": -630023,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P24 acknowledged income survives interruption",
+      "diagnostics": [
+        {
+          "playerId": -630024,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Candidate P25 boundary fresh mock has no durability",
+      "diagnostics": [
+        {
+          "playerId": -630025,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Candidate",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P01 new profile",
+      "diagnostics": [
+        {
+          "playerId": -630026,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P02 existing profile",
+      "diagnostics": [
+        {
+          "playerId": -630027,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P03 successful save and reload",
+      "diagnostics": [
+        {
+          "playerId": -630028,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P04 failed save retains income",
+      "diagnostics": [
+        {
+          "playerId": -630029,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P05 retry after failed save and reload",
+      "diagnostics": [
+        {
+          "playerId": -630030,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P06 player departure saves before reload",
+      "diagnostics": [
+        {
+          "playerId": -630031,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P07 departure failure then successful retry",
+      "diagnostics": [
+        {
+          "playerId": -630032,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P08 shutdown saves loaded profiles",
+      "diagnostics": [
+        {
+          "playerId": -630033,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P09 shutdown rejects later Load",
+      "diagnostics": [
+        {
+          "playerId": -630034,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P10 shutdown fences pending Load",
+      "diagnostics": [
+        {
+          "playerId": -630035,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P11 departure during held transaction",
+      "diagnostics": [
+        {
+          "playerId": -630036,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P12 interrupted committed transaction reloads",
+      "diagnostics": [
+        {
+          "playerId": -630037,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P13 interrupted uncommitted transaction reloads",
+      "diagnostics": [
+        {
+          "playerId": -630038,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P14 duplicate receipt after reload",
+      "diagnostics": [
+        {
+          "playerId": -630039,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P15 receipt after later revision and reload",
+      "diagnostics": [
+        {
+          "playerId": -630040,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P16 receipt fingerprint mismatch",
+      "diagnostics": [
+        {
+          "playerId": -630041,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P17 conflicting revision fences stale write",
+      "diagnostics": [
+        {
+          "playerId": -630042,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P18 concurrent players remain independent",
+      "diagnostics": [
+        {
+          "playerId": -630043,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P19 active session ownership conflict",
+      "diagnostics": [
+        {
+          "playerId": -630044,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P20 stale writer after explicit handoff",
+      "diagnostics": [
+        {
+          "playerId": -630045,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P21 failed Flush with concurrent income",
+      "diagnostics": [
+        {
+          "playerId": -630046,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P22 repeated Flush and income are conserved",
+      "diagnostics": [
+        {
+          "playerId": -630047,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P23 successful 100 coin debit",
+      "diagnostics": [
+        {
+          "playerId": -630048,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P24 acknowledged income survives interruption",
+      "diagnostics": [
+        {
+          "playerId": -630049,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    },
+    {
+      "message": "Requested module experienced an error while loading\nServerStorage.UnitTest.SessionFixture:17 function session\nServerStorage.UnitTest.SessionFixture:79 function new\nServerStorage.UnitTest.Cases.Persistence_Test:9\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [],
+      "name": "Root P25 boundary fresh mock has no durability",
+      "diagnostics": [
+        {
+          "playerId": -630050,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "subject": "Root",
+          "liveSessions": []
+        }
+      ],
+      "group": "Persistence",
+      "status": "fail"
+    }
+  ],
+  "run": 50
+}

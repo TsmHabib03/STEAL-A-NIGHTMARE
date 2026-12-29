@@ -68,20 +68,58 @@ end
 local coinsLabel = makeLabel("Coins", 28, "Dream Coins · loading", 18)
 coinsLabel.Font = Enum.Font.GothamBold
 local plotLabel = makeLabel("Plot", 23, "Finding your plot…", 14)
+local hatchRow = Instance.new("Frame")
+hatchRow.Name = "StarterEggRow"
+hatchRow.Size = UDim2.new(1, 0, 0, 58)
+hatchRow.LayoutOrder = 3
+hatchRow.BackgroundTransparency = 1
+hatchRow.Visible = false
+hatchRow.Parent = panel
+
 local eggButton = Instance.new("TextButton")
 eggButton.Name = "HatchStarter"
-eggButton.Size = UDim2.new(1, 0, 0, 48)
+eggButton.Size = UDim2.fromScale(1, 1)
 eggButton.BackgroundColor3 = Color3.fromRGB(148, 120, 211)
 eggButton.TextColor3 = Color3.new(1, 1, 1)
 eggButton.Text = "Hatch Starter Egg · 100"
 eggButton.TextSize = 16
 eggButton.Font = Enum.Font.GothamBold
 eggButton.AutoButtonColor = true
-eggButton.LayoutOrder = 3
-eggButton.Parent = panel
+eggButton.Parent = hatchRow
 local eggCorner = Instance.new("UICorner")
 eggCorner.CornerRadius = UDim.new(0, 10)
 eggCorner.Parent = eggButton
+
+-- Build once, outside render(). Missing art must not block the hatch request.
+task.spawn(function()
+	local assets = ReplicatedStorage:WaitForChild("NightmareAssets", 10)
+	local eggs = assets and assets:WaitForChild("Eggs", 10)
+	local template = eggs and eggs:WaitForChild("StarterEgg_v001", 10)
+	if not template or not template:IsA("Model") or not template.Archivable
+		or not template:FindFirstChildWhichIsA("MeshPart", true) then
+		warn("StarterEgg_v001 preview unavailable")
+		return
+	end
+	local view = Instance.new("ViewportFrame")
+	view.Name = "StarterEggPreview"
+	view.BackgroundTransparency = 1
+	view.Size = UDim2.fromOffset(58, 58)
+	view.Ambient = Color3.fromRGB(185, 181, 201)
+	view.LightColor = Color3.fromRGB(255, 244, 229)
+	view.LightDirection = Vector3.new(1, -1, 1)
+	local egg = template:Clone()
+	egg:PivotTo(CFrame.identity)
+	egg.Parent = view
+	local camera = Instance.new("Camera")
+	camera.FieldOfView = 32
+	local center = Vector3.new(0, 1.5, 0)
+	camera.CFrame = CFrame.lookAt(center + Vector3.new(0.65, 0.35, -6.1), center)
+	camera.Parent = view
+	view.CurrentCamera = camera
+	view.Parent = hatchRow
+	eggButton.Position = UDim2.fromOffset(64, 0)
+	eggButton.Size = UDim2.new(1, -64, 1, 0)
+end)
 
 local collectionLabel = makeLabel("CollectionHeader", 22, "Your collection", 15)
 collectionLabel.Font = Enum.Font.GothamBold
@@ -140,7 +178,7 @@ local function invoke(payload: any)
 			if currentState then
 				coinsLabel.Text = string.format("Dream Coins · %d  (+%d/s)", currentState.Coins or 0, currentState.Rate or 0)
 				plotLabel.Text = currentState.Plot and ("Your home · " .. currentState.Plot:gsub("_", " ")) or "Waiting for a plot"
-				eggButton.Visible = currentState.StarterEggAvailable == true
+				hatchRow.Visible = currentState.StarterEggAvailable == true
 			end
 		end)
 	end
@@ -151,7 +189,7 @@ local function render(state: any, message: string?)
 	currentState = state
 	coinsLabel.Text = state.Ready and string.format("Dream Coins · %d  (+%d/s)", state.Coins or 0, state.Rate or 0) or "Dream Coins · loading"
 	plotLabel.Text = state.Plot and ("Your home · " .. state.Plot:gsub("_", " ")) or "Finding your plot…"
-	eggButton.Visible = state.StarterEggAvailable == true
+	hatchRow.Visible = state.StarterEggAvailable == true
 	if message and message ~= "" then statusLabel.Text = message end
 	for _, child in ipairs(list:GetChildren()) do if child:IsA("TextButton") then child:Destroy() end end
 	for _, creature in ipairs(state.Creatures or {}) do

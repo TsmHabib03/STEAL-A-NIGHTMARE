@@ -1,0 +1,7 @@
+{
+  "bones": 5,
+  "templateRestored": true,
+  "scope": "runtime disposable FULLMAP copy only",
+  "missingTemplateReturnsNil": true,
+  "factoryClonePass": true
+}

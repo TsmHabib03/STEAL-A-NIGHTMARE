@@ -1,0 +1,9 @@
+{
+  "fixture": "SHA-verified protected FULLMAP copy, before Play",
+  "normalizedNewlines": true,
+  "comparison": {
+    "client": true,
+    "CreatureModel": true,
+    "CollectionService": true
+  }
+}

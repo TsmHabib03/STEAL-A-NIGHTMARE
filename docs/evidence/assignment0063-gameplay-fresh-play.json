@@ -1,0 +1,24 @@
+{
+  "textureFetch": "Enum.AssetFetchStatus.Success",
+  "meshFetch": "Enum.AssetFetchStatus.Success",
+  "eggId": "rbxassetid://96823394549053",
+  "state": {
+    "Ok": true,
+    "State": {
+      "Plot": "Plot_01",
+      "Revision": 0,
+      "StarterHatched": false,
+      "Rate": 0,
+      "Coins": 100,
+      "Placements": [],
+      "Creatures": [],
+      "StarterEggAvailable": true,
+      "Ready": true
+    }
+  },
+  "eggPreview": true,
+  "viewport": "1200, 594.400024",
+  "eggRowVisible": true,
+  "stage": "fresh-Play-reset",
+  "eggTexture": "rbxassetid://102459974985872"
+}

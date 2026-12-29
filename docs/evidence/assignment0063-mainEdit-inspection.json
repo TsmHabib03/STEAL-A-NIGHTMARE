@@ -1,0 +1,49 @@
+{
+  "observedState": "mainEdit",
+  "observedAt": "2026-12-29T08:12:48.576Z",
+  "result": {
+    "templates": [
+      {
+        "path": "ServerStorage.NightmareAssets.Creatures.NM001_Tucklet_v003.NM001_Tucklet_v003.001",
+        "mesh": "rbxassetid://73096187330320",
+        "texture": "rbxassetid://107858757891066"
+      }
+    ],
+    "placeId": 0,
+    "sources": [
+      {
+        "bytes": 10748,
+        "path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient",
+        "counterRepair": false,
+        "blockFactory": false,
+        "eggPreview": true,
+        "approvedFactory": false
+      },
+      {
+        "bytes": 9217,
+        "path": "ServerScriptService.NightmareServer.ProfileService",
+        "counterRepair": false,
+        "blockFactory": false,
+        "eggPreview": false,
+        "approvedFactory": false
+      },
+      {
+        "bytes": 15280,
+        "path": "ServerScriptService.NightmareServer.CollectionService",
+        "counterRepair": false,
+        "blockFactory": false,
+        "eggPreview": false,
+        "approvedFactory": false
+      },
+      {
+        "bytes": 1052,
+        "path": "ServerScriptService.NightmareServer.CreatureModel",
+        "counterRepair": false,
+        "blockFactory": false,
+        "eggPreview": false,
+        "approvedFactory": true
+      }
+    ],
+    "gameId": 0
+  }
+}

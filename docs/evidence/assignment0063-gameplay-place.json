@@ -1,0 +1,27 @@
+{
+  "stage": "place",
+  "response": {
+    "Ok": true,
+    "Message": "Tucklet placed. It now earns 1 Dream Coin per second.",
+    "State": {
+      "Plot": "Plot_01",
+      "Revision": 2,
+      "StarterHatched": true,
+      "Rate": 1,
+      "Coins": 0,
+      "Placements": [
+        "C00000001_12314797418"
+      ],
+      "Creatures": [
+        {
+          "Id": "C00000001_12314797418",
+          "SpeciesId": "NM001",
+          "Bound": true,
+          "Slot": 1
+        }
+      ],
+      "StarterEggAvailable": false,
+      "Ready": true
+    }
+  }
+}

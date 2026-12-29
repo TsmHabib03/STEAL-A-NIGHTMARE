@@ -1,0 +1,182 @@
+[
+  {
+    "path": "blender/models/NM001_Tucklet_v003.blend",
+    "sha256": "E1403DB8AA9D81BE546354AD9811719024DAB59879335FC1C57E6A2847E6320F",
+    "meshes": [
+      {
+        "name": "NM001_Tucklet_v003",
+        "dimensions": [
+          4.980000019073486,
+          3.406787395477295,
+          3.009999990463257
+        ],
+        "vertices": 1296,
+        "triangles": 2572,
+        "uvLayers": [
+          "Cotton"
+        ],
+        "vertexGroups": [
+          "Root",
+          "Puff",
+          "Corner_L",
+          "Corner_R"
+        ]
+      }
+    ],
+    "armatures": [
+      {
+        "name": "NM001_Tucklet_v003_Rig",
+        "bones": [
+          "Root",
+          "Puff",
+          "Corner_L",
+          "Corner_R",
+          "Carry"
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "name": "NM001_Tucklet_Idle_v003",
+        "frameRange": [
+          1.0,
+          97.0
+        ]
+      }
+    ],
+    "images": [
+      {
+        "name": "NM001_Tucklet_v003_Cotton",
+        "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\assets\\monsters\\NM001_Tucklet_v003\\NM001_Tucklet_v003.png",
+        "width": 512,
+        "height": 512,
+        "packed": true
+      }
+    ],
+    "fps": 24,
+    "preserved": true
+  },
+  {
+    "path": "blender/models/Nightmare_Egg_v001.blend",
+    "sha256": "FD3A05785CB4E5D549B06CC99CC3EFA4ECC77A5A6F24018EFE0328733750040E",
+    "meshes": [
+      {
+        "name": "EggMesh",
+        "dimensions": [
+          2.4000000953674316,
+          3.0,
+          2.4000000953674316
+        ],
+        "vertices": 722,
+        "triangles": 1440,
+        "uvLayers": [
+          "Cotton"
+        ],
+        "vertexGroups": []
+      }
+    ],
+    "armatures": [],
+    "actions": [],
+    "images": [
+      {
+        "name": "Nightmare_Egg_v001_Corrected",
+        "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\assets\\eggs\\Nightmare_Egg_v001\\Nightmare_Egg_v001_Cotton.png",
+        "width": 512,
+        "height": 512,
+        "packed": true
+      }
+    ],
+    "fps": 24,
+    "preserved": true
+  },
+  {
+    "path": "blender/exports/NM001_Tucklet_v003.fbx",
+    "sha256": "4F9B5195281E3BECD6DA49B367D87E4EE41B2D050BE9D11C3BB8B652CAE057C9",
+    "meshes": [
+      {
+        "name": "NM001_Tucklet_v003.001",
+        "dimensions": [
+          4.979999542236328,
+          3.406787395477295,
+          3.010000228881836
+        ],
+        "vertices": 1296,
+        "triangles": 2572,
+        "uvLayers": [
+          "Cotton"
+        ],
+        "vertexGroups": [
+          "Root",
+          "Puff",
+          "Corner_L",
+          "Corner_R"
+        ]
+      }
+    ],
+    "armatures": [
+      {
+        "name": "NM001_Tucklet_v003_Rig.001",
+        "bones": [
+          "Root",
+          "Puff",
+          "Corner_L",
+          "Corner_R",
+          "Carry"
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "name": "NM001_Tucklet_v003_Rig.001|NM001_Tucklet_v003.001",
+        "frameRange": [
+          2.0,
+          98.0
+        ]
+      }
+    ],
+    "images": [
+      {
+        "name": "NM001_Tucklet_v003_Cotton.001",
+        "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\blender\\exports\\NM001_Tucklet_v003.fbm\\NM001_Tucklet_v003.png",
+        "width": 512,
+        "height": 512,
+        "packed": true
+      }
+    ],
+    "fps": 24,
+    "preserved": true
+  },
+  {
+    "path": "blender/exports/Nightmare_Egg_v001.fbx",
+    "sha256": "4D7F53E863F7C3D8686893E8150B0C7270A17A4BE9EDC7080E04B862E80201C7",
+    "meshes": [
+      {
+        "name": "EggMesh.003",
+        "dimensions": [
+          2.4000000953674316,
+          3.0,
+          2.4000000953674316
+        ],
+        "vertices": 722,
+        "triangles": 1440,
+        "uvLayers": [
+          "Cotton"
+        ],
+        "vertexGroups": []
+      }
+    ],
+    "armatures": [],
+    "actions": [],
+    "images": [
+      {
+        "name": "Nightmare_Egg_v001_Corrected",
+        "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\blender\\exports\\Nightmare_Egg_v001.fbm\\Nightmare_Egg_v001_Cotton.png",
+        "width": 512,
+        "height": 512,
+        "packed": true
+      }
+    ],
+    "fps": 24,
+    "preserved": true
+  }
+]

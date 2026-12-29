@@ -1,0 +1,32 @@
+{
+  "character": "1.07684565, 6.29631996, 22.8331852, 1, 0, 0, 0, 1, 0, 0, 0, 1",
+  "coinsText": "Dream Coins · 100  (+0/s)",
+  "workspaceInstances": 2469,
+  "mesh": {
+    "id": "rbxassetid://96823394549053",
+    "textureFetch": "Enum.AssetFetchStatus.None",
+    "meshFetch": "Enum.AssetFetchStatus.None",
+    "texture": "rbxassetid://102459974985872"
+  },
+  "state": {
+    "Ok": true,
+    "State": {
+      "Plot": "Plot_01",
+      "Revision": 0,
+      "StarterHatched": false,
+      "Rate": 0,
+      "Coins": 100,
+      "Placements": [],
+      "Creatures": [],
+      "StarterEggAvailable": true,
+      "Ready": true
+    }
+  },
+  "camera": "1.07684565, 11.0310726, 34.9072571, 1, 0, 0, 0, 0.965925932, 0.258819073, 0, -0.258819073, 0.965925932",
+  "cameraType": "Enum.CameraType.Custom",
+  "eggPreview": true,
+  "viewport": "1200, 594.400024",
+  "eggRowVisible": true,
+  "stage": "before-hatch",
+  "rendering": true
+}

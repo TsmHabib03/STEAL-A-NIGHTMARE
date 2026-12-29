@@ -1,0 +1,27 @@
+{
+  "stage": "bound-starter-removal",
+  "response": {
+    "Ok": false,
+    "Message": "Your bound starter cannot be removed from pedestal 1.",
+    "State": {
+      "Plot": "Plot_01",
+      "Revision": 3,
+      "StarterHatched": true,
+      "Rate": 1,
+      "Coins": 81,
+      "Placements": [
+        "C00000001_12314797418"
+      ],
+      "Creatures": [
+        {
+          "Id": "C00000001_12314797418",
+          "SpeciesId": "NM001",
+          "Bound": true,
+          "Slot": 1
+        }
+      ],
+      "StarterEggAvailable": false,
+      "Ready": true
+    }
+  }
+}

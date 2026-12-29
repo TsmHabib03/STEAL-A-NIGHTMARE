@@ -1,0 +1,79 @@
+{
+  "purpose": "Final tested source composition after both fixture corrections",
+  "files": [
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Assignment006-Isolated\\Recovery0061I\\src\\server\\ProfileService.lua",
+      "sha256": "C66E95CA122ABD123C9C676B587EDE1362C8465DA4792EE9BFE92FAE72DEBF26"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Assignment006-Isolated\\src\\shared\\GameConfig.lua",
+      "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment0063-9424d3454a38443890c3cf7d5ba9d27e\\persistence\\DataStoreAdapter.lua",
+      "sha256": "199F7C95C857599B4342EA967B77211B5A465B18A444984F8B98E2DF3379FB17"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment0063-9424d3454a38443890c3cf7d5ba9d27e\\persistence\\MockPersistence.lua",
+      "sha256": "D48A740AB1446F0C481BC55A7F5E11687F386D9CBCC9C8C34855A69CD12B8EF5"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment0063-9424d3454a38443890c3cf7d5ba9d27e\\persistence\\RunUnitTest.lua",
+      "sha256": "2D2682A70AB4792BD66345F9DC8726F538880C8D3D44A8F6BE0309B64763DE80"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment0063-9424d3454a38443890c3cf7d5ba9d27e\\persistence\\SessionMock.lua",
+      "sha256": "056925B073667AED9672EE3649F09682BE7663D190D49CF37CEED95ED7527E24"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment0063-9424d3454a38443890c3cf7d5ba9d27e\\persistence\\StorageConfig.lua",
+      "sha256": "4D0E1541512862630A2040156506D1DB6C95E744204C6A459A4FF6B5B99F07F8"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment0063-9424d3454a38443890c3cf7d5ba9d27e\\persistence\\UnitTestRunner.server.lua",
+      "sha256": "2B8DF5356E64506ECAC192EB4351D95037FE7FC8616CA13FEEA6C6C389C3EEC5"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\src\\server\\ProfileService.lua",
+      "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\economy-recovery\\BarrierAdapter.lua",
+      "sha256": "599286D961A0AFACFFAD445FDD100CF2D56B626ABD7D076AF2B136202F80FFD1"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\economy-recovery\\Fixture.lua",
+      "sha256": "FA2C73B1F03EF93A977A78D664B46B80D57548C36315D242B57E5375C0307A69"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\economy-recovery\\ProfileService_Test.lua",
+      "sha256": "9A2D338F62FF74453218B49856D1B3995A808CB338CCC8E298181E0BDB9FD33E"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\economy-recovery\\TransactionRecovery_Test.lua",
+      "sha256": "8E222CB04393B3446499C2E2B1F6A4E78E4FDC957400FE1140935F1E96B4E911"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\persistence-acceptance\\BuildHarness.ps1",
+      "sha256": "65D8E39EB3F1E3F8E6632FE8F77A977305A13A72065EE0CE968BD31E832B0D74"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\persistence-acceptance\\InspectAssets.py",
+      "sha256": "359FB0303A1D4465B36F167E98398A18BC14788285AF0267B86222B1B1BF8A51"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\persistence-acceptance\\Persistence_Test.lua",
+      "sha256": "304B09005EFAF9AF814366FB7B35B78A26B46F5A170B38FB681FFCD0D1272A01"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\persistence-acceptance\\SessionFixture.lua",
+      "sha256": "8E98C205E5A37EC0C91F6975010F1E8E573001720209EBE8E5F67DA19CB2A732"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\persistence-acceptance\\StoreRegistry.lua",
+      "sha256": "45E65641B012C59AA915EF5269EF7083B92FCEB01992858C80E347BD98C7D25C"
+    }
+  ],
+  "testedArtifactSha256": "523404EF8B91753B1E48D67A792F2F1DACE2596BD22101015593E717606F8750",
+  "seams": "Session modules share a case-scoped BarrierAdapter through StoreRegistry. DataStore constructor is a sentinel. Existing checkpoint timing is a test-only configuration."
+}

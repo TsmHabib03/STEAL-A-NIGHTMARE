@@ -1,0 +1,40 @@
+{
+  "observedState": "economyEdit",
+  "observedAt": "2026-12-29T08:12:48.496Z",
+  "result": {
+    "placeId": 0,
+    "assets": [
+      {
+        "bones": [
+          "Root",
+          "Puff",
+          "Corner_L",
+          "Corner_R",
+          "Carry"
+        ],
+        "path": "ServerStorage.NightmareAssets.Creatures.NM001_Tucklet_v003.NM001_Tucklet_v003.001",
+        "animations": [],
+        "size": [
+          4.980000019073486,
+          3.009999990463257,
+          3.406787633895874
+        ],
+        "mesh": "rbxassetid://73096187330320",
+        "texture": "rbxassetid://107858757891066"
+      },
+      {
+        "bones": [],
+        "path": "ReplicatedStorage.NightmareAssets.Eggs.StarterEgg_v001.EggMesh.003",
+        "animations": [],
+        "size": [
+          2.4000000953674316,
+          3,
+          2.4000000953674316
+        ],
+        "mesh": "rbxassetid://96823394549053",
+        "texture": "rbxassetid://102459974985872"
+      }
+    ],
+    "gameId": 0
+  }
+}

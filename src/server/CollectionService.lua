@@ -171,8 +171,11 @@ local function rebuildDisplays(player: Player)
 		local marker = markerFolder and markerFolder:FindFirstChild(string.format("Pedestal_Position_%02d", slot))
 		if id and marker and marker:IsA("BasePart") then
 			local creature = CreatureModel.Create(id)
+			if not creature then continue end
 			creature.Name = "Displayed_" .. id
-			creature:PivotTo(marker.CFrame * CFrame.new(0, marker.Size.Y / 2 + 1.45, 0))
+			-- The approved template pivot is bottom-center, with its face on local -Z.
+			local markerTop = marker.CFrame * CFrame.new(0, marker.Size.Y / 2, 0)
+			creature:PivotTo(markerTop)
 			creature.Parent = Workspace
 			displays[plot.Name .. ":" .. tostring(slot)] = creature
 		end

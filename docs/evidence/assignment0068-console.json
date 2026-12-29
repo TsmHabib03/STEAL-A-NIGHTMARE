@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "[Roblox][sabuiltin_Assistant.rbxm.Assistant.Packages._Index.AssistantUI.AssistantUI.Actions.ExecuteLuauActions] The execute_luau changed camera type. Resetting from Enum.CameraType.Scriptable back to Enum.CameraType.Custom\nAssistantCommand:26: Stop prior diagnostic tracks\nStack Begin\nScript 'AssistantCommand', Line 26 - function start\nScript 'AssistantCommand', Line 105\nStack End\n[Roblox][sabuiltin_Assistant.rbxm.Assistant.Packages._Index.AssistantUI.AssistantUI.Actions.ExecuteLuauActions] The execute_luau changed camera type. Resetting from Enum.CameraType.Custom back to Enum.CameraType.Scriptable\nAssistantCommand:35: Loaded track required\nStack Begin\nScript 'AssistantCommand', Line 35 - function seek\nScript 'AssistantCommand', Line 1\nStack End"
+    }
+  ],
+  "isError": false
+}

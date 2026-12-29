@@ -1,0 +1,202 @@
+[
+  {
+    "path": "assets/animations/NM001_Tucklet_Breathing_TR_0068_Candidate01/NM001_Tucklet_Breathing_TR_0068_Candidate01.json",
+    "bytes": 227681,
+    "sha256": "BBD2D39CA8758E61EFB99D71D4250F3C95C50A08C1D8EC9B3E24DB800D3E9D51"
+  },
+  {
+    "path": "assets/animations/NM001_Tucklet_Breathing_TR_0068_Candidate01/NM001_Tucklet_Breathing_TR_0068_Candidate01.rbxmx",
+    "bytes": 391603,
+    "sha256": "1727EBB32B090C7272711CA637F50F38AFDA04FC588A38DC1F438ED10F97A7F4"
+  },
+  {
+    "path": "blender/exports/candidates/NM001_Tucklet_Breathing_TR_0068_Candidate01.fbx",
+    "bytes": 148716,
+    "sha256": "A96B216A1A4573BCA503ACCE928826FD98F7E15A378D435B96F1E467E0CF79B7"
+  },
+  {
+    "path": "blender/models/candidates/NM001_Tucklet_Breathing_TR_0068_Candidate01.blend",
+    "bytes": 966444,
+    "sha256": "42C937563F68729782E036F9F0E52D6CFE01670D47AC1D533A874E19668190B6"
+  },
+  {
+    "path": "blender/scripts/TuckletBreathingCandidate0068.py",
+    "bytes": 11667,
+    "sha256": "03EA6260446690E96ED8B014F13CFDA4D3EABF2528DC190C5B115EC210FEE910"
+  },
+  {
+    "path": "docs/evidence/assignment0068-baseline.json",
+    "bytes": 93818,
+    "sha256": "426AAE58B7E4CBA75CDD3A23743D10534B613697CB71463074792171AFACF46E"
+  },
+  {
+    "path": "docs/evidence/assignment0068-binding.json",
+    "bytes": 2317,
+    "sha256": "BA6C2DF795B9AC91D1D1ED6973582A41A08CD0179DB52671B65260D01DC66C6D"
+  },
+  {
+    "path": "docs/evidence/assignment0068-candidate-001.png",
+    "bytes": 231491,
+    "sha256": "70A803962DC289A3CD2BD562EDDB04112FDBA942C11CF5D55FC4C96D24AA5965"
+  },
+  {
+    "path": "docs/evidence/assignment0068-candidate-025.png",
+    "bytes": 232954,
+    "sha256": "C63ACE795D7366FC3FF7EBBA546F4D61F4533B115991C35591BB22542793D43F"
+  },
+  {
+    "path": "docs/evidence/assignment0068-candidate-049.png",
+    "bytes": 233160,
+    "sha256": "4147D164F6D441B380C9A1073D0A57FAB16609CDFB357A42CE07A8BA00B74A92"
+  },
+  {
+    "path": "docs/evidence/assignment0068-candidate-073.png",
+    "bytes": 232879,
+    "sha256": "7A22B5069875493B5EAEFFCC0707022F21F40BC92819763C09B67B38C65F485A"
+  },
+  {
+    "path": "docs/evidence/assignment0068-candidate-097.png",
+    "bytes": 231491,
+    "sha256": "1C0832FFEE68776058325C60A5CEA273C55935F3BCF5A29F09BE95441E77F47F"
+  },
+  {
+    "path": "docs/evidence/assignment0068-console.json",
+    "bytes": 860,
+    "sha256": "0D85C4430A42366ADDA7DC7E505D88C044C1AD0940CDEE4DD65F361A3A7A4AF1"
+  },
+  {
+    "path": "docs/evidence/assignment0068-export-audit.json",
+    "bytes": 490894,
+    "sha256": "3C57EA6E4577251B28F102DD35CAFAA6CD2870DAC2F24EA2A4A84D6621DAB406"
+  },
+  {
+    "path": "docs/evidence/assignment0068-final-contraction-blank.jpg",
+    "bytes": 32008,
+    "sha256": "22EC6CAFDDA16BFFFB994394DF7C63487D37D559D6F4FC9CDC4F4C4227387776"
+  },
+  {
+    "path": "docs/evidence/assignment0068-final-expansion-blank.jpg",
+    "bytes": 31959,
+    "sha256": "6AB43BEAA2E6913C883FAF93E6FB5936CBFFBF2A7BDB81DADB68EC338F40028C"
+  },
+  {
+    "path": "docs/evidence/assignment0068-final-loop-end-blank.jpg",
+    "bytes": 32013,
+    "sha256": "7418708B71409248227ECB448174A9C3CCCE881A27C54B2F6ED31ECC59840877"
+  },
+  {
+    "path": "docs/evidence/assignment0068-final-loop-start-blank.jpg",
+    "bytes": 32018,
+    "sha256": "E3A1985F2A0064D67C4D9B7E108E007FA7CC2B796C0C638FC2415BA99A4B5852"
+  },
+  {
+    "path": "docs/evidence/assignment0068-final-neutral-blank.jpg",
+    "bytes": 31930,
+    "sha256": "5846CF91313668EEF294F879D7C45A90278FDF2146B544CAE9BA4D965A627745"
+  },
+  {
+    "path": "docs/evidence/assignment0068-final-studio-state.json",
+    "bytes": 194,
+    "sha256": "2A40348153521A53D613A95B46111DE11E0796537F953BD5B2AF04224487407F"
+  },
+  {
+    "path": "docs/evidence/assignment0068-original-001.png",
+    "bytes": 231491,
+    "sha256": "11B1D76762D3FD13208D852CD2383455E8E0C41FF4D054FB51E4EAF687C2A7F3"
+  },
+  {
+    "path": "docs/evidence/assignment0068-original-025.png",
+    "bytes": 233180,
+    "sha256": "3451C035A0C32F0B022BA152145F67C33F72BBC32A27F793E7DA65C03EFB9A1C"
+  },
+  {
+    "path": "docs/evidence/assignment0068-original-049.png",
+    "bytes": 234880,
+    "sha256": "5A449620C147D787611569C19C6CF3F329912D0F22CAA46B3FF7CC743467A3A0"
+  },
+  {
+    "path": "docs/evidence/assignment0068-original-073.png",
+    "bytes": 233151,
+    "sha256": "F74E3A5D0209A4486CD2A98A124326FB158848017E9845A36BCD3EA3377759E6"
+  },
+  {
+    "path": "docs/evidence/assignment0068-original-097.png",
+    "bytes": 231491,
+    "sha256": "521FB1CF57063FE639DFF558ADD26D3926BBE53447608E5CA0E37A0CB84090B0"
+  },
+  {
+    "path": "docs/evidence/assignment0068-preliminary-expansion.jpg",
+    "bytes": 355503,
+    "sha256": "7994837B208ABEEC1A82E22AC1CF7B4A5665738FC8BF2C04C51837633C9CD874"
+  },
+  {
+    "path": "docs/evidence/assignment0068-preliminary-neutral.jpg",
+    "bytes": 355427,
+    "sha256": "6AEE63656800E3E15DB11E799A7DA6614229B9348EF6E208979EFC55F04450AB"
+  },
+  {
+    "path": "docs/evidence/assignment0068-runtime.json",
+    "bytes": 29664,
+    "sha256": "1381DB7005277BE8C27027B2E51A141E4CC0F87F8F5073640DBE179B906AC37D"
+  },
+  {
+    "path": "docs/evidence/assignment0068-source-comparison.jpg",
+    "bytes": 128392,
+    "sha256": "F958EF2456FA949CD5EE4F89D4C1FBBF64BA188DCA38820D83D9670622C82CE5"
+  },
+  {
+    "path": "docs/evidence/assignment0068-source-motion.gif",
+    "bytes": 3337492,
+    "sha256": "E39C59EC5758966B2AF788715886002D5788F960645A63DEEDA59F465BAE057F"
+  },
+  {
+    "path": "docs/evidence/assignment0068-tooling.json",
+    "bytes": 2438,
+    "sha256": "E4BEEF87BE55FA8ADD8246C834D21F2E16530D7889D8ECD085B66B6213D8FE32"
+  },
+  {
+    "path": "docs/evidence/assignment0068-unit-investigation.json",
+    "bytes": 6899,
+    "sha256": "4C4FB48C3F30CFF18653B95BFC0C20779DB9A37DF2FD0C7EB908E56B87073CF8"
+  },
+  {
+    "path": "docs/evidence/assignment0068-verification.json",
+    "bytes": 91826,
+    "sha256": "7524774C3CF1A0229ABC66631363A961B640E56631637261E281FF25421C64D0"
+  },
+  {
+    "path": "docs/evidence/assignment0068-video-attempt.json",
+    "bytes": 655,
+    "sha256": "D5AF6C39C44BBADEB29A84D2F6415BFE0DA5E5496C54B7CFE015E3C0A9B69596"
+  },
+  {
+    "path": "tests/tucklet-breathing/BuildSequence.lua",
+    "bytes": 2124,
+    "sha256": "6B38A2B89E719223625093C15FA72E0819EA9C7AE056899B660AC9F978D54154"
+  },
+  {
+    "path": "tests/tucklet-breathing/ComposeComparison.py",
+    "bytes": 1029,
+    "sha256": "5226E97AD3074DB4EBD96A1BE30EA10311D7C7FDD685420C3FFED67972BABEF4"
+  },
+  {
+    "path": "tests/tucklet-breathing/InspectCandidate.py",
+    "bytes": 3489,
+    "sha256": "C5B5DB1DC952B0942D603F8FBE576C89B4202DF36F945EB8C0423D7EF65A0FAD"
+  },
+  {
+    "path": "tests/tucklet-breathing/Preview.lua",
+    "bytes": 4505,
+    "sha256": "65E8ACBD5936A25BE7B495A8C2E4F91D397863AC8BA5DF950B49400D85356628"
+  },
+  {
+    "path": "tests/tucklet-breathing/README.md",
+    "bytes": 5984,
+    "sha256": "F8996A1E45E3A08A8530CA3580384430DB8EA3B57443201F4564E4673BDA7C39"
+  },
+  {
+    "path": "tests/tucklet-breathing/VerifyEvidence.py",
+    "bytes": 8234,
+    "sha256": "1AD06029341B20AE25B777A81B628D10B02D8B3140AD08249F5F01DA4EF49E9E"
+  }
+]

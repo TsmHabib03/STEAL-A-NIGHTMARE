@@ -1,0 +1,281 @@
+{
+  "Descendants": [
+    {
+      "Class": "Folder",
+      "Name": "InitialPoses",
+      "Attributes": []
+    },
+    {
+      "Value": "0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0",
+      "Class": "CFrameValue",
+      "Name": "NM001_Tucklet_v003.001_Composited",
+      "Attributes": []
+    },
+    {
+      "Value": "0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0",
+      "Class": "CFrameValue",
+      "Name": "NM001_Tucklet_v003.001_Original",
+      "Attributes": []
+    },
+    {
+      "Value": "0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0",
+      "Class": "CFrameValue",
+      "Name": "NM001_Tucklet_v003.001_Initial",
+      "Attributes": []
+    },
+    {
+      "Value": "0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0",
+      "Class": "CFrameValue",
+      "Name": "NM001_Tucklet_v003_Rig.001_Composited",
+      "Attributes": []
+    },
+    {
+      "Value": "0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0",
+      "Class": "CFrameValue",
+      "Name": "NM001_Tucklet_v003_Rig.001_Original",
+      "Attributes": []
+    },
+    {
+      "Value": "0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0",
+      "Class": "CFrameValue",
+      "Name": "NM001_Tucklet_v003_Rig.001_Initial",
+      "Attributes": []
+    },
+    {
+      "Value": "0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1",
+      "Class": "CFrameValue",
+      "Name": "Root_Composited",
+      "Attributes": []
+    },
+    {
+      "Value": "0, 0, 0, 1, 0, -0, 0, 0, 1, 0, -1, 0",
+      "Class": "CFrameValue",
+      "Name": "Root_Original",
+      "Attributes": []
+    },
+    {
+      "Value": "0, 0, 0, 1, 0, -0, 0, 0, 1, 0, -1, 0",
+      "Class": "CFrameValue",
+      "Name": "Root_Initial",
+      "Attributes": []
+    },
+    {
+      "Value": "0, 40, 6.55651093e-06, 1, 0, 0, 0, 1, 0, 0, 0, 1",
+      "Class": "CFrameValue",
+      "Name": "Puff_Composited",
+      "Attributes": []
+    },
+    {
+      "Value": "-4.8985872e-15, 40, 3.96839823e-08, 1, 0, 0, 0, 1, 0, 0, 0, 1",
+      "Class": "CFrameValue",
+      "Name": "Puff_Original",
+      "Attributes": []
+    },
+    {
+      "Value": "-4.8985872e-15, 40, 3.96839823e-08, 1, 0, 0, 0, 1, 0, 0, 0, 1",
+      "Class": "CFrameValue",
+      "Name": "Puff_Initial",
+      "Attributes": []
+    },
+    {
+      "Value": "189.999969, 20.0000153, -109.999977, 0.873331189, -0.304770589, -0.380009949, 0.380009949, 0.914320052, 0.140040278, 0.304770589, -0.266709089, 0.914320052",
+      "Class": "CFrameValue",
+      "Name": "Corner_L_Composited",
+      "Attributes": []
+    },
+    {
+      "Value": "189.999969, 19.9999981, -109.999977, 0.873331189, -0.304770589, -0.380009949, 0.380009949, 0.914320052, 0.140040278, 0.304770589, -0.266709089, 0.914320052",
+      "Class": "CFrameValue",
+      "Name": "Corner_L_Original",
+      "Attributes": []
+    },
+    {
+      "Value": "189.999969, 19.9999981, -109.999977, 0.873331189, -0.304770589, -0.380009949, 0.380009949, 0.914320052, 0.140040278, 0.304770589, -0.266709089, 0.914320052",
+      "Class": "CFrameValue",
+      "Name": "Corner_L_Initial",
+      "Attributes": []
+    },
+    {
+      "Value": "-189.999969, 20.0000153, -109.999977, 0.873331189, 0.304770589, 0.380009949, -0.380009949, 0.914320052, 0.140040278, -0.304770589, -0.266709089, 0.914320052",
+      "Class": "CFrameValue",
+      "Name": "Corner_R_Composited",
+      "Attributes": []
+    },
+    {
+      "Value": "-189.999969, 19.9999981, -109.999977, 0.873331189, 0.304770589, 0.380009949, -0.380009949, 0.914320052, 0.140040278, -0.304770589, -0.266709089, 0.914320052",
+      "Class": "CFrameValue",
+      "Name": "Corner_R_Original",
+      "Attributes": []
+    },
+    {
+      "Value": "-189.999969, 19.9999981, -109.999977, 0.873331189, 0.304770589, 0.380009949, -0.380009949, 0.914320052, 0.140040278, -0.304770589, -0.266709089, 0.914320052",
+      "Class": "CFrameValue",
+      "Name": "Corner_R_Initial",
+      "Attributes": []
+    },
+    {
+      "Value": "0, 140, 2.27689743e-05, 1, 0, 0, 0, 1, 0, 0, 0, 1",
+      "Class": "CFrameValue",
+      "Name": "Carry_Composited",
+      "Attributes": []
+    },
+    {
+      "Value": "-1.71450548e-14, 140, -3.99195415e-08, 1, 0, 0, 0, 1, 0, 0, 0, 1",
+      "Class": "CFrameValue",
+      "Name": "Carry_Original",
+      "Attributes": []
+    },
+    {
+      "Value": "-1.71450548e-14, 140, -3.99195415e-08, 1, 0, 0, 0, 1, 0, 0, 0, 1",
+      "Class": "CFrameValue",
+      "Name": "Carry_Initial",
+      "Attributes": []
+    },
+    {
+      "Class": "AnimationController",
+      "Name": "AnimationController",
+      "Attributes": []
+    },
+    {
+      "Class": "Animator",
+      "Name": "Animator",
+      "Attributes": []
+    },
+    {
+      "Value": "nil",
+      "Class": "ObjectValue",
+      "Name": "AnimSaves",
+      "Attributes": []
+    },
+    {
+      "Class": "MeshPart",
+      "Name": "NM001_Tucklet_v003.001",
+      "Attributes": []
+    },
+    {
+      "Class": "Bone",
+      "Name": "Root",
+      "Attributes": []
+    },
+    {
+      "Class": "Bone",
+      "Name": "Puff",
+      "Attributes": []
+    },
+    {
+      "Class": "Bone",
+      "Name": "Corner_R",
+      "Attributes": []
+    },
+    {
+      "Class": "Bone",
+      "Name": "Carry",
+      "Attributes": []
+    },
+    {
+      "Class": "Bone",
+      "Name": "Corner_L",
+      "Attributes": []
+    }
+  ],
+  "ControllerAttributes": [],
+  "ModelScale": 0.009999999776482582,
+  "ModelAttributes": {
+    "RBX_ReimportId": "fe01f882-7a45-40fe-8e63-9efd20393de4",
+    "SpeciesId": "NM001",
+    "CreatureId": "C00000001_12314797418"
+  },
+  "Pose": [
+    0.0026184250600636005,
+    0.06286411732435226,
+    -0.0023516579531133175,
+    0.999999463558197,
+    -0.0010358592262491584,
+    -0.000003129625611109077,
+    0.0010358592262491584,
+    0.9999812245368958,
+    0.006042512599378824,
+    -0.000003129625611109077,
+    -0.006042512599378824,
+    0.9999817609786987
+  ],
+  "Actual": {
+    "Bones": {
+      "Puff": [
+        0.0000261686018347973,
+        0.0006286411662586033,
+        -0.00002352104456804227,
+        0.9999995231628418,
+        -0.0009495379053987563,
+        -0.000002868824594770558,
+        0.0009495379053987563,
+        0.9999812841415405,
+        0.006042513996362686,
+        -0.000002868824594770558,
+        -0.006042513996362686,
+        0.9999817609786987
+      ],
+      "Corner_R": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Carry": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Corner_L": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Root": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "Time": 2,
+    "Priority": "Enum.AnimationPriority.Idle",
+    "Length": 4,
+    "Looped": true,
+    "Playing": true
+  }
+}

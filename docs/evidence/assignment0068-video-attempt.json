@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"status\":\"completed\",\"warnings\":[],\"recording_id\":\"wob-29040000057\",\"artifacts\":{\"manifest\":\"C:\\\\Users\\\\Habib\\\\AppData\\\\Local\\\\Roblox\\\\tmp-capture-storage\\\\mcp\\\\0C90EDBE-F223-4CCF-AD97-B65A99271DE6\\\\manifest.json\",\"frame_times\":\"C:\\\\Users\\\\Habib\\\\AppData\\\\Local\\\\Roblox\\\\tmp-capture-storage\\\\mcp\\\\0C90EDBE-F223-4CCF-AD97-B65A99271DE6\\\\pts.json\",\"video\":\"C:\\\\Users\\\\Habib\\\\AppData\\\\Local\\\\Roblox\\\\tmp-capture-storage\\\\mcp\\\\0C90EDBE-F223-4CCF-AD97-B65A99271DE6\\\\wob-29040000057.mp4\"}}"
+    }
+  ],
+  "isError": false
+}

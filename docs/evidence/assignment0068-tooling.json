@@ -1,0 +1,30 @@
+{
+  "build": {
+    "chunk_id": "05c6ce",
+    "wall_time_seconds": 1.3705093,
+    "exit_code": 0,
+    "original_token_count": 22,
+    "output": "Building project 'STEAL-A-NIGHTMARE'\nBuilt project to assignment0068-source-build.rbxl\n"
+  },
+  "inspector": {
+    "chunk_id": "77fa3b",
+    "wall_time_seconds": 0.8677787,
+    "exit_code": 0,
+    "original_token_count": 142,
+    "output": "test_lz4 (test_inspect_rbxl.InspectionTests.test_lz4) ... ok\r\ntest_missing_source_rejected (test_inspect_rbxl.InspectionTests.test_missing_source_rejected) ... ok\r\ntest_truncation_rejected (test_inspect_rbxl.InspectionTests.test_truncation_rejected) ... ok\r\ntest_uncompressed (test_inspect_rbxl.InspectionTests.test_uncompressed) ... ok\r\ntest_xml (test_inspect_rbxl.InspectionTests.test_xml) ... ok\r\ntest_zstd (test_inspect_rbxl.InspectionTests.test_zstd) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 6 tests in 0.006s\r\n\r\nOK\r\n"
+  },
+  "secretScan": {
+    "chunk_id": "04e61d",
+    "wall_time_seconds": 3.7864294,
+    "exit_code": 0,
+    "original_token_count": 20,
+    "output": "7:10PM INF scanned ~146004680 bytes (146 MB) in 2.46s\n7:10PM INF no leaks found\n"
+  },
+  "verify": {
+    "chunk_id": "a28bef",
+    "wall_time_seconds": 1.5198760999999998,
+    "exit_code": 0,
+    "original_token_count": 258,
+    "output": "PASS All tracked baseline bytes preserved except two documented status updates\r\nPASS Concurrent QA, audit, design and images preserved\r\nPASS Disposable file equals FULLMAP\r\nPASS Candidate has correct identity, source provenance, timing and static fingerprint\r\nPASS All 485 XML poses decode to desired JSON offsets with canonical-scale compensation\r\nPASS Only Puff moves and both clip endpoints are neutral\r\nPASS Read-only reinspection confirms preserved mesh topology, coordinates, UVs, weights and rest rig\r\nPASS Blend and reimported FBX contain supported motion, identity scale and exact mesh loop closure\r\nPASS Normal hatch and placement succeeded without injected economy state\r\nPASS Six bounded Play loops moved Puff, retained the pivot and returned near neutral at every seam\r\nPASS Corrected actual Play peak and temporary clip match desired transforms\r\nPASS Cleanup and continued-income/alignment regression passed\r\nPASS New Python scripts parse successfully\r\n13 checks passed. Visual approval is a separate human review.\r\n"
+  }
+}

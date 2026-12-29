@@ -18,6 +18,8 @@ FULLMAP already embeds the earlier isolated proposal and mock test controls. Roo
 
 ## Authoritative development workflow
 
+[Assignment 006.7](docs/ASSIGNMENT_006_7_TUCKLET_IDLE_ANIMATION_RUNTIME_REPORT.md) confirms that the approved idle contains scale-only breathing, which the saved Roblox clip loses. Independent client and server Play probes load and loop the clip while all five bones remain static. Hatch, placement, display bounds and continuing income pass the local regression. Faithful supported motion and spawn-time playback remain **BLOCKED**. Approved assets, root source and FULLMAP remain unchanged.
+
 [Assignment 006.6](docs/ASSIGNMENT_006_6_PERSISTENCE_PRODUCTION_READINESS.md) adds unpromoted budget-aware income batching under `Assignment006-Isolated/Readiness0066`. Both fresh passes retain recovery 50/50, existing regressions 25/25 and closure 35/35, with 33/33 new cases and zero test timeouts. The six-profile native-shaped simulation conserves exact income using 158 UpdateAsync calls over six virtual minutes including drain. Historical controls remain 36/50, remediated assertions 24/25 and readiness 7/8. P10 completion semantics and J06 unproven legacy data are explicitly reconciled. Production caller integration, real backend verification and supported idle animation conversion remain **BLOCKED**. Root source and FULLMAP are unchanged. Do not integrate this candidate. [Assignment 006.5](docs/ASSIGNMENT_006_5_CRITICAL_PERSISTENCE_CLOSURE.md) remains the preceding baseline.
 
 - `main` is the primary development branch. `origin/main` is its GitHub upstream. Preserve history and use ordinary reviewed pushes. Never force-push.

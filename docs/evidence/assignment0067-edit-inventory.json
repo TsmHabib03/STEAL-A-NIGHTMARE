@@ -1,0 +1,62 @@
+{
+  "EmbeddedScripts": [
+    {
+      "PlaybackReference": false,
+      "Path": "StarterPlayer.StarterPlayerScripts.NightmareClient.NightmareClient"
+    },
+    {
+      "PlaybackReference": false,
+      "Path": "StarterPlayer.StarterPlayerScripts.DreamyardLocalArt"
+    },
+    {
+      "PlaybackReference": false,
+      "Path": "ReplicatedStorage.NightmareShared.CreatureDefinitions"
+    },
+    {
+      "PlaybackReference": false,
+      "Path": "ReplicatedStorage.NightmareShared.GameConfig"
+    },
+    {
+      "PlaybackReference": false,
+      "Path": "ServerScriptService.NightmareServer.DataStoreAdapter"
+    },
+    {
+      "PlaybackReference": false,
+      "Path": "ServerScriptService.NightmareServer.ProfileService"
+    },
+    {
+      "PlaybackReference": false,
+      "Path": "ServerScriptService.NightmareServer.StorageConfig"
+    },
+    {
+      "PlaybackReference": false,
+      "Path": "ServerScriptService.NightmareServer.NightmareServer"
+    },
+    {
+      "PlaybackReference": false,
+      "Path": "ServerScriptService.NightmareServer.MockPersistence"
+    },
+    {
+      "PlaybackReference": false,
+      "Path": "ServerScriptService.NightmareServer.CollectionService"
+    },
+    {
+      "PlaybackReference": false,
+      "Path": "ServerScriptService.NightmareServer.CreatureModel"
+    },
+    {
+      "PlaybackReference": false,
+      "Path": "ServerScriptService.DreamyardLocalArt"
+    },
+    {
+      "PlaybackReference": false,
+      "Path": "ServerStorage.DreamyardReview"
+    }
+  ],
+  "StorageConfig": "--!strict\n-- Persistence selection is deliberately independent from gameplay balance/config.\nreturn table.freeze({\n\tAdapter = \"Mock\", -- DataStore adapter is implemented but must remain unselected until isolated approval.\n\tDataStoreName = \"SAN_Profile_v1\",\n\tKeyPrefix = \"User_\",\n\tLeaseSeconds = 120,\n\tSaveDebounceSeconds = 10,\n\tCheckpointSeconds = 60,\n\tRetryLimit = 4,\n\tRetryBaseSeconds = 0.25,\n})\n",
+  "Template": "ServerStorage.NightmareAssets.Creatures.NM001_Tucklet_v003",
+  "GameId": 0,
+  "PlaceId": 0,
+  "TemporarySequenceAbsent": true,
+  "AnimationReferences": []
+}

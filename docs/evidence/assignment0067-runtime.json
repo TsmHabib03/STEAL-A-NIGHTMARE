@@ -1,0 +1,395 @@
+{
+  "initial": [
+    {
+      "Ok": true,
+      "State": {
+        "Plot": "Plot_01",
+        "Revision": 0,
+        "StarterHatched": false,
+        "Rate": 0,
+        "Coins": 100,
+        "Placements": [],
+        "Creatures": [],
+        "StarterEggAvailable": true,
+        "Ready": true
+      }
+    }
+  ],
+  "hatch": [
+    {
+      "Ok": true,
+      "Message": "Starter Egg hatched. Your guaranteed Common Tucklet is ready.",
+      "State": {
+        "Plot": "Plot_01",
+        "Revision": 1,
+        "StarterHatched": true,
+        "Rate": 0,
+        "Coins": 0,
+        "Placements": [],
+        "Creatures": [
+          {
+            "Id": "C00000001_12314797418",
+            "SpeciesId": "NM001",
+            "Bound": true
+          }
+        ],
+        "StarterEggAvailable": false,
+        "Ready": true
+      }
+    }
+  ],
+  "place": [
+    {
+      "Ok": true,
+      "Message": "Tucklet placed. It now earns 1 Dream Coin per second.",
+      "State": {
+        "Plot": "Plot_01",
+        "Revision": 2,
+        "StarterHatched": true,
+        "Rate": 1,
+        "Coins": 0,
+        "Placements": [
+          "C00000001_12314797418"
+        ],
+        "Creatures": [
+          {
+            "Id": "C00000001_12314797418",
+            "SpeciesId": "NM001",
+            "Bound": true,
+            "Slot": 1
+          }
+        ],
+        "StarterEggAvailable": false,
+        "Ready": true
+      }
+    }
+  ],
+  "server-final": [
+    {
+      "Status": "Complete",
+      "Result": {
+        "BoneMaximumDelta": {
+          "Puff": 0,
+          "Corner_R": 0,
+          "Corner_L": 0,
+          "Carry": 0,
+          "Root": 0
+        },
+        "DidLoopEvents": 2,
+        "Elapsed": 8.260100200001034,
+        "WorldMaximumDelta": {
+          "Puff": 0,
+          "Corner_R": 0,
+          "Corner_L": 0,
+          "Carry": 0,
+          "Root": 0
+        },
+        "Poses": {
+          "Puff": {
+            "MinimumWeight": 1,
+            "MaximumWeight": 1,
+            "Count": 97,
+            "MaximumDelta": 3.552713678800501e-15
+          },
+          "Corner_R": {
+            "MinimumWeight": 1,
+            "MaximumWeight": 1,
+            "Count": 97,
+            "MaximumDelta": 0
+          },
+          "Carry": {
+            "MinimumWeight": 1,
+            "MaximumWeight": 1,
+            "Count": 97,
+            "MaximumDelta": 0
+          },
+          "Root": {
+            "MinimumWeight": 1,
+            "MaximumWeight": 1,
+            "Count": 97,
+            "MaximumDelta": 0
+          },
+          "Corner_L": {
+            "MinimumWeight": 1,
+            "MaximumWeight": 1,
+            "Count": 97,
+            "MaximumDelta": 0
+          }
+        },
+        "Tracks": [
+          {
+            "Time": 0.22499582171440125,
+            "Weight": 1,
+            "Priority": "Enum.AnimationPriority.Idle",
+            "Length": 3.999999761581421,
+            "Looped": true,
+            "Playing": true
+          }
+        ],
+        "PoseHierarchy": [
+          {
+            "Name": "Root",
+            "Parent": "Keyframe"
+          },
+          {
+            "Name": "Puff",
+            "Parent": "Root"
+          },
+          {
+            "Name": "Corner_L",
+            "Parent": "Root"
+          },
+          {
+            "Name": "Corner_R",
+            "Parent": "Root"
+          },
+          {
+            "Name": "Carry",
+            "Parent": "Root"
+          }
+        ],
+        "Keyframes": 97,
+        "Side": "Server",
+        "OriginalTracks": [],
+        "DeltaSelfTest": true,
+        "Samples": 491,
+        "TimeWraps": 2,
+        "Uploaded": false,
+        "Bones": [
+          {
+            "Name": "Root",
+            "Parent": "NM001_Tucklet_v003.001"
+          },
+          {
+            "Name": "Puff",
+            "Parent": "Root"
+          },
+          {
+            "Name": "Corner_L",
+            "Parent": "Root"
+          },
+          {
+            "Name": "Corner_R",
+            "Parent": "Root"
+          },
+          {
+            "Name": "Carry",
+            "Parent": "Root"
+          }
+        ],
+        "TemporaryStudioRegistration": true,
+        "ClipDuration": 3.999999761581421,
+        "Model": "Workspace.Displayed_C00000001_12314797418",
+        "MinimumTime": 0.008329153060913086,
+        "SavedPriority": "Enum.AnimationPriority.Action",
+        "MaximumTime": 3.9999969005584717,
+        "SavedLoop": true
+      }
+    }
+  ],
+  "client-final": [
+    {
+      "Playback": {
+        "Status": "Complete",
+        "Result": {
+          "BoneMaximumDelta": {
+            "Puff": 0,
+            "Corner_R": 0,
+            "Carry": 0,
+            "Root": 0,
+            "Corner_L": 0
+          },
+          "DidLoopEvents": 2,
+          "Elapsed": 8.25093410000045,
+          "WorldMaximumDelta": {
+            "Puff": 0,
+            "Corner_R": 0,
+            "Carry": 0,
+            "Root": 0,
+            "Corner_L": 0
+          },
+          "Poses": {
+            "Puff": {
+              "MinimumWeight": 1,
+              "MaximumWeight": 1,
+              "Count": 97,
+              "MaximumDelta": 0
+            },
+            "Corner_R": {
+              "MinimumWeight": 1,
+              "MaximumWeight": 1,
+              "Count": 97,
+              "MaximumDelta": 0
+            },
+            "Carry": {
+              "MinimumWeight": 1,
+              "MaximumWeight": 1,
+              "Count": 97,
+              "MaximumDelta": 0
+            },
+            "Root": {
+              "MinimumWeight": 1,
+              "MaximumWeight": 1,
+              "Count": 97,
+              "MaximumDelta": 0
+            },
+            "Corner_L": {
+              "MinimumWeight": 1,
+              "MaximumWeight": 1,
+              "Count": 97,
+              "MaximumDelta": 0
+            }
+          },
+          "Tracks": [
+            {
+              "Time": 0.12499820441007614,
+              "Weight": 1,
+              "Priority": "Enum.AnimationPriority.Idle",
+              "Length": 3.999999761581421,
+              "Looped": true,
+              "Playing": true
+            }
+          ],
+          "PoseHierarchy": [
+            {
+              "Name": "Root",
+              "Parent": "Keyframe"
+            },
+            {
+              "Name": "Puff",
+              "Parent": "Root"
+            },
+            {
+              "Name": "Corner_L",
+              "Parent": "Root"
+            },
+            {
+              "Name": "Corner_R",
+              "Parent": "Root"
+            },
+            {
+              "Name": "Carry",
+              "Parent": "Root"
+            }
+          ],
+          "Keyframes": 97,
+          "Side": "Client",
+          "OriginalTracks": [],
+          "DeltaSelfTest": true,
+          "Samples": 451,
+          "TimeWraps": 2,
+          "Uploaded": false,
+          "Bones": [
+            {
+              "Name": "Root",
+              "Parent": "NM001_Tucklet_v003.001"
+            },
+            {
+              "Name": "Corner_R",
+              "Parent": "Root"
+            },
+            {
+              "Name": "Carry",
+              "Parent": "Root"
+            },
+            {
+              "Name": "Corner_L",
+              "Parent": "Root"
+            },
+            {
+              "Name": "Puff",
+              "Parent": "Root"
+            }
+          ],
+          "TemporaryStudioRegistration": true,
+          "ClipDuration": 3.999999761581421,
+          "Model": "Workspace.Displayed_C00000001_12314797418",
+          "MinimumTime": 0.008331537246704102,
+          "SavedPriority": "Enum.AnimationPriority.Action",
+          "MaximumTime": 3.991665840148926,
+          "SavedLoop": true
+        }
+      },
+      "Validation": [
+        {
+          "Valid": false,
+          "Name": "Missing model",
+          "Reason": "Placed Model required"
+        },
+        {
+          "Valid": false,
+          "Name": "Missing sequence",
+          "Reason": "KeyframeSequence missing or invalid"
+        },
+        {
+          "Valid": false,
+          "Name": "Wrong reference class",
+          "Reason": "KeyframeSequence missing or invalid"
+        },
+        {
+          "Valid": true,
+          "Name": "Valid references"
+        },
+        {
+          "Valid": false,
+          "Name": "Missing animator",
+          "Reason": "Animator missing"
+        }
+      ]
+    }
+  ],
+  "cleanup": [
+    {
+      "PedestalGap": 0,
+      "RemovedTemporarySequence": true,
+      "RemainingTracks": 0,
+      "Size": [
+        4.980000019073486,
+        3.010000228881836,
+        3.406787633895874
+      ]
+    }
+  ],
+  "final-state": [
+    {
+      "Ok": true,
+      "State": {
+        "Plot": "Plot_01",
+        "Revision": 5,
+        "StarterHatched": true,
+        "Rate": 1,
+        "Coins": 193,
+        "Placements": [
+          "C00000001_12314797418"
+        ],
+        "Creatures": [
+          {
+            "Id": "C00000001_12314797418",
+            "SpeciesId": "NM001",
+            "Bound": true,
+            "Slot": 1
+          }
+        ],
+        "StarterEggAvailable": false,
+        "Ready": true
+      }
+    }
+  ],
+  "visual-diagnostic": [
+    {
+      "Gui": [],
+      "Camera": "0, 10.3486814, -89.8585434, -0.99999994, 0, 0, 0, 0.948683321, 0.316227794, 0, 0.316227764, -0.948683381",
+      "Raycast": "Workspace.TsmHabib0328.BoySpaceHair.Handle",
+      "Parts": [
+        {
+          "Transparency": 0,
+          "Name": "NM001_Tucklet_v003.001",
+          "Position": "15, 3.505000114440918, -82",
+          "LocalTransparency": 0,
+          "Mesh": "rbxassetid://73096187330320",
+          "Size": "4.980000019073486, 3.009999990463257, 3.406787633895874"
+        }
+      ]
+    }
+  ]
+}

@@ -18,6 +18,8 @@ FULLMAP already embeds the earlier isolated proposal and mock test controls. Roo
 
 ## Authoritative development workflow
 
+[Assignment 006.4](docs/ASSIGNMENT_006_4_PERSISTENCE_RELIABILITY_REPORT.md) adds isolated lifecycle and adapter remediation under `Assignment006-Isolated/Reliability0064`. Recovery passes 50/50 and the 25 new cases pass in both fresh-Play runs. Isolated adapter checks pass 7/8. The unchanged I/root persistence controls remain 36/50, and the remediated subject passes 23/25 original persistence assertions. Crash-safe acknowledged income, legacy receipt migration, lifecycle acceptance and visible runtime idle remain **BLOCKED**. Root persistence and FULLMAP are unchanged. Do not integrate this candidate.
+
 - `main` is the primary development branch. `origin/main` is its GitHub upstream. Preserve history and use ordinary reviewed pushes. Never force-push.
 - The main playable scene is the root FULLMAP file linked above. Gameplay source lives in `src/server`, `src/client` and `src/shared`, mapped by `default.project.json`. The source-only build does not recreate Studio-owned scene assets.
 - Approved creature source is `blender/models/NM001_Tucklet_v003.blend`, its interchange file is `blender/exports/NM001_Tucklet_v003.fbx`, and its atlas is under `assets/monsters/NM001_Tucklet_v003`. Approved egg source is `blender/models/Nightmare_Egg_v001.blend`, with matching exports and `assets/eggs/Nightmare_Egg_v001`. Retain rig, action and `.fbm` dependencies. Reuse these assets.

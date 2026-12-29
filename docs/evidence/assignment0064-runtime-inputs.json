@@ -1,0 +1,128 @@
+{
+  "purpose": "006.4 isolated remediation with unchanged root and I persistence controls",
+  "builtAtUtc": "2026-12-29T08:54:44.9672725Z",
+  "subjects": {
+    "Recovery": "Reliability0064 plus unchanged production negative control",
+    "Review": "Reliability0064 service and isolated adapters",
+    "RemediatedPersistence": "Reliability0064 with barrier store",
+    "Persistence": "unchanged I Candidate and actual Root"
+  },
+  "files": [
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Assignment006-Isolated\\Recovery0061I\\src\\server\\ProfileService.lua",
+      "sha256": "C66E95CA122ABD123C9C676B587EDE1362C8465DA4792EE9BFE92FAE72DEBF26"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Assignment006-Isolated\\Reliability0064\\src\\server\\DataStoreAdapter.lua",
+      "sha256": "0B16B6C37A3A441FA53402E6EFE49FDFA44D818D4B932E8D41A59C504D29A0EA"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Assignment006-Isolated\\Reliability0064\\src\\server\\MockPersistence.lua",
+      "sha256": "587006CAC68A0E936D6AAA0A69600FBF7ABD18410FD948E836EDC99A29B12A5C"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Assignment006-Isolated\\Reliability0064\\src\\server\\ProfileService.lua",
+      "sha256": "B7E396988EEB5E5F9E0E4C55E68DF733DF1E0A9089B41F2AD9CB540E5E987F47"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\Assignment006-Isolated\\src\\shared\\GameConfig.lua",
+      "sha256": "CD65E733A33B5D1EB103D1806F4D538C2B0BF8CC79DFA41968570FCD7B304FE8"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment0064-c1b918e6b68d43318763414e5aa208b8\\final-drained\\DataStoreAdapter.lua",
+      "sha256": "199F7C95C857599B4342EA967B77211B5A465B18A444984F8B98E2DF3379FB17"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment0064-c1b918e6b68d43318763414e5aa208b8\\final-drained\\harness.project.json",
+      "sha256": "8B85DA3C3E05A49F209CF33C2B35988D5DDC7254CD7B7D6409B698720891A6D3"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment0064-c1b918e6b68d43318763414e5aa208b8\\final-drained\\MockPersistence.lua",
+      "sha256": "D48A740AB1446F0C481BC55A7F5E11687F386D9CBCC9C8C34855A69CD12B8EF5"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment0064-c1b918e6b68d43318763414e5aa208b8\\final-drained\\NativeWrapper.lua",
+      "sha256": "09C209803CB049E03683E18882D223BC21DCE700C5CC65C63192996E281BD122"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment0064-c1b918e6b68d43318763414e5aa208b8\\final-drained\\RemediatedPersistence_Test.lua",
+      "sha256": "D681DFE4BE1F453A8D1A6501ED02EB1EF8E729099DC85F76EC155F84A3752228"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment0064-c1b918e6b68d43318763414e5aa208b8\\final-drained\\Review_Test.lua",
+      "sha256": "8CB50BBD3DA8078C892951773CEEE39E83C27D318A5BC4CFBC8221E89171EE1B"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment0064-c1b918e6b68d43318763414e5aa208b8\\final-drained\\RunUnitTest.lua",
+      "sha256": "3EC3871996D8D672F25F9AC55F4B952C77F7F9E12430B0C85344AA57F5E58566"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment0064-c1b918e6b68d43318763414e5aa208b8\\final-drained\\SessionMock.lua",
+      "sha256": "056925B073667AED9672EE3649F09682BE7663D190D49CF37CEED95ED7527E24"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment0064-c1b918e6b68d43318763414e5aa208b8\\final-drained\\StorageConfig.lua",
+      "sha256": "4D0E1541512862630A2040156506D1DB6C95E744204C6A459A4FF6B5B99F07F8"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\scratch\\assignment0064-c1b918e6b68d43318763414e5aa208b8\\final-drained\\UnitTestRunner.server.lua",
+      "sha256": "2B8DF5356E64506ECAC192EB4351D95037FE7FC8616CA13FEEA6C6C389C3EEC5"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\src\\server\\ProfileService.lua",
+      "sha256": "A94DD5F738C7456ED63F18A08D9FCDBC5434B96AA70752980112D129ECE7F015"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\economy-readiness\\Review_Test.lua",
+      "sha256": "DC6FE2C2E9D4BC64C654072B4DD226FEBEE3F8D614DB21E378AB277454B32A85"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\economy-recovery\\BarrierAdapter.lua",
+      "sha256": "599286D961A0AFACFFAD445FDD100CF2D56B626ABD7D076AF2B136202F80FFD1"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\economy-recovery\\BuildHarness.ps1",
+      "sha256": "7C02ECDC15A96209E2D15F846FE904FE324CC5CACE925CE83F0AAC1BCE56AF0A"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\economy-recovery\\Fixture.lua",
+      "sha256": "FA2C73B1F03EF93A977A78D664B46B80D57548C36315D242B57E5375C0307A69"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\economy-recovery\\ProfileService_Test.lua",
+      "sha256": "9A2D338F62FF74453218B49856D1B3995A808CB338CCC8E298181E0BDB9FD33E"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\economy-recovery\\TransactionRecovery_Test.lua",
+      "sha256": "8E222CB04393B3446499C2E2B1F6A4E78E4FDC957400FE1140935F1E96B4E911"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\persistence-acceptance\\BuildHarness.ps1",
+      "sha256": "298ABC10672DC54ACCB63D074EAE090D6493229943DC541EBCDF40672323D7F9"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\persistence-acceptance\\Persistence_Test.lua",
+      "sha256": "304B09005EFAF9AF814366FB7B35B78A26B46F5A170B38FB681FFCD0D1272A01"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\persistence-acceptance\\StoreRegistry.lua",
+      "sha256": "45E65641B012C59AA915EF5269EF7083B92FCEB01992858C80E347BD98C7D25C"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\persistence-reliability\\BuildHarness.ps1",
+      "sha256": "E76ECBFD32221BD15D3E5273AFFAD6B81BBCA88629590431F2F7F6235839D62A"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\persistence-reliability\\FakeStore.lua",
+      "sha256": "C5E2D3CC6527919CE4ADC49A268D1CC85A1808002C9F51D4C0BF22DA60FD6061"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\persistence-reliability\\Reliability_Test.lua",
+      "sha256": "D01FAD39BDF8F01A82B54A8C5F2A85CF7071FF8512ACFF17ADCF59B0DE9B19A0"
+    },
+    {
+      "path": "C:\\Users\\Habib\\STEAL-A-NIGHTMARE\\tests\\persistence-reliability\\SessionFixture.lua",
+      "sha256": "A35B147C1FFB4507B1D3B6BEEFC8CBDF488024CE44D5713A44C2F734BA11DB3B"
+    }
+  ]
+}

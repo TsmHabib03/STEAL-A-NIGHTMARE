@@ -1,5 +1,15 @@
 # Decision log
 
+## Assignment 006.4 isolated reliability remediation · 2026-12-29
+
+The owner authorized persistence investigation, isolated remediation, repeated regression, approved-asset runtime investigation and an ordinary commit/push to existing origin/main from `2386167`. Publication, asset upload, live DataStore access, protected-snapshot changes and economy integration without acceptance remain prohibited.
+
+The [006.4 report](ASSIGNMENT_006_4_PERSISTENCE_RELIABILITY_REPORT.md) records a new isolated service and consistent adapter callbacks. The candidate fences pending Load publication, reports incomplete shutdown, retains failed cleanup identities and handles released writers, metadata and callback replay. Both recorded fresh-Play runs pass recovery 50/50 and new cases 25/25. Adapter checks pass 7/8, the unchanged I/root persistence suite remains 36/50 and the candidate passes 23/25 original persistence assertions.
+
+Acceptance remains BLOCKED. AddIncome still acknowledges memory before durability. Legacy receipt strings do not establish a structured fingerprint. Historical P10 expects success while an acquisition is held, while the candidate reports PendingLoads and requires a cleanup retry. No historical assertion was weakened. A saved four-second local animation sequence loads and plays as a probe, but its pose transforms are static and the actual placed display has no playing track. No asset was regenerated or uploaded.
+
+This candidate is outside root Rojo ownership and is unpromoted. Root gameplay and persistence, FULLMAP, both economy backups and concurrent QA/audit work remain outside the assignment commit. Any future integration requires durable acknowledgement and receipt/lifecycle contract resolution, complete regression and a separately scoped compatibility review. This authorization does not activate DataStore or grant Roblox publication.
+
 **Revision 0.5 · Milestone 003.1A testing infrastructure and partial evidence · 2026-12-28**
 
 Confirmed instructions (C) set the scope. Proposals (P) require design approval. Questions (Q) track unresolved choices. The [Prototype 001 specification](PROTOTYPE_001_SPECIFICATION.md) is the current candidate. Its scope and permanent-loss messaging take precedence over older temporary-guest examples in the UI, art and roster briefs. Preserve those examples only for a possible event. Milestone 003 core implementation was authorized by the owner and remains local. No publish or GitHub push was authorized.

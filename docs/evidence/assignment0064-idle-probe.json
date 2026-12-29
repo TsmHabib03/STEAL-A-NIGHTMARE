@@ -1,0 +1,38 @@
+{
+  "start": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"marker\":\"Workspace.SAN_Prototype001_GrayboxCourtyard.02_Plots.Plot_01.Future_Pedestal_Positions.Pedestal_Position_01\",\"tracksBefore\":0,\"bounds\":[4.980000019073486,3.010000228881836,3.406787633895874],\"playing\":true,\"model\":\"Workspace.Assignment0064_IdleProbe\",\"localId\":\"b755b6ff4185e04d9c92133cc64ad730\",\"length\":0,\"mesh\":\"rbxassetid://73096187330320\",\"texture\":\"rbxassetid://107858757891066\"}"
+      }
+    ],
+    "isError": false
+  },
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"keyframes\":97,\"sequence\":\"ServerStorage.RBX_ANIMSAVES.NM001_Tucklet_v003.NM001_Tucklet_v003.001\",\"gap\":0,\"limitations\":\"Temporary local KFS registration on approved template clone. No source or asset changed. Saved sequence has no material transform motion.\",\"poses\":{\"Puff\":{\"poses\":97,\"first\":[4.8985871985824349e-15,0,-3.9683868635620459e-8,1,-1.0162623673810899e-23,0,1.0162623673810899e-23,1,0,0,0,1],\"maxDelta\":3.552713678800501e-15},\"Corner_R\":{\"poses\":97,\"first\":[-0.000030517578125,9.5367431640625e-7,-0.0000152587890625,1,7.450580596923828e-9,8.940698137394065e-8,-7.450581485102248e-9,1,2.9802311729554277e-8,-8.940698137394065e-8,-2.9802313505911117e-8,1],\"maxDelta\":0},\"Corner_L\":{\"poses\":97,\"first\":[0.000030517578125,9.5367431640625e-7,-0.0000152587890625,1,-7.450580596923828e-9,-8.940698137394065e-8,7.450581485102248e-9,1,2.9802311729554277e-8,8.940698137394065e-8,-2.9802313505911117e-8,1],\"maxDelta\":0},\"Carry\":{\"poses\":97,\"first\":[1.7145053077456154e-14,0,3.991999619756825e-8,1,-1.0162623673810899e-23,0,1.0162623673810899e-23,1,0,0,0,1],\"maxDelta\":0},\"Root\":{\"poses\":97,\"first\":[0,0,0,1,-1.3234889800848444e-23,-1.5777218104420237e-30,1.3234889800848444e-23,1,1.3315803926161608e-7,0,-1.3315803926161608e-7,1],\"maxDelta\":0}},\"bounds\":[4.980000019073486,3.010000228881836,3.406787633895874],\"tracks\":[{\"time\":3.283318042755127,\"priority\":\"Enum.AnimationPriority.Action\",\"length\":3.999999761581421,\"looped\":true,\"playing\":true}],\"bones\":[\"Root\",\"Puff\",\"Corner_L\",\"Corner_R\",\"Carry\"],\"firstTime\":0,\"lastTime\":3.999999761581421,\"mesh\":\"rbxassetid://73096187330320\",\"texture\":\"rbxassetid://107858757891066\"}"
+      }
+    ],
+    "isError": false
+  },
+  "actualPlacement": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"State\":{\"Plot\":\"Plot_01\",\"Revision\":2,\"StarterHatched\":true,\"Rate\":1,\"Coins\":0,\"Placements\":{\"1\":\"C00000001_12314797418\"},\"Creatures\":{\"1\":{\"Id\":\"C00000001_12314797418\",\"SpeciesId\":\"NM001\",\"Bound\":true,\"Slot\":1}},\"StarterEggAvailable\":false,\"Ready\":true},\"Message\":\"Tucklet placed. It now earns 1 Dream Coin per second.\",\"Ok\":true}"
+      }
+    ],
+    "isError": false
+  },
+  "actualRuntime": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"displays\":[{\"path\":\"Workspace.Displayed_C00000001_12314797418\",\"tracks\":[],\"creatureId\":\"C00000001_12314797418\",\"gap\":0,\"bounds\":[4.980000019073486,3.010000228881836,3.406787633895874]}],\"probeTime\":0.9458131194114685}"
+      }
+    ],
+    "isError": false
+  }
+}

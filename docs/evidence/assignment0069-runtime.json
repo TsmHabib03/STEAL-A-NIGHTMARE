@@ -1,0 +1,931 @@
+{
+  "fixture": [
+    {
+      "ReviewOnly": true,
+      "CanonicalScale": 0.009999999776482582,
+      "Model": "Workspace.Assignment0069_Candidate01_ReviewOnly"
+    }
+  ],
+  "started": [
+    {
+      "TemporaryStudioRegistration": true,
+      "Uploaded": false,
+      "Started": true
+    }
+  ],
+  "neutral-state": [
+    {
+      "MeshTransparency": 0,
+      "LocalTransparency": 0,
+      "MeshId": "rbxassetid://73096187330320",
+      "ModelInWorkspace": true,
+      "Camera": [
+        2.999999761581421,
+        5.005000114440918,
+        -75,
+        0.9191450476646423,
+        -0.07612372189760208,
+        0.386493980884552,
+        0,
+        0.9811501502990723,
+        0.193246990442276,
+        -0.39391931891441345,
+        -0.1776220202445984,
+        0.9018192887306213
+      ],
+      "Running": true,
+      "Playback": {
+        "Bones": {
+          "Puff": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Corner_R": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Corner_L": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Carry": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Root": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "Time": 0,
+        "Priority": "Enum.AnimationPriority.Idle",
+        "Looped": true,
+        "Length": 4,
+        "Pivot": [
+          -3.496911631373223e-7,
+          2,
+          -82,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "Playing": true
+      },
+      "Viewport": "1200, 594.400024",
+      "CenterOnScreen": true,
+      "ViewportPoint": [
+        600,
+        297,
+        7.762092590332031
+      ],
+      "Client": true
+    }
+  ],
+  "hatch": [
+    {
+      "State": {
+        "Plot": "Plot_01",
+        "Revision": 1,
+        "StarterHatched": true,
+        "Rate": 0,
+        "Coins": 0,
+        "Placements": [],
+        "Creatures": [
+          {
+            "Id": "C00000001_12314797418",
+            "SpeciesId": "NM001",
+            "Bound": true
+          }
+        ],
+        "StarterEggAvailable": false,
+        "Ready": true
+      },
+      "Message": "Starter Egg hatched. Your guaranteed Common Tucklet is ready.",
+      "Ok": true
+    }
+  ],
+  "place": [
+    {
+      "State": {
+        "Plot": "Plot_01",
+        "Revision": 2,
+        "StarterHatched": true,
+        "Rate": 1,
+        "Coins": 5,
+        "Placements": [
+          "C00000001_12314797418"
+        ],
+        "Creatures": [
+          {
+            "Id": "C00000001_12314797418",
+            "SpeciesId": "NM001",
+            "Bound": true,
+            "Slot": 1
+          }
+        ],
+        "StarterEggAvailable": false,
+        "Ready": true
+      },
+      "Message": "That pedestal is occupied.",
+      "Ok": false
+    }
+  ],
+  "capture-service-start": [
+    {
+      "Status": "Waiting"
+    }
+  ],
+  "capture-service-result": [
+    {
+      "ContentId": "rbxtemp://291",
+      "Status": "Ready"
+    }
+  ],
+  "capture-service-read": [
+    {
+      "Capture": {
+        "ContentId": "rbxtemp://291",
+        "Status": "Ready"
+      },
+      "Readable": false,
+      "Result": "AssetService:CreateEditableImageAsync cannot currently create editable image from temporary texture id."
+    }
+  ],
+  "manual-immediate": [
+    {
+      "Track": true,
+      "SequenceFrames": 97,
+      "Time": 0,
+      "Length": 0.0416666679084301,
+      "Exists": true,
+      "Playing": true
+    }
+  ],
+  "replication-diagnostics": [
+    {
+      "RegisteredTrackLengthPreviously": 0.041666666666666664,
+      "AtFrame": 92,
+      "ReplicatedFrames": 97,
+      "MaximumRotationVectorDifference": 0.00019080741913057864
+    }
+  ],
+  "verified-manual-install": [
+    "nil"
+  ],
+  "verified-manual-preview": [
+    "nil"
+  ],
+  "verified-manual-poses": [
+    {
+      "Neutral": {
+        "Bones": {
+          "Puff": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Corner_R": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Corner_L": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Carry": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Root": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "Time": 0,
+        "Priority": "Enum.AnimationPriority.Idle",
+        "Looped": true,
+        "Length": 4,
+        "Pivot": [
+          -3.496911631373223e-7,
+          2,
+          -82,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "Playing": true
+      },
+      "Expansion": {
+        "Bones": {
+          "Puff": [
+            0.002616860205307603,
+            0.06286411732435226,
+            -0.0023521045222878456,
+            0.999999463558197,
+            -0.0010358593426644802,
+            -0.000003129626065856428,
+            0.0010358593426644802,
+            0.9999812245368958,
+            0.006042512599378824,
+            -0.000003129626065856428,
+            -0.006042512599378824,
+            0.9999817609786987
+          ],
+          "Corner_R": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Corner_L": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Carry": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Root": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "Time": 2,
+        "Priority": "Enum.AnimationPriority.Idle",
+        "Looped": true,
+        "Length": 4,
+        "Pivot": [
+          -3.496911631373223e-7,
+          2,
+          -82,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "Playing": true
+      },
+      "Observation": {
+        "BoneMaximumDelta": [],
+        "Wraps": 0,
+        "Status": "Running",
+        "Samples": 0,
+        "Seams": []
+      }
+    }
+  ],
+  "final-loops": [
+    {
+      "BoneMaximumDelta": {
+        "Puff": 0.06279140729020583,
+        "Corner_R": 0,
+        "Corner_L": 0,
+        "Carry": 0,
+        "Root": 0
+      },
+      "Wraps": 2,
+      "Status": "Complete",
+      "Elapsed": 8.00151139999798,
+      "Samples": 480,
+      "Seams": [
+        {
+          "Bones": {
+            "Puff": [
+              7.673300501664926e-7,
+              0.00003222786108381115,
+              -0.0000015346601003329852,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Corner_R": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Corner_L": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Carry": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Root": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "Time": 0.016664981842041016,
+          "Priority": "Enum.AnimationPriority.Idle",
+          "Looped": true,
+          "Length": 4,
+          "Pivot": [
+            -3.496911631373223e-7,
+            2,
+            -82,
+            -1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            -1
+          ],
+          "Playing": true
+        },
+        {
+          "Bones": {
+            "Puff": [
+              1.9169527831763844e-7,
+              0.000008051202712522354,
+              -3.833905566352769e-7,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Corner_R": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Corner_L": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Carry": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "Root": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "Time": 0.004163265228271484,
+          "Priority": "Enum.AnimationPriority.Idle",
+          "Looped": true,
+          "Length": 4,
+          "Pivot": [
+            -3.496911631373223e-7,
+            2,
+            -82,
+            -1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            -1
+          ],
+          "Playing": true
+        }
+      ],
+      "Final": {
+        "Bones": {
+          "Puff": [
+            1.9169527831763844e-7,
+            0.000008051202712522354,
+            -3.833905566352769e-7,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Corner_R": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Corner_L": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Carry": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Root": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "Time": 0.004163265228271484,
+        "Priority": "Enum.AnimationPriority.Idle",
+        "Looped": true,
+        "Length": 4,
+        "Pivot": [
+          -3.496911631373223e-7,
+          2,
+          -82,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "Playing": true
+      }
+    }
+  ],
+  "cleanup-client": [
+    {
+      "RemainingTracks": 0,
+      "EndPose": {
+        "Bones": {
+          "Puff": [
+            4.604094883120524e-8,
+            0.0000019337237517902395,
+            -9.208189766241048e-8,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Corner_R": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Corner_L": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Carry": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Root": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "Time": 3.999000072479248,
+        "Priority": "Enum.AnimationPriority.Idle",
+        "Looped": true,
+        "Length": 4,
+        "Pivot": [
+          -3.496911631373223e-7,
+          2,
+          -82,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "Playing": true
+      },
+      "Stopped": {
+        "Stopped": true
+      },
+      "StartPose": {
+        "Bones": {
+          "Puff": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Corner_R": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Corner_L": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Carry": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Root": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "Time": 0,
+        "Priority": "Enum.AnimationPriority.Idle",
+        "Looped": true,
+        "Length": 4,
+        "Pivot": [
+          -3.496911631373223e-7,
+          2,
+          -82,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "Playing": true
+      },
+      "TemporarySequenceDestroyed": true
+    }
+  ],
+  "cleanup-server": [
+    {
+      "RemovedReviewModel": true,
+      "RemovedData": true
+    }
+  ],
+  "cleanup-state": [
+    "- Current Studio Mode: Edit\n- Available DataModels: Edit\n- Focused DataModel in the viewport: Edit"
+  ]
+}

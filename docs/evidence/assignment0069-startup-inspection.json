@@ -1,0 +1,16 @@
+[
+  {
+    "path": "ServerScriptService.NightmareServer.CollectionService",
+    "rootPath": "src/server/CollectionService.lua",
+    "sourceMatchesIgnoringLineEndings": true,
+    "hasAnimationStartup": false,
+    "embeddedSha256": "A6AEBA550D524B9C59488065085B1FE8F31BCB3E1110603E00654964ED5740A9"
+  },
+  {
+    "path": "ServerScriptService.NightmareServer.CreatureModel",
+    "rootPath": "src/server/CreatureModel.lua",
+    "sourceMatchesIgnoringLineEndings": true,
+    "hasAnimationStartup": false,
+    "embeddedSha256": "7F43CB394F40330C0699A064C1B04C19CC9C507B0E13A66E08EAA203BFF32B70"
+  }
+]

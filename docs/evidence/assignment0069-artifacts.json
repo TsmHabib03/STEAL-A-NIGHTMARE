@@ -1,0 +1,182 @@
+[
+  {
+    "path": "docs/ASSIGNMENT_006_9_TUCKLET_CANDIDATE_REVIEW_PACKAGE.md",
+    "bytes": 30915,
+    "sha256": "A408F93905EB811954DF964E49B876EA36858DDF726B8639456D6EC496A40608"
+  },
+  {
+    "path": "docs/DECISION_LOG.md",
+    "bytes": 29825,
+    "sha256": "A416CF0FA53BE077AF06B2D0C5B8548D48609CEFF1C5721C4DCD01AE9E79427B"
+  },
+  {
+    "path": "docs/evidence/assignment0069-baseline.json",
+    "bytes": 100834,
+    "sha256": "6557D64C2FD11C4E71C4CA2C170063FBE3839C349DF9B47DB9E2452EBAB25517"
+  },
+  {
+    "path": "docs/evidence/assignment0069-export-inspection.json",
+    "bytes": 583608,
+    "sha256": "95C47E163FD544CA94DE43ED07D1A593C81DF7F9AF0227989FB217C768AF7332"
+  },
+  {
+    "path": "docs/evidence/assignment0069-preview-provenance.json",
+    "bytes": 71646,
+    "sha256": "E64E5F53B474A67615430A7D19B3DCCAFDF6A73AEA0E8F7BC8E5A6EAF652B9DA"
+  },
+  {
+    "path": "docs/evidence/assignment0069-render-audit.json",
+    "bytes": 49880,
+    "sha256": "2E17730A1BA988A56129F0F2E36166301CCF9D2C3FC786FCC4B60215785A683D"
+  },
+  {
+    "path": "docs/evidence/assignment0069-restored-world.jpg",
+    "bytes": 362113,
+    "sha256": "AFD63E9EB18571BA855D057580BBD77F0EF999EC5E2DE58B81918690314D9548"
+  },
+  {
+    "path": "docs/evidence/assignment0069-review/candidate.gif",
+    "bytes": 1716053,
+    "sha256": "378B3C033F3A5D10371F649E6E4AF382C2B3C69112768AB47A8DB7F3788DD2DA"
+  },
+  {
+    "path": "docs/evidence/assignment0069-review/data.js",
+    "bytes": 11940,
+    "sha256": "F3C3848F61429018A2E7FD6AD83D0D1CB8094B73C7B225F370B2146E476EEE58"
+  },
+  {
+    "path": "docs/evidence/assignment0069-review/depth-comparison.gif",
+    "bytes": 4299481,
+    "sha256": "0FB85911916407B5BBB5DAF2933BC3C59D9DDC2A0A6E6B03DC8D93409A78D2C1"
+  },
+  {
+    "path": "docs/evidence/assignment0069-review/front-contraction.png",
+    "bytes": 164957,
+    "sha256": "EAFCF96C99DE8B9D6EBB20FEAF49692434014EEE90E6BE88638C3DF885922D63"
+  },
+  {
+    "path": "docs/evidence/assignment0069-review/front-expansion.png",
+    "bytes": 167506,
+    "sha256": "465423519930F749330248024696D1EF3D9F8B1B3BB6C9629DDB8D3BA4B12B0B"
+  },
+  {
+    "path": "docs/evidence/assignment0069-review/front-frames.webp",
+    "bytes": 3562960,
+    "sha256": "AE5347D8B79FC829436EEB7453F505A17C5E0A10B0E78E896A80EDA154567046"
+  },
+  {
+    "path": "docs/evidence/assignment0069-review/front-neutral.png",
+    "bytes": 112502,
+    "sha256": "B3D9EA56DED7B302DD5B8DA2743F623E6152D785DDBA45829080EC35C2629E11"
+  },
+  {
+    "path": "docs/evidence/assignment0069-review/index.html",
+    "bytes": 8499,
+    "sha256": "23C2645159192607AA4ADC5436B644EDF526383105F3CCB4C03D4E1ABB606B7A"
+  },
+  {
+    "path": "docs/evidence/assignment0069-review/original.gif",
+    "bytes": 1730963,
+    "sha256": "78BB31E5AE0944F330EA2E4041508F1877B47F6D4EA1DC0A598B78E151608E82"
+  },
+  {
+    "path": "docs/evidence/assignment0069-review/review.js",
+    "bytes": 2824,
+    "sha256": "F7B2EC0A26570157906EBFA90371856DCA5C7C727E6DEABD149081D7B06EF045"
+  },
+  {
+    "path": "docs/evidence/assignment0069-review/side-contraction.png",
+    "bytes": 188205,
+    "sha256": "966785215111476E4CB87AEE8F52FD8BDFD450BD79890AECCF5E87544A7105DF"
+  },
+  {
+    "path": "docs/evidence/assignment0069-review/side-expansion.png",
+    "bytes": 191354,
+    "sha256": "E53C754C0BEAE580BF65432F003ADCF2F2B8B58C097A94ACCA8CFB652DBC3111"
+  },
+  {
+    "path": "docs/evidence/assignment0069-review/side-frames.webp",
+    "bytes": 4802848,
+    "sha256": "4811F5E28077CEFF01EAD6CA83274D31CCA0D6D652430CDF356BA78D323BD7B5"
+  },
+  {
+    "path": "docs/evidence/assignment0069-review/side-neutral.png",
+    "bytes": 120797,
+    "sha256": "C0BDC52E0A4F60747E737066F01957788F584D8BFEA97ABE46941C32FEFFD17C"
+  },
+  {
+    "path": "docs/evidence/assignment0069-runtime.json",
+    "bytes": 16660,
+    "sha256": "0D0B411FFDA1CD36E551400B0AA6F9B55AA455B9723978768DEB230925D7ADBF"
+  },
+  {
+    "path": "docs/evidence/assignment0069-startup-inspection.json",
+    "bytes": 593,
+    "sha256": "54B53D2AB8A56FD8AFE132C13DFEAD5B3382551D714396DABA46BDBA57476C12"
+  },
+  {
+    "path": "docs/evidence/assignment0069-tooling.json",
+    "bytes": 3116,
+    "sha256": "BF8D173CE24AF4027B7086893226EC501E813D626C63EECD8F455D3988167494"
+  },
+  {
+    "path": "docs/evidence/assignment0069-verification.json",
+    "bytes": 1575,
+    "sha256": "EFCDE6721CBEB2EF8C95EAD585B00C0626C5F70C5F3D6ED865675EDFC97D64D3"
+  },
+  {
+    "path": "docs/evidence/assignment0069-verified-play-blank.jpg",
+    "bytes": 33222,
+    "sha256": "29854DFF238900C2C396829E85C4422AEA743BD97BA914B2D03C60A2755C02DE"
+  },
+  {
+    "path": "docs/proposals/assignment0069-integration.diff",
+    "bytes": 5940,
+    "sha256": "10AE105F173D13441C737B66769404E85F3D35E560D90D5CCBAC02318B893F36"
+  },
+  {
+    "path": "README.md",
+    "bytes": 11147,
+    "sha256": "4FC38C33A6BAA5B1014914175E807659ACE2AABB9DAC01FB9086388C944935D0"
+  },
+  {
+    "path": "tests/tucklet-review/InspectExports.py",
+    "bytes": 2141,
+    "sha256": "A8CE10CDE6E2F605B33B1CCE7C1325AFC69FDED6644D7B691C7F3DB9F18589BD"
+  },
+  {
+    "path": "tests/tucklet-review/InstallReview.command.lua",
+    "bytes": 53296,
+    "sha256": "0417704271642FFE5102CE418657411B5D0BCA072F3F4D8504362939E185A508"
+  },
+  {
+    "path": "tests/tucklet-review/PrepareIntegrationProposal.py",
+    "bytes": 6146,
+    "sha256": "AA8AAA1C428D22FB191AD5201D5978261B4BDB848E720FE630074E6968E33820"
+  },
+  {
+    "path": "tests/tucklet-review/PrepareReview.py",
+    "bytes": 9503,
+    "sha256": "23A7413E84A92C553AA1F3F94A440F379CD22DA6EDF1A5F27BE8CE11810043D1"
+  },
+  {
+    "path": "tests/tucklet-review/PreviewReview.command.lua",
+    "bytes": 9493,
+    "sha256": "57686C852B02D6EE7C784C30CBCBF0C3AC2C39EAFB3A63CC886D63E2285AF951"
+  },
+  {
+    "path": "tests/tucklet-review/README.md",
+    "bytes": 3745,
+    "sha256": "EC2AB07F92E7EAD9B424E0CE08756C67D0D3ADD599156C386C12DD5F4AC0CAA5"
+  },
+  {
+    "path": "tests/tucklet-review/RenderReview.py",
+    "bytes": 4624,
+    "sha256": "54A31760B36D58634A22354E3540CFF91F936120708346410B2B5DB08EB05497"
+  },
+  {
+    "path": "tests/tucklet-review/VerifyReview.py",
+    "bytes": 10137,
+    "sha256": "866AFA341CBD62DF4D7EF477EE2F901EB4001C6BB4903428F0D976C2037C742F"
+  }
+]

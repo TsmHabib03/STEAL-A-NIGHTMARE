@@ -18,6 +18,8 @@ FULLMAP already embeds the earlier isolated proposal and mock test controls. Roo
 
 ## Authoritative development workflow
 
+[Assignment 006.9](docs/ASSIGNMENT_006_9_TUCKLET_CANDIDATE_REVIEW_PACKAGE.md) prepares the existing Candidate01 for user review with separate GIFs, synchronized front/profile comparisons, exact-data disposable Studio commands and an unapplied integration diff. [Open the local review page](docs/evidence/assignment0069-review/index.html). The final command procedure passes two loops and cleanup. Final Studio capture and automated browser UI validation remain unavailable. Candidate adoption and production integration remain pending separate authorization.
+
 [Assignment 006.8](docs/ASSIGNMENT_006_8_TUCKLET_BREATHING_ADAPTATION_REPORT.md) adds an isolated translation/rotation breathing candidate and an original-versus-candidate comparison. The supported clip moves Puff through six bounded Play loops, with the approved geometry, rig, assets and FULLMAP preserved. Final corrected viewport captures remain blank, so visual breathing acceptance is **BLOCKED**. Candidate01 also reduces the original inflation. No production animation reference or startup changed. User review and explicit approval remain required before integration.
 
 [Assignment 006.7](docs/ASSIGNMENT_006_7_TUCKLET_IDLE_ANIMATION_RUNTIME_REPORT.md) confirms that the approved idle contains scale-only breathing, which the saved Roblox clip loses. Independent client and server Play probes load and loop the clip while all five bones remain static. Hatch, placement, display bounds and continuing income pass the local regression. Faithful supported motion and spawn-time playback remain **BLOCKED**. Approved assets, root source and FULLMAP remain unchanged.

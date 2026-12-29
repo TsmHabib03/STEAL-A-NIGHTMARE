@@ -1,0 +1,46 @@
+{
+  "candidate0068": {
+    "chunk_id": "65195c",
+    "wall_time_seconds": 3.5952188,
+    "exit_code": 0,
+    "original_token_count": 258,
+    "output": "PASS All tracked baseline bytes preserved except two documented status updates\r\nPASS Concurrent QA, audit, design and images preserved\r\nPASS Disposable file equals FULLMAP\r\nPASS Candidate has correct identity, source provenance, timing and static fingerprint\r\nPASS All 485 XML poses decode to desired JSON offsets with canonical-scale compensation\r\nPASS Only Puff moves and both clip endpoints are neutral\r\nPASS Read-only reinspection confirms preserved mesh topology, coordinates, UVs, weights and rest rig\r\nPASS Blend and reimported FBX contain supported motion, identity scale and exact mesh loop closure\r\nPASS Normal hatch and placement succeeded without injected economy state\r\nPASS Six bounded Play loops moved Puff, retained the pivot and returned near neutral at every seam\r\nPASS Corrected actual Play peak and temporary clip match desired transforms\r\nPASS Cleanup and continued-income/alignment regression passed\r\nPASS New Python scripts parse successfully\r\n13 checks passed. Visual approval is a separate human review.\r\n"
+  },
+  "inspector": {
+    "chunk_id": "5a5ca8",
+    "wall_time_seconds": 1.6962165,
+    "exit_code": 0,
+    "original_token_count": 142,
+    "output": "test_lz4 (test_inspect_rbxl.InspectionTests.test_lz4) ... ok\r\ntest_missing_source_rejected (test_inspect_rbxl.InspectionTests.test_missing_source_rejected) ... ok\r\ntest_truncation_rejected (test_inspect_rbxl.InspectionTests.test_truncation_rejected) ... ok\r\ntest_uncompressed (test_inspect_rbxl.InspectionTests.test_uncompressed) ... ok\r\ntest_xml (test_inspect_rbxl.InspectionTests.test_xml) ... ok\r\ntest_zstd (test_inspect_rbxl.InspectionTests.test_zstd) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 6 tests in 0.007s\r\n\r\nOK\r\n"
+  },
+  "rojo": {
+    "chunk_id": "86d92a",
+    "wall_time_seconds": 7.4922157,
+    "exit_code": 0,
+    "original_token_count": 22,
+    "output": "Building project 'STEAL-A-NIGHTMARE'\nBuilt project to assignment0069-source-build.rbxl\n"
+  },
+  "diff": {
+    "chunk_id": "c32126",
+    "wall_time_seconds": 1.358508,
+    "exit_code": 0,
+    "original_token_count": 0,
+    "output": ""
+  },
+  "javascript": {
+    "command": "node --check docs/evidence/assignment0069-review/review.js; node --check docs/evidence/assignment0069-review/data.js",
+    "exit_code": 0
+  },
+  "gitleaks": {
+    "chunk_id": "140e1f",
+    "wall_time_seconds": 0.8562824,
+    "exit_code": 0,
+    "original_token_count": 22,
+    "output": "7:38PM INF scanned ~155370506 bytes (155.37 MB) in 4.73s\n7:38PM INF no leaks found\n",
+    "scan_exit_code": 0
+  },
+  "freshFbxInspection": {
+    "exit_code": 0,
+    "output": "FBX version: 7400\nFBX version: 7400\nPASS both existing FBX exports inspected read-only, exact mesh loop closure and preserved file hashes\nBlender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)\n\nBlender quit\n"
+  }
+}

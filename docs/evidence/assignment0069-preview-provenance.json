@@ -1,0 +1,1739 @@
+{
+  "candidateJson": "assets/animations/NM001_Tucklet_Breathing_TR_0068_Candidate01/NM001_Tucklet_Breathing_TR_0068_Candidate01.json",
+  "candidateSha256": "BBD2D39CA8758E61EFB99D71D4250F3C95C50A08C1D8EC9B3E24DB800D3E9D51",
+  "existingComparisonSha256": "E39C59EC5758966B2AF788715886002D5788F960645A63DEEDA59F465BAE057F",
+  "samples": 48,
+  "durationSeconds": 4,
+  "renderInputs": [
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 1,
+      "time": 0.0,
+      "input": "scratch/assignment0069-render-frames/front-original-001.png",
+      "sha256": "E676A50A17F98F4EEF560084ED814E269E7440FCF8437093A74B808076DE0565",
+      "pixelSha256": "E404348292951E20C607EE96098995870B66AEC6C80A30FBC9CEB82EAB379458"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 1,
+      "time": 0.0,
+      "input": "scratch/assignment0069-render-frames/front-candidate-001.png",
+      "sha256": "36B0713DD426B06196F62B0AE1C2D4E57CFA873C1D09DDBE654128F51A1DEF1D",
+      "pixelSha256": "E404348292951E20C607EE96098995870B66AEC6C80A30FBC9CEB82EAB379458"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 3,
+      "time": 0.08333333333333333,
+      "input": "scratch/assignment0069-render-frames/front-original-003.png",
+      "sha256": "209E49788CEBE00C7FF3C0AD89CB125B8C78A109FE39B3F6C9B29D67A3B5C766",
+      "pixelSha256": "711C020FA303DA6E013696BA1DC6892FCBA65413A343EFE96FC54E3188A90607"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 3,
+      "time": 0.08333333333333333,
+      "input": "scratch/assignment0069-render-frames/front-candidate-003.png",
+      "sha256": "D18F87BADBD83946C4A3840CEA7D66312B6D171633FA0F5FC0C0E26F7C4FBF10",
+      "pixelSha256": "ACE7DC9E240A41F04D95DF2E9E7EFC849D1164A83E1577A89880C04E83EE2FEE"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 5,
+      "time": 0.16666666666666666,
+      "input": "scratch/assignment0069-render-frames/front-original-005.png",
+      "sha256": "A8302F87590B9023B27F9ABC07A5A7C20ECE38C54720975276C1D912C462BE69",
+      "pixelSha256": "5F4C0DF28D5CE5B60DDB05E9BE963D8B7ADDAAFDCDCB50A67F4F7BB483B9E3B6"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 5,
+      "time": 0.16666666666666666,
+      "input": "scratch/assignment0069-render-frames/front-candidate-005.png",
+      "sha256": "BEDB9988CFF6865CCFCE38F2C52160281C775E73393B4D5813650E42AA4F8A44",
+      "pixelSha256": "5E8E4D2795F6271D8FE415D1F066B5036D810701B1A0863BA821A4FFAC119D34"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 7,
+      "time": 0.25,
+      "input": "scratch/assignment0069-render-frames/front-original-007.png",
+      "sha256": "D545CC0ECA0D725BF45AC9AE2E8E0559F9D2BF62C2BDA121DF06F200F3A27B59",
+      "pixelSha256": "81C0C019FC4F122CE32DB51273B2F34E98B96CAE0FEFD47D9758F823B0268EB9"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 7,
+      "time": 0.25,
+      "input": "scratch/assignment0069-render-frames/front-candidate-007.png",
+      "sha256": "F649412E45C19BAFFB57B74A2CC323E6DA6740E1DA9D4A84BD9B5182766C6024",
+      "pixelSha256": "A98575A201F99821C2FE11A3C91E577008C862BA5A538DD43FF4D0E0F1F9598B"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 9,
+      "time": 0.3333333333333333,
+      "input": "scratch/assignment0069-render-frames/front-original-009.png",
+      "sha256": "6C154A3C6774B0E9FD23D5A6C3F48F94DA383772626F3068B8D6D01B4C8D59CB",
+      "pixelSha256": "CD60334AAEC955976087900D6C548E59CE88223B63E4B688C2DEDF31D24B0620"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 9,
+      "time": 0.3333333333333333,
+      "input": "scratch/assignment0069-render-frames/front-candidate-009.png",
+      "sha256": "6392175515FBDD5B307E1DCCB2C84A52F5F5B49D159AD5C2CD3CB0E1B74B4C04",
+      "pixelSha256": "ED88DBD47890C20A826F4B81F54EB906A0C033D84303D7674ABB54A241CC2F97"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 11,
+      "time": 0.4166666666666667,
+      "input": "scratch/assignment0069-render-frames/front-original-011.png",
+      "sha256": "A546AD8760723EAC56105A448872703524129177CBE527E9E904D471DBC998BF",
+      "pixelSha256": "35F0C14A6F7D5F9E9873696BF1D0493FCB085D7A9F219BEB9777A5CA520BC8B7"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 11,
+      "time": 0.4166666666666667,
+      "input": "scratch/assignment0069-render-frames/front-candidate-011.png",
+      "sha256": "0D2B98325614F58431DF3557377187B5EBD236ABB70F43BDE13E8A3E2DA0D5B3",
+      "pixelSha256": "B9E64BE8562FD51BD9B77AAD389EB5CE5DB28F562D649BBA829012710D006FDB"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 13,
+      "time": 0.5,
+      "input": "scratch/assignment0069-render-frames/front-original-013.png",
+      "sha256": "E5CBA110AF435B767E5307317DDF5AAF23173C9BAAD1C863C6FFCD1E56A06261",
+      "pixelSha256": "8AAD91D526BFD8ED8D2DCF51EA7D4EB44A74414CB6109A6ED39C1676DED41967"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 13,
+      "time": 0.5,
+      "input": "scratch/assignment0069-render-frames/front-candidate-013.png",
+      "sha256": "3575F1C08206D7684B9E8B556290D9DDD0622AB876B13FE885B541D3A1FC70A7",
+      "pixelSha256": "3C2BCFAEA9EAE32556D11CE120C9C48F687B64FF03CDF1A64F175E6E2B52EBFA"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 15,
+      "time": 0.5833333333333334,
+      "input": "scratch/assignment0069-render-frames/front-original-015.png",
+      "sha256": "6FD638203720483DEA04E20E21C38B9FB2E358735FF70B21B93638FFAB81F6BC",
+      "pixelSha256": "56A50A50B65F13559E161035C073638998D5E8170DD8911190483352CC29CD9D"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 15,
+      "time": 0.5833333333333334,
+      "input": "scratch/assignment0069-render-frames/front-candidate-015.png",
+      "sha256": "AA1BC73637ED526F52AD1EAF7D44B206203DFE0C5B9D8E75F41F046FF602DB80",
+      "pixelSha256": "23B495C59A12E4B7AC396C78C70D862096CA81AECD5CE660D2448F4E00C3D742"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 17,
+      "time": 0.6666666666666666,
+      "input": "scratch/assignment0069-render-frames/front-original-017.png",
+      "sha256": "7FE928CEFD6B9395C1BC93E3AEBB697D845FDF955A6DA62946B06F469A5F5F69",
+      "pixelSha256": "C737D7BFC6DE4BDF61B7DCE444B9C07FC4BC9EC6C1FA0B7A6EEF8F8BC8830DAA"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 17,
+      "time": 0.6666666666666666,
+      "input": "scratch/assignment0069-render-frames/front-candidate-017.png",
+      "sha256": "674697952A044A79F708A262C68B7997CF8D1C2D622A11A6CFFCEFF3C2E7DCDC",
+      "pixelSha256": "254A25CFDBB082F30C22C004D1C489745FE933FE566ED6C83283EA20E2F4C9FE"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 19,
+      "time": 0.75,
+      "input": "scratch/assignment0069-render-frames/front-original-019.png",
+      "sha256": "9F5BB5EC6CEDC8F35E3E6FA37E2F6218CA7602601FA371D887647A1620BC79C2",
+      "pixelSha256": "5A31FE10362AB16027F2598CAA236566ACF40475B2BA4A562706FAA91AEFE160"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 19,
+      "time": 0.75,
+      "input": "scratch/assignment0069-render-frames/front-candidate-019.png",
+      "sha256": "CA6B925FC105F193F070939246C6D94DBA58A558AC1EE18AC2DC9F95677A49A4",
+      "pixelSha256": "36731B0ACF28697514047EC50806CD0B974142305C354DAF2489FFC247940E5F"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 21,
+      "time": 0.8333333333333334,
+      "input": "scratch/assignment0069-render-frames/front-original-021.png",
+      "sha256": "F19FB0CF4FAA834185E8BDBA3D0036EE6279A96C798BB9162B32EABDB6D184C9",
+      "pixelSha256": "6CC5EED3ED264A6340FDB655275B55C5AB35294DE7C64579FEE8FA529AE4A988"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 21,
+      "time": 0.8333333333333334,
+      "input": "scratch/assignment0069-render-frames/front-candidate-021.png",
+      "sha256": "48FA07CEF8B6BD4ED8E276B432141C9223AB941FB6EF7CD753E82B034A308CCB",
+      "pixelSha256": "68B07D5618D318EA3AE89201DE0F4ED2B3502930B1179F5180C2901E331E8E9A"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 23,
+      "time": 0.9166666666666666,
+      "input": "scratch/assignment0069-render-frames/front-original-023.png",
+      "sha256": "80F99ED3E0CA395406A74BE8DFE51DCD6F657AEBB1D430BDEEC13E1FD59C0F89",
+      "pixelSha256": "131C7C94C41565DE7AC1D2DA755D80E54BF8A3450DFE6A98CA8840F4F2BB40E7"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 23,
+      "time": 0.9166666666666666,
+      "input": "scratch/assignment0069-render-frames/front-candidate-023.png",
+      "sha256": "D5F336476C8E2D5E15A53C19C0338B04C7BEE2C0FD1D9A3C40C57EE9AA4B02B6",
+      "pixelSha256": "DB1F48B8D61E58759758DB3D0FC29F36B3D953A1BEC82C14A8EA290CAC517520"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 25,
+      "time": 1.0,
+      "input": "scratch/assignment0069-render-frames/front-original-025.png",
+      "sha256": "D432633AA1166BF5692965EC8398604662082C48B78B33C3F3403D5DC6ECAF79",
+      "pixelSha256": "DCAD52C0A5B861C33E0B34DC5322F4166D4403D8E87632EE9279B40202F04A92"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 25,
+      "time": 1.0,
+      "input": "scratch/assignment0069-render-frames/front-candidate-025.png",
+      "sha256": "25E5164A9A21C5218957AF1F5CB8FF7245847F77214B66A106965B7621865749",
+      "pixelSha256": "A319FBC6394396DD075F81A5C403315705371B4CE897E808F6D85057ABBCA6AC"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 27,
+      "time": 1.0833333333333333,
+      "input": "scratch/assignment0069-render-frames/front-original-027.png",
+      "sha256": "2A1CAE1FA6CE7FD8001E1D86578B4186FDDDA102BF4B9D3B74B796F8B11AFF8E",
+      "pixelSha256": "CDE8CACA65BF96CB0E450C069B74C0AA47DDCC73A3C1E0060416E4678FA15C62"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 27,
+      "time": 1.0833333333333333,
+      "input": "scratch/assignment0069-render-frames/front-candidate-027.png",
+      "sha256": "5DD5CC934150EE87C0EBE453BCEE2117F2D13BE702A3731C78A827F25017F910",
+      "pixelSha256": "5878634C5FC24BB5FD72C1E4A749ACAA13BB432A26381048DAB70BDCE4445722"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 29,
+      "time": 1.1666666666666667,
+      "input": "scratch/assignment0069-render-frames/front-original-029.png",
+      "sha256": "2E54AADABD5660AD42C1407EF55E212A0C3B5031B9CDDB680794E9AC6A2A6C37",
+      "pixelSha256": "FD4040D8FBE849B3C851F2E6B264B974F00A1CDE993E245C3575396DC420328D"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 29,
+      "time": 1.1666666666666667,
+      "input": "scratch/assignment0069-render-frames/front-candidate-029.png",
+      "sha256": "59D5C4084D987DFEB8439DD202691E852B2AEBC21A1516FDFFF94DACF835C3B2",
+      "pixelSha256": "22B840A93A0BCDB872F7F7945534C2C2657BEACC9279EFCAB90F881A37214B64"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 31,
+      "time": 1.25,
+      "input": "scratch/assignment0069-render-frames/front-original-031.png",
+      "sha256": "735D7CBAC22AF640271C9F1CD4873DADF06BC6E79CF7A15468E791DC83C749CF",
+      "pixelSha256": "5D51F82975599CBD68C22CB20DE49E761525D554DCA5F272F0DA214741B369FA"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 31,
+      "time": 1.25,
+      "input": "scratch/assignment0069-render-frames/front-candidate-031.png",
+      "sha256": "C23F048B6242F27D79D9D76A39EF7321DC036FC1E49578A8BEFA85DDDFD08808",
+      "pixelSha256": "CBF942F3A4145A697A9D5A6B5287CB1E8EEAECBA17A6F019ED0836E7A8DCE378"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 33,
+      "time": 1.3333333333333333,
+      "input": "scratch/assignment0069-render-frames/front-original-033.png",
+      "sha256": "33013119D7089C28548C970E75328910FD0B4F98E43628841B96F4DEDCB05878",
+      "pixelSha256": "580AFF368E9D0C732C35100074C5CAE974D9AE452CC4EFE0D1DC4A088A69B468"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 33,
+      "time": 1.3333333333333333,
+      "input": "scratch/assignment0069-render-frames/front-candidate-033.png",
+      "sha256": "6FA896D9A26D6EF0D96206D26F41037563BC8A961B98FBE44808D2DACD1EFBB6",
+      "pixelSha256": "3A16F95F7B67515570BA2525120262C00C11BA10483CC4590C563BAD2022435C"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 35,
+      "time": 1.4166666666666667,
+      "input": "scratch/assignment0069-render-frames/front-original-035.png",
+      "sha256": "8696FC28C0DB16DA548D3A1A9880712C9A853947C36080197A216A6B754DC421",
+      "pixelSha256": "7B738270CD7CC481AF7F5ECA86F8768C6BAC2552FED0AEA230B98A753F1ACA7A"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 35,
+      "time": 1.4166666666666667,
+      "input": "scratch/assignment0069-render-frames/front-candidate-035.png",
+      "sha256": "06DBBD1A6EFC6E1D1B51092B3CB63C10D4F3BF9355DD24668391747A06111ACB",
+      "pixelSha256": "070DEAB8CED32C9104D96BA262C5683778154B0FC654765C138884EA4A9695AF"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 37,
+      "time": 1.5,
+      "input": "scratch/assignment0069-render-frames/front-original-037.png",
+      "sha256": "F26C7F3F3387304FA8B982C92BDFAE541FF1682E81FAB1A61BA21940F6A9DA59",
+      "pixelSha256": "6EF3E03F4DC1F9540CB47CC69BBA09DA76EFA1A3287ED5DB7413B995CF096643"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 37,
+      "time": 1.5,
+      "input": "scratch/assignment0069-render-frames/front-candidate-037.png",
+      "sha256": "0440F23C04AC02688ABF7AA9406BE6B2A7E149D346FB702E5D53347DC6D406C0",
+      "pixelSha256": "B3BC15B82BE7C235AD8FB9982BE5A62B1341D7FA313210F3DBB2A29DBFCF8448"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 39,
+      "time": 1.5833333333333333,
+      "input": "scratch/assignment0069-render-frames/front-original-039.png",
+      "sha256": "03D83C599AE03E600E1C7E1B063FCF5CFBADE2E3B023F7F9EC85AE96DDDEC750",
+      "pixelSha256": "D4A483435F5ECBE6F4062331F0174662E9CB83B0B47CB291945E30B16100902A"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 39,
+      "time": 1.5833333333333333,
+      "input": "scratch/assignment0069-render-frames/front-candidate-039.png",
+      "sha256": "E480F590742389B14F581D4D2E8CC9CCD9D7AE6CA67EA07988F3916B21D5F341",
+      "pixelSha256": "3E5095678A277DF3CBD9ACB39F3345C0DDB92FDCF1E8DEC06A604463080FA9F5"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 41,
+      "time": 1.6666666666666667,
+      "input": "scratch/assignment0069-render-frames/front-original-041.png",
+      "sha256": "6C85009DA8B45AD13BF9D2B6B039D105D39E207734CA13079814E6F69087EA39",
+      "pixelSha256": "16951E6B87BE5C80F3F377337EC470CEA829AC4F2DE65B2A96742A37FC96689F"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 41,
+      "time": 1.6666666666666667,
+      "input": "scratch/assignment0069-render-frames/front-candidate-041.png",
+      "sha256": "68E92D7EB401728159211EB5309C6D4CBC18C4A59F2B9B2C662DD5F5DD74E31C",
+      "pixelSha256": "498108999BA39B84DA5A0BE4A6BE2F37D36452F70F1CB97D8E6A4D0F211F664D"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 43,
+      "time": 1.75,
+      "input": "scratch/assignment0069-render-frames/front-original-043.png",
+      "sha256": "72CF66102D6366D2243BD3604F4F3C2C741628D79DA65DE544540397DB86FE17",
+      "pixelSha256": "0DD451BB4092E765FD918B7E430821DA5337EEACA3853837CB7B67713FC6467B"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 43,
+      "time": 1.75,
+      "input": "scratch/assignment0069-render-frames/front-candidate-043.png",
+      "sha256": "687193132C14F328C7520005AA9D11FC0856E6BCA12204976C1234A1C16E5A47",
+      "pixelSha256": "9062F5DEA7C56C7CAEEC13B1DCF6A24A842A2C368FB6D3118EECAF1523D855E4"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 45,
+      "time": 1.8333333333333333,
+      "input": "scratch/assignment0069-render-frames/front-original-045.png",
+      "sha256": "9B88D7825F06A2620681EFAC265CC9297AEB3AB6F5B48292710835B6F1759C9A",
+      "pixelSha256": "84762DF61D6101B33C2746506DF8ADA4E32B70BA951878A74FD5D6266AA60C00"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 45,
+      "time": 1.8333333333333333,
+      "input": "scratch/assignment0069-render-frames/front-candidate-045.png",
+      "sha256": "C480FF7A4835696EA7ED01AB7F40CE922D4FA389324D062C81FABB475E41A012",
+      "pixelSha256": "342728CEA494A2E83855DF93BF1F4ED7676DDFBA25B538E933C8691C2212E469"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 47,
+      "time": 1.9166666666666667,
+      "input": "scratch/assignment0069-render-frames/front-original-047.png",
+      "sha256": "04E48891E3121FF28FE706B0F891C5863FFBA923B2D0AE00803F778EA2515BE3",
+      "pixelSha256": "F346AAE35A2ECAC0B421345ADEC51C5C0611E146287D3DB082E1F7487DB7D6D9"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 47,
+      "time": 1.9166666666666667,
+      "input": "scratch/assignment0069-render-frames/front-candidate-047.png",
+      "sha256": "328B93C49366034B031652AAEA8A1A405D52088AA330B40D2FE2DF8DA245F19D",
+      "pixelSha256": "5187D2FDF4E3DE93FF7D45AFBFDEA23F28813B3176D10BDC51274FC28306E15D"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 49,
+      "time": 2.0,
+      "input": "scratch/assignment0069-render-frames/front-original-049.png",
+      "sha256": "788AA73D224DF6D432771625BFD6782528AF28CD2ABE4AAD11824AD96D1512B4",
+      "pixelSha256": "003F7CE00EF3A9F41575A0E8B94A0B3C3BB2DD189E6002EB2B7D0EB05D8BA608"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 49,
+      "time": 2.0,
+      "input": "scratch/assignment0069-render-frames/front-candidate-049.png",
+      "sha256": "2398A62CA4D9953815ECC28FA4AEA3C4863C18B9FB8BB176EECD695D5C349B3B",
+      "pixelSha256": "87C2E03968F2AB8D83D797017B5519E28D8B9C36903D44C68D7C9BEBC1DD1166"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 51,
+      "time": 2.0833333333333335,
+      "input": "scratch/assignment0069-render-frames/front-original-051.png",
+      "sha256": "60313B4A8EE800B975700FDF9358455CEE200F6E45ADE0FB87777E6378B0789D",
+      "pixelSha256": "F346AAE35A2ECAC0B421345ADEC51C5C0611E146287D3DB082E1F7487DB7D6D9"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 51,
+      "time": 2.0833333333333335,
+      "input": "scratch/assignment0069-render-frames/front-candidate-051.png",
+      "sha256": "B5E49458CEE59156D02767F6439D6E05EEE7D98F6E70F285445D39229FEF51E4",
+      "pixelSha256": "5187D2FDF4E3DE93FF7D45AFBFDEA23F28813B3176D10BDC51274FC28306E15D"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 53,
+      "time": 2.1666666666666665,
+      "input": "scratch/assignment0069-render-frames/front-original-053.png",
+      "sha256": "B096529BADD2318647EC87C6B2DEA39D24DD9CF61A8D28FB664AC522913B69F1",
+      "pixelSha256": "84762DF61D6101B33C2746506DF8ADA4E32B70BA951878A74FD5D6266AA60C00"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 53,
+      "time": 2.1666666666666665,
+      "input": "scratch/assignment0069-render-frames/front-candidate-053.png",
+      "sha256": "8F89F14501639C88DDBCE4F295B4CEC5D511C22CD492E51AE4C5AACF950D07A1",
+      "pixelSha256": "342728CEA494A2E83855DF93BF1F4ED7676DDFBA25B538E933C8691C2212E469"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 55,
+      "time": 2.25,
+      "input": "scratch/assignment0069-render-frames/front-original-055.png",
+      "sha256": "07EADBD7DDBB980938775921D7D608FB19063FFDD3F878379C13DC52E8F0E0A2",
+      "pixelSha256": "D3C2F5A48B4131AF8DC7247DA65E9DE4C47B3199A3B3E5575C0DC945FACDDDE0"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 55,
+      "time": 2.25,
+      "input": "scratch/assignment0069-render-frames/front-candidate-055.png",
+      "sha256": "283E217C105D86848143DBBE719A8D555303AB4F56C9729EA9A7055EF1A89C73",
+      "pixelSha256": "5078D68F6B09785BD2876CA669F83F2FD434A9AFFCD7370CB9981E1A10B36610"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 57,
+      "time": 2.3333333333333335,
+      "input": "scratch/assignment0069-render-frames/front-original-057.png",
+      "sha256": "DC4C902CDFE33A0AD94E6129656D8248892DDD259FFA30A5EFE73B85C96D0A9F",
+      "pixelSha256": "0C19F5B7DD0889F791ED807DC5289E467D15D1CED9EAF42502AE84EE44328A79"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 57,
+      "time": 2.3333333333333335,
+      "input": "scratch/assignment0069-render-frames/front-candidate-057.png",
+      "sha256": "EAB158C876F21C10FCF38710AA3C0FBBC98DDE58A3E02C44FAC4ED196165893F",
+      "pixelSha256": "498108999BA39B84DA5A0BE4A6BE2F37D36452F70F1CB97D8E6A4D0F211F664D"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 59,
+      "time": 2.4166666666666665,
+      "input": "scratch/assignment0069-render-frames/front-original-059.png",
+      "sha256": "4AF964AC33A291B97E242BFBA0730D4F9544C0115E0AF6D9FA7DAF74AC66D29B",
+      "pixelSha256": "56AA0776D3606142EDA7B0A4A0D93A6D4423B7C862D4F46B2879D989D8A11BAE"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 59,
+      "time": 2.4166666666666665,
+      "input": "scratch/assignment0069-render-frames/front-candidate-059.png",
+      "sha256": "042B19BD9C58B4E55BFB8A40E3AE548F8D41AB399945FEC7CDC4B097D6F41C95",
+      "pixelSha256": "767499511BD312C609A3AE2978BBA9798C5D87C4CD3CBBAEB3F5505CB0535A1A"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 61,
+      "time": 2.5,
+      "input": "scratch/assignment0069-render-frames/front-original-061.png",
+      "sha256": "D30CFEC08265D4E911D776BEFFEB4C28170EA03C8162C59EE1B2FB3C5FAF179D",
+      "pixelSha256": "F4203F3F94AAD15E643560A29FECD5C2053F87FF493388D58ECE760C6EFB8C8D"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 61,
+      "time": 2.5,
+      "input": "scratch/assignment0069-render-frames/front-candidate-061.png",
+      "sha256": "F6D7551F3EEF787C8F1B6013B10ECB7FD753D33D93C38156A6468735B70F608D",
+      "pixelSha256": "87534AED3E76E716B0943E745EEBEF53F506378989854F3CC4DC0BBE0BE96D64"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 63,
+      "time": 2.5833333333333335,
+      "input": "scratch/assignment0069-render-frames/front-original-063.png",
+      "sha256": "D5C9F069BFA234CAC764058E0858C1E729D3E33FBFC3CD274826ABE16F5D3E4B",
+      "pixelSha256": "7B738270CD7CC481AF7F5ECA86F8768C6BAC2552FED0AEA230B98A753F1ACA7A"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 63,
+      "time": 2.5833333333333335,
+      "input": "scratch/assignment0069-render-frames/front-candidate-063.png",
+      "sha256": "3263F799E4CF7D7BF0C1BABAA0A2AE564C8B934DDD4C55D54C8D47BC09A83F49",
+      "pixelSha256": "070DEAB8CED32C9104D96BA262C5683778154B0FC654765C138884EA4A9695AF"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 65,
+      "time": 2.6666666666666665,
+      "input": "scratch/assignment0069-render-frames/front-original-065.png",
+      "sha256": "4C64F30712FDB0398E7DBACC262407E07D3A905CC47A648ED6A68C26F5BAC5DD",
+      "pixelSha256": "3474E6ABCF707B283CDC4BDA5111C971CF1A5DA7C615F2C145250F4B9B847213"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 65,
+      "time": 2.6666666666666665,
+      "input": "scratch/assignment0069-render-frames/front-candidate-065.png",
+      "sha256": "E0E5FAD11E9BE85FA5B55D27D60FCBF2D0365CC7D2D616508C74AE2DBABF6E74",
+      "pixelSha256": "774E4362BA88EEB5B48067D7CD736ED345C8DDBFD1FE1E48C40E06753C8A7463"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 67,
+      "time": 2.75,
+      "input": "scratch/assignment0069-render-frames/front-original-067.png",
+      "sha256": "5D1A87C7C5CBD31FC651E5D65D9676751107314C263520DA9AA1AF274E822289",
+      "pixelSha256": "5D51F82975599CBD68C22CB20DE49E761525D554DCA5F272F0DA214741B369FA"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 67,
+      "time": 2.75,
+      "input": "scratch/assignment0069-render-frames/front-candidate-067.png",
+      "sha256": "E1170CA2C216A5B9CA2A8DFD68AD9C0FE48FB045D86FE60A202B12C75A5D97E7",
+      "pixelSha256": "CBF942F3A4145A697A9D5A6B5287CB1E8EEAECBA17A6F019ED0836E7A8DCE378"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 69,
+      "time": 2.8333333333333335,
+      "input": "scratch/assignment0069-render-frames/front-original-069.png",
+      "sha256": "C401AC30F57578A14F6E9369C68CDC8CF94A3518F19046C731AC786639BE7A43",
+      "pixelSha256": "ADE60905CD783A84AE8BCF330C8AF2C7CDF87F284EC25FA4D66EABD0E179B2BF"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 69,
+      "time": 2.8333333333333335,
+      "input": "scratch/assignment0069-render-frames/front-candidate-069.png",
+      "sha256": "8C93BF3A2B15DF3A29FE714D30BF8CA464834FC1480FAFE62C937009AD96E70B",
+      "pixelSha256": "F596FD07A4CA625977B6A5D8197E401E34C605BB09AE0C2CC324D8B0FEB341E4"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 71,
+      "time": 2.9166666666666665,
+      "input": "scratch/assignment0069-render-frames/front-original-071.png",
+      "sha256": "2195E68C4A5A262855576A4118ADE4628C2E6E110AD00B1759D4DC133C1E1E48",
+      "pixelSha256": "D91BD145052F8AC10BC7D0E8AFC0A569AF9E121E741CA67C4B1D306B202C6F00"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 71,
+      "time": 2.9166666666666665,
+      "input": "scratch/assignment0069-render-frames/front-candidate-071.png",
+      "sha256": "89772E7CA6252A6337CE4EC5B13819EC92A8CDD2152F4CE9243EB929C937A0AF",
+      "pixelSha256": "5775C9F3895D3BE4FAB112DFB7C91C39F963D496374903C54CDEFF7DB8A81525"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 73,
+      "time": 3.0,
+      "input": "scratch/assignment0069-render-frames/front-original-073.png",
+      "sha256": "742F47253909DD693A38EE3612D0CF9D5114CAD0E3B02E68A24148D4DCB14554",
+      "pixelSha256": "44D9005FCEA76CAB98445976EAD4372D569F6DFE5440B03A4AE86206B44365AC"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 73,
+      "time": 3.0,
+      "input": "scratch/assignment0069-render-frames/front-candidate-073.png",
+      "sha256": "1F35A77EBBCAB8EE3203ADC2CAAF19D0EC73CBC0F0993A3310F59A0E67001D89",
+      "pixelSha256": "68831124B8575444A9CF03C74C36B0B0B9152A995902663670F92B55A4B60354"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 75,
+      "time": 3.0833333333333335,
+      "input": "scratch/assignment0069-render-frames/front-original-075.png",
+      "sha256": "597C3B90CE6C5AC97D3CD8C6F16E69AF339B38CBD09A1F2D2C9625F9F14A2877",
+      "pixelSha256": "5486893F1B1391E106DC493E46507ABC97A0D5B86920C168BD3DF4A88D80CDBF"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 75,
+      "time": 3.0833333333333335,
+      "input": "scratch/assignment0069-render-frames/front-candidate-075.png",
+      "sha256": "D4F73E068DABB3C0D0C9E7902F1E2D161BD0145D6B9833B3B54F881292AE25DE",
+      "pixelSha256": "21CDD3739D1FCAEA06515A712368E1AFD6E2D4888F6457067DF04D0D4C3A5C41"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 77,
+      "time": 3.1666666666666665,
+      "input": "scratch/assignment0069-render-frames/front-original-077.png",
+      "sha256": "3222BE2EEE0337331B63E41235EC48938C701E35D4962251C0AC214333E1AA32",
+      "pixelSha256": "C8704E8779B857A906D6F39998B018F1EED46C0B35D30D7AB9E8E5DF9E942E2F"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 77,
+      "time": 3.1666666666666665,
+      "input": "scratch/assignment0069-render-frames/front-candidate-077.png",
+      "sha256": "F43BC84AE1E3295093598DFC22104C989E2A7C166B1F4385FDD950E5CB0FA314",
+      "pixelSha256": "1166A7377513BDD2BDE995DB7E92E3F58EDD0F1D06DC3CB921353A6122BB99F2"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 79,
+      "time": 3.25,
+      "input": "scratch/assignment0069-render-frames/front-original-079.png",
+      "sha256": "A877D1E30C8BA6384DDEA8A97F4BAFB07C176313815C7B66838B165DB1C9F625",
+      "pixelSha256": "99CABF8B150B2AD294453096FE7A70640843D9F93B562DF28F589944A578175F"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 79,
+      "time": 3.25,
+      "input": "scratch/assignment0069-render-frames/front-candidate-079.png",
+      "sha256": "FA33D19F377D5ABE7BDCC82C78AFCE2A9A248921A13867EB82ECE90A499BE502",
+      "pixelSha256": "36731B0ACF28697514047EC50806CD0B974142305C354DAF2489FFC247940E5F"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 81,
+      "time": 3.3333333333333335,
+      "input": "scratch/assignment0069-render-frames/front-original-081.png",
+      "sha256": "04471033DAF8E59FA6214FABFED629507688DF8373CEACEC29F3DED5ED2207E1",
+      "pixelSha256": "C737D7BFC6DE4BDF61B7DCE444B9C07FC4BC9EC6C1FA0B7A6EEF8F8BC8830DAA"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 81,
+      "time": 3.3333333333333335,
+      "input": "scratch/assignment0069-render-frames/front-candidate-081.png",
+      "sha256": "F4BE3BEA81CBDB2FC8D4DF2191268A43AED142936343FEE2092E908D209F19CD",
+      "pixelSha256": "254A25CFDBB082F30C22C004D1C489745FE933FE566ED6C83283EA20E2F4C9FE"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 83,
+      "time": 3.4166666666666665,
+      "input": "scratch/assignment0069-render-frames/front-original-083.png",
+      "sha256": "548B11422FBBA1C859CAB463C753F3F1895C96225CF16F151A71584A0150AF84",
+      "pixelSha256": "1E8E82E7C773A053BDC121D08833204188047BCEF844D589CDBA84F3A34D1750"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 83,
+      "time": 3.4166666666666665,
+      "input": "scratch/assignment0069-render-frames/front-candidate-083.png",
+      "sha256": "6D4DB04736AA06F6F3395F8976B484FFAAB0C6C9B58F2D733A33186118D5279C",
+      "pixelSha256": "23B495C59A12E4B7AC396C78C70D862096CA81AECD5CE660D2448F4E00C3D742"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 85,
+      "time": 3.5,
+      "input": "scratch/assignment0069-render-frames/front-original-085.png",
+      "sha256": "51A8FCF989D94C1A58702D798434CC18573D0390376A9A582D9E8A5054210EB2",
+      "pixelSha256": "7EDF0E44E852275BB67470C08F964A1120CC2DA8C28215814E58897F01C9211E"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 85,
+      "time": 3.5,
+      "input": "scratch/assignment0069-render-frames/front-candidate-085.png",
+      "sha256": "99AA1A0B3018BD49DFFEE782C308026B507717156D08DCE88F4D89686728D0F6",
+      "pixelSha256": "E05E9222935C4B82D1BC1B2423E30EBDB20F58A658F28F3BDBC57BF66D0620E2"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 87,
+      "time": 3.5833333333333335,
+      "input": "scratch/assignment0069-render-frames/front-original-087.png",
+      "sha256": "D89232BF0B6F38B6CC8F26557A478B2BE94E5214B1259DD662501DC92062F829",
+      "pixelSha256": "C93F2D9DA3FBACB8B9943389B8E5F87B93AE8F0D091273A6B6B000AC6908B26C"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 87,
+      "time": 3.5833333333333335,
+      "input": "scratch/assignment0069-render-frames/front-candidate-087.png",
+      "sha256": "68A5892C8126C77C0B3C585C27DF56B662FB6EC6BBFC5E525FC1DE80040F78F7",
+      "pixelSha256": "242E448AB666A4339CFCA36C3330A9D95FF1DCD718A78D4DA4F78CF2484CA669"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 89,
+      "time": 3.6666666666666665,
+      "input": "scratch/assignment0069-render-frames/front-original-089.png",
+      "sha256": "DD892F35E97549C38733B264C46EE163198971DA5436C01C7000AE1F5BD1A534",
+      "pixelSha256": "CD60334AAEC955976087900D6C548E59CE88223B63E4B688C2DEDF31D24B0620"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 89,
+      "time": 3.6666666666666665,
+      "input": "scratch/assignment0069-render-frames/front-candidate-089.png",
+      "sha256": "25FD5D5AB07BAED5F9D6A10CB63835B5D94F6F8F772B5D986E8C6BEB47A29552",
+      "pixelSha256": "ED88DBD47890C20A826F4B81F54EB906A0C033D84303D7674ABB54A241CC2F97"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 91,
+      "time": 3.75,
+      "input": "scratch/assignment0069-render-frames/front-original-091.png",
+      "sha256": "D7DA4573D60DF21F370237B549028CB01D777FAAE551A1BF3367348818522805",
+      "pixelSha256": "2B05A2030C5F192193F0C7A2051D5D6E6D43C27AECD78B3E46FB8F530D1F25A9"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 91,
+      "time": 3.75,
+      "input": "scratch/assignment0069-render-frames/front-candidate-091.png",
+      "sha256": "B4593A3942C7F44E127E55D1EFFB054E2307FE5E4EF7FFBCE9F780508935BBD8",
+      "pixelSha256": "0283FDF7BC5B26C92196535F15D9E9B0B2180A3E84D12119845EFA0A7BD16F70"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 93,
+      "time": 3.8333333333333335,
+      "input": "scratch/assignment0069-render-frames/front-original-093.png",
+      "sha256": "4076F7DF9219F3B18C3B783F0C2B4182BEB863ED4F347F61EB0D1955EC1A6696",
+      "pixelSha256": "725ECFB959685D3FCAF42370D9A553D084ED5AE90CEC93E599DB2EE2F144918D"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 93,
+      "time": 3.8333333333333335,
+      "input": "scratch/assignment0069-render-frames/front-candidate-093.png",
+      "sha256": "36AFDF001D11401894B7BFB9E5CC7B129656E863629907FE588814CD04BC8DD6",
+      "pixelSha256": "06F1F46D017BFE790E86C159FB390BCDF2DDC5BEFBC98BC51D7931CA6E7CB1EF"
+    },
+    {
+      "view": "front",
+      "label": "original",
+      "frame": 95,
+      "time": 3.9166666666666665,
+      "input": "scratch/assignment0069-render-frames/front-original-095.png",
+      "sha256": "0644318BDBD39F37928881240EED0C44A789922B4418634C4CEA45CFC8A3779F",
+      "pixelSha256": "711C020FA303DA6E013696BA1DC6892FCBA65413A343EFE96FC54E3188A90607"
+    },
+    {
+      "view": "front",
+      "label": "candidate",
+      "frame": 95,
+      "time": 3.9166666666666665,
+      "input": "scratch/assignment0069-render-frames/front-candidate-095.png",
+      "sha256": "01EBDBCC29DEAA242627B1AA64FF5F0D57B154195FA03F3BE413B2C16A951D1C",
+      "pixelSha256": "ACE7DC9E240A41F04D95DF2E9E7EFC849D1164A83E1577A89880C04E83EE2FEE"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 1,
+      "time": 0.0,
+      "input": "scratch/assignment0069-render-frames/side-original-001.png",
+      "sha256": "3E6423EE373841FCD8BA4E3CF9BC38EEF7555EA69094E2D1A9ED4CF3AC37DC1B",
+      "pixelSha256": "23335395F2AEE9E3EC40D4956EA6F3621D204046C652F1A38703883E4B95E7B9"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 1,
+      "time": 0.0,
+      "input": "scratch/assignment0069-render-frames/side-candidate-001.png",
+      "sha256": "B2B010929662528C05F005CA76532911285ECCBAACD29718C5B7EFD1FF70A23F",
+      "pixelSha256": "23335395F2AEE9E3EC40D4956EA6F3621D204046C652F1A38703883E4B95E7B9"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 3,
+      "time": 0.08333333333333333,
+      "input": "scratch/assignment0069-render-frames/side-original-003.png",
+      "sha256": "E76C88851D8A6EC6D8C1636275302530FADDF2B617364F66AB645F03A63611DC",
+      "pixelSha256": "93571A6A73532CBEEB8B5A20C2FE68B1D9A2F205F4C827ADB32D55AA74D8507B"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 3,
+      "time": 0.08333333333333333,
+      "input": "scratch/assignment0069-render-frames/side-candidate-003.png",
+      "sha256": "749B8B30A605CEE8BFAE1D3D5118139DBF037AD04C992ACE128082FD08A12E3F",
+      "pixelSha256": "A3F7E88C944D1FA8DC2F12D739FC8B73B96DFF6487A48A634D325894E301A6A3"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 5,
+      "time": 0.16666666666666666,
+      "input": "scratch/assignment0069-render-frames/side-original-005.png",
+      "sha256": "11957E9FF53C596D9EB7241D902852E092C8ADDAA7815E0B777679478DA4E988",
+      "pixelSha256": "CDAF95B2028E7779E99559A8344EBE8F52D44ACA91D761B0040A8374C8BB3E27"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 5,
+      "time": 0.16666666666666666,
+      "input": "scratch/assignment0069-render-frames/side-candidate-005.png",
+      "sha256": "D8444B06A272B34C5C2AA9C62BAECBA47D7D6159080A17577B6DDB0C83A3BB16",
+      "pixelSha256": "15BFF9F107C089AF28D32E6D69995BE56DFA5540DAA17FE9C51BAFD53B390E1A"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 7,
+      "time": 0.25,
+      "input": "scratch/assignment0069-render-frames/side-original-007.png",
+      "sha256": "86795B77B399CCC4CC7F41FEA41673BB6E9203B9407B3A33A5FC98465B3C7E1E",
+      "pixelSha256": "881AF341F8E65234E8EF1556E0052040B0C30410F4457B7CCD3EDEDB8E946E5D"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 7,
+      "time": 0.25,
+      "input": "scratch/assignment0069-render-frames/side-candidate-007.png",
+      "sha256": "5E891FB3F9656C4198CAC66E3DFCB34E49287BBF4280F72B3D4CFCA44B0C32CD",
+      "pixelSha256": "BBD90025A5A0EDBCC04FB0B364658708DB86585B06F565B531F4ED9FD737F85C"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 9,
+      "time": 0.3333333333333333,
+      "input": "scratch/assignment0069-render-frames/side-original-009.png",
+      "sha256": "BB23BBD7CBDF5C5C95E80B08419F19C7ACB6DE566FE4FD64934789F4388C53CF",
+      "pixelSha256": "3C6FE5B53041F90643C982F17470A53A6F6EB406165186461F1C4FF11946FA29"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 9,
+      "time": 0.3333333333333333,
+      "input": "scratch/assignment0069-render-frames/side-candidate-009.png",
+      "sha256": "7CBE95A7C807CA396F030BBCF2BDA83152386855B2E5389631D427E535CBA3E6",
+      "pixelSha256": "844739987F189F1872168B5AEF4C157E89DB833FA543EB1EA381423058C2DB6E"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 11,
+      "time": 0.4166666666666667,
+      "input": "scratch/assignment0069-render-frames/side-original-011.png",
+      "sha256": "2EFBD08B89E317E41A45E7F3EB4F0321EFD9EB971E3054E32C95EA99AC3739F6",
+      "pixelSha256": "4F2442F60C5B1502CD473097F71F9CC3BD7D529A9D146FA93942092267EA67C5"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 11,
+      "time": 0.4166666666666667,
+      "input": "scratch/assignment0069-render-frames/side-candidate-011.png",
+      "sha256": "9FBA395A3EED072681ED0EA8FA2FD4203910784318BFFAD178B04067FA8C9949",
+      "pixelSha256": "D039BFDA093F6D3664D90C9489ED40CC06C7E60A36F6095CE218B5077229584C"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 13,
+      "time": 0.5,
+      "input": "scratch/assignment0069-render-frames/side-original-013.png",
+      "sha256": "B65734F9FC3AAAF8AD0C83FA445146E93134626E226A590142A21C9390058430",
+      "pixelSha256": "853BFC49E1E0DA69E2F95410619F662A115746B71026218F7196327E86681720"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 13,
+      "time": 0.5,
+      "input": "scratch/assignment0069-render-frames/side-candidate-013.png",
+      "sha256": "1A22A479224EEA153093A0234F24A027651B83E263A60C6B0D6687669CFECBD4",
+      "pixelSha256": "2B66ADEE0BC16DA9F27C79950EB722686E6DC36E8DF39B01425FDFF1087B599B"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 15,
+      "time": 0.5833333333333334,
+      "input": "scratch/assignment0069-render-frames/side-original-015.png",
+      "sha256": "976EF952677D66A82D4B4C375DFB6937EC42232DCF6704F52F732AFAB713DA07",
+      "pixelSha256": "0B643201B98A164FD06873D616C8A892FAA780BA5C68F62EAE009823C2CE169E"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 15,
+      "time": 0.5833333333333334,
+      "input": "scratch/assignment0069-render-frames/side-candidate-015.png",
+      "sha256": "B63AA7F4BA8AB4291613582B25EF9CBDCC2444E4E1ABE79DC2E273731B673E52",
+      "pixelSha256": "03E3C4B854B201686AFF3D2CBCC676D8472114C53383D598F8794A426FA311B7"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 17,
+      "time": 0.6666666666666666,
+      "input": "scratch/assignment0069-render-frames/side-original-017.png",
+      "sha256": "22B82C268C7875DF34E2A6AF694B9EE05D6083F746019713E0E5CD497BDB6D30",
+      "pixelSha256": "2FB278011ECE0AE9B602D889F56CC2C33B8003FE23CF1CDACC2D5CD7F83BB648"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 17,
+      "time": 0.6666666666666666,
+      "input": "scratch/assignment0069-render-frames/side-candidate-017.png",
+      "sha256": "871B4D9BC282A569742A480F7C0149BACF5041555933D2E4F2DD08BEA634634F",
+      "pixelSha256": "17E048B2819B8BB9EF663C70488C31F74C5E3429A14230E4EB298AC5C6691205"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 19,
+      "time": 0.75,
+      "input": "scratch/assignment0069-render-frames/side-original-019.png",
+      "sha256": "715921CEE332E2F5E0CA928D087BC40C6FDD0DF25C80E4CC0F965534FB48EE51",
+      "pixelSha256": "D4AD313EE00C36CE21A87008A083BFFFC5437F1863039B71B9ACDB5FE2FE7413"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 19,
+      "time": 0.75,
+      "input": "scratch/assignment0069-render-frames/side-candidate-019.png",
+      "sha256": "F56AF67DCC67400F1AA7240C367E7C89DBFB9E93E4C291A9C3882B53D9B056DB",
+      "pixelSha256": "3C4F13189574B822B6BD90A0CAE50C8C315973092E4C706052195DFEF487C673"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 21,
+      "time": 0.8333333333333334,
+      "input": "scratch/assignment0069-render-frames/side-original-021.png",
+      "sha256": "483012874BA36BE5721B1B1EFB248208E1E71CACA6334B12E0DA73309E9ED6FA",
+      "pixelSha256": "1B0A5B096C211C2BB054302AF4A3527E49C51BFDA9FDFA8686EB30492CEFF4FD"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 21,
+      "time": 0.8333333333333334,
+      "input": "scratch/assignment0069-render-frames/side-candidate-021.png",
+      "sha256": "59EEA8409FAE68F51949FD67D0250EE41718E84410A0A5A05516E9EBB244BA32",
+      "pixelSha256": "BC05B5BC70481C458C68095DE1989C558B4C9543528558DAD3DA6268B4ABA5D9"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 23,
+      "time": 0.9166666666666666,
+      "input": "scratch/assignment0069-render-frames/side-original-023.png",
+      "sha256": "F3207EDB778721D3BA6CB9DAD5BED39D66398B7689BD817080301971AF38E486",
+      "pixelSha256": "7047451382A7373206357BE7F3B5E5D5DE42F3F8023484EFF371203BADDFDF41"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 23,
+      "time": 0.9166666666666666,
+      "input": "scratch/assignment0069-render-frames/side-candidate-023.png",
+      "sha256": "359C00F4262D8245711232912E61624CD60832B71244CC68F7F51774C0DCD88D",
+      "pixelSha256": "EB8D9C55E7CF8F606F31A6CCE7956C419A1A641C27687D4FE2FEA6D593E92ACE"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 25,
+      "time": 1.0,
+      "input": "scratch/assignment0069-render-frames/side-original-025.png",
+      "sha256": "C4E72A7E1D44CD26CA40A7838A78CC39AD11AED2B2BE8E780D9B7596067C7FED",
+      "pixelSha256": "8FEFDA2E6A4752E7A9D0018FCBDD43A2A697A042BD5DBA57C820314E7D146143"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 25,
+      "time": 1.0,
+      "input": "scratch/assignment0069-render-frames/side-candidate-025.png",
+      "sha256": "2DD7FFE4B881900781214C0C821EC4F30BC4F208EF6C362A61A7EAA996DE0E4C",
+      "pixelSha256": "9CA2C544258D0BB5C0232D24FC63B1B190F06BA92437FDF32A4B0EE69C76A454"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 27,
+      "time": 1.0833333333333333,
+      "input": "scratch/assignment0069-render-frames/side-original-027.png",
+      "sha256": "8DAB69AFE63505FC7E09C075428616E66631500EA739FF120B209DEC337B91EA",
+      "pixelSha256": "80E625B1E47226E45D0EC4C9ED7D9F2497A78C9BF1A248E57F9BBA6663536820"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 27,
+      "time": 1.0833333333333333,
+      "input": "scratch/assignment0069-render-frames/side-candidate-027.png",
+      "sha256": "79B757B66FCC7E64558E3CB546C4D4A7CED6D4C1682F8CA2AF72FFB5CD5A430D",
+      "pixelSha256": "894461B03D92D3E2BF7B160F6F4E7D805023DEC77644F68447BA1430BF3D96BB"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 29,
+      "time": 1.1666666666666667,
+      "input": "scratch/assignment0069-render-frames/side-original-029.png",
+      "sha256": "12BF0221A88A730BD6FDD361347A8E7B8D5D5698ADCB911CD32C89D478C59695",
+      "pixelSha256": "A3C69F2B2B53D3E961181726043D0FD54E9EB3F1F3FE97F192137E8D026B0A12"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 29,
+      "time": 1.1666666666666667,
+      "input": "scratch/assignment0069-render-frames/side-candidate-029.png",
+      "sha256": "70707845555DB6EC90878BF73633C36E1DC438314186820D426A6512867A8658",
+      "pixelSha256": "1A0BBCC4B41C740A2D42ADDBFFA1E6CE1233B963FDC9F0DFDCAAA6DC96797BC9"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 31,
+      "time": 1.25,
+      "input": "scratch/assignment0069-render-frames/side-original-031.png",
+      "sha256": "808181E97D40FDF4A35173EE44965FB1D70EF7B0151558C9733A5A57E69AE6A2",
+      "pixelSha256": "DE4A7DE4EA6F4E886708EBEDB75D1AFE8432A52BBE18D9F26D00A22C465D8C46"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 31,
+      "time": 1.25,
+      "input": "scratch/assignment0069-render-frames/side-candidate-031.png",
+      "sha256": "171AE4BC686D3025386BCAE6ADE08A1711013A2EAE46D50C9DCA5C657457C6D6",
+      "pixelSha256": "230648AA60679F72FBF2D86F50C82BECC78E2E1F75A749653BB70024B3845711"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 33,
+      "time": 1.3333333333333333,
+      "input": "scratch/assignment0069-render-frames/side-original-033.png",
+      "sha256": "1CDFC85FBD2438D3B02E169ADA968D8F0EA2CCD112D4BDFDE30AD09876E538F3",
+      "pixelSha256": "D730857F8CCC1AF641C9AF9DE29B3CF1B5C740203FC5F92CA1FBAB047A86E95C"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 33,
+      "time": 1.3333333333333333,
+      "input": "scratch/assignment0069-render-frames/side-candidate-033.png",
+      "sha256": "9E85175A23111EC76908A37E213BD420F6FFFD9520DE365857DA44197AC82A4D",
+      "pixelSha256": "F3CF94820A216E1728F9053CB30996F4A79F1C2C2ADAA55A48A74C04FEAEB061"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 35,
+      "time": 1.4166666666666667,
+      "input": "scratch/assignment0069-render-frames/side-original-035.png",
+      "sha256": "F25395BC6355D5DFF495BC3E0D94305A0EF7AC7F7F8C6120B6BFCC3E544B84A1",
+      "pixelSha256": "FDFD5E5377BF68791AB59F6C217EADBE355C486A573591C37D49BCC02D29B547"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 35,
+      "time": 1.4166666666666667,
+      "input": "scratch/assignment0069-render-frames/side-candidate-035.png",
+      "sha256": "F6E099EA4EBAFB26320C608608C5D9DE697B26FD91DB1CA6BC6FCD4E61D0C4B4",
+      "pixelSha256": "08C71E14889292B7B6945D2A98F2D23CE668C1230D001D713AA01CB7784AC055"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 37,
+      "time": 1.5,
+      "input": "scratch/assignment0069-render-frames/side-original-037.png",
+      "sha256": "A5EFA67C81E57B88D850CEA7119D04AD5D0003EEE547A3CDC61201ACE5EFEB54",
+      "pixelSha256": "6973145BAB57417225C908AA030152B013AAFBE50DA597BCD6E2592C65C45602"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 37,
+      "time": 1.5,
+      "input": "scratch/assignment0069-render-frames/side-candidate-037.png",
+      "sha256": "8FCF1E51E45F4034E85A1D4CF50AD19CB8F527341AF51E29D15DA0B5C9C7701D",
+      "pixelSha256": "4FEDECEC9CE3571B32FE46CD5B3C94D559E384627C4541B8CFA56D4B9394C4DB"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 39,
+      "time": 1.5833333333333333,
+      "input": "scratch/assignment0069-render-frames/side-original-039.png",
+      "sha256": "51635F99EA9A8418ADC2682E6A06533337B5D9C3538B6F50E95FE52610D3CBB6",
+      "pixelSha256": "FD7B602A15D0AC5062AD481A4A15BD2D6D286AD972D76C5ED1088CE7D0DA4701"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 39,
+      "time": 1.5833333333333333,
+      "input": "scratch/assignment0069-render-frames/side-candidate-039.png",
+      "sha256": "392CD6422F191A208E09EAE34ACCF232C9AF2FEAEACF792192B3B7D8000D0B53",
+      "pixelSha256": "E3838EA703E60DF76FDF1F48D854EF94E634964356E73AAC9110BAC1088969B1"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 41,
+      "time": 1.6666666666666667,
+      "input": "scratch/assignment0069-render-frames/side-original-041.png",
+      "sha256": "0576990073FA4385B90DE68B57F2EAB684CBD284CDA78A08A7FFAE2ECA2D87AB",
+      "pixelSha256": "E828B0DBBD6C01E51E3E490B10D33BBB63E635AD2C7A05E0ECDEF7214D916E29"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 41,
+      "time": 1.6666666666666667,
+      "input": "scratch/assignment0069-render-frames/side-candidate-041.png",
+      "sha256": "3C0081510A25A05DF2789909721897DE849E38F8E995444072F9ABD16A92A28D",
+      "pixelSha256": "F8E4C565ECDB311C5C2F443C2179D223821F52B6F4BDE7DA3C07D827C407C80D"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 43,
+      "time": 1.75,
+      "input": "scratch/assignment0069-render-frames/side-original-043.png",
+      "sha256": "C3300E5BD2774B165425FA27B1F041F2D04B6FAC13975BE9B67424D82FB5E241",
+      "pixelSha256": "FB7EC978EFEAE9312F3D2543A0FB8A1A46A68755A59A1782F1C50837502B351A"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 43,
+      "time": 1.75,
+      "input": "scratch/assignment0069-render-frames/side-candidate-043.png",
+      "sha256": "BCF64892AB9C4F93B9246628B3C39A4F2257678C7CBF079973670C23B481FE0E",
+      "pixelSha256": "E3FBF432D4F8AE4C67A33BBF198BDEF6FB4F18550B20DF912E94DCE0C49E0C9D"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 45,
+      "time": 1.8333333333333333,
+      "input": "scratch/assignment0069-render-frames/side-original-045.png",
+      "sha256": "862EE957691EC6F9BE90E74A2045CF20484FF536C6CD7C75C96E81F877616334",
+      "pixelSha256": "F9B0F4871A6422E0543008C47D9237E165AD011793516A2BDC321D0614F82506"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 45,
+      "time": 1.8333333333333333,
+      "input": "scratch/assignment0069-render-frames/side-candidate-045.png",
+      "sha256": "65B586FA6A523A227B31CDA669F04884CB3A7254AB8663B679DCD6BABB535F01",
+      "pixelSha256": "95EF74763276DB62E15FA61B83CDE146472C35260C4DEBB757EBFFE18100628F"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 47,
+      "time": 1.9166666666666667,
+      "input": "scratch/assignment0069-render-frames/side-original-047.png",
+      "sha256": "1DFF30E9CDE97FDF1953A75456429ABAC76035826D64E7892424D6EFA78DBE78",
+      "pixelSha256": "569DAAEEF9A0633983F0AE086A6AB3468C2B99536B83B855FC3EAFD07AF5CA51"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 47,
+      "time": 1.9166666666666667,
+      "input": "scratch/assignment0069-render-frames/side-candidate-047.png",
+      "sha256": "62F4E871D03D4F2E69104A0DE6B62AA4C4DA4F217BE09A6C7D83527CA3E8E8B5",
+      "pixelSha256": "1803C98129ED4DAF34A877F8A570F4053017D3FF90CD61277FB9803144CD74BA"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 49,
+      "time": 2.0,
+      "input": "scratch/assignment0069-render-frames/side-original-049.png",
+      "sha256": "CFB4F360B1846C53D5997E5956EA32FC75096EE5ECEBE52285383247CF412C00",
+      "pixelSha256": "F104697B01B00CD385B76D7C745E22035ED86E615B38705A6D7DD534C90EAD9A"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 49,
+      "time": 2.0,
+      "input": "scratch/assignment0069-render-frames/side-candidate-049.png",
+      "sha256": "7F7BCEEECA248D87AD83D59227E4A7081E72809D84D9EDC33A1BDD0E8E831C3D",
+      "pixelSha256": "79C7A01034388255300C8CE05C11963C92856D1648004BB4AE05FA65FB9E39CA"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 51,
+      "time": 2.0833333333333335,
+      "input": "scratch/assignment0069-render-frames/side-original-051.png",
+      "sha256": "07088A4C35917D29E9BD313666E4D86626CD7A365114AFA361CF45F01699FEF3",
+      "pixelSha256": "569DAAEEF9A0633983F0AE086A6AB3468C2B99536B83B855FC3EAFD07AF5CA51"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 51,
+      "time": 2.0833333333333335,
+      "input": "scratch/assignment0069-render-frames/side-candidate-051.png",
+      "sha256": "780096059D9EDEA1317F3933325850BA509005A69B5130FC1D170933631F3A3C",
+      "pixelSha256": "1803C98129ED4DAF34A877F8A570F4053017D3FF90CD61277FB9803144CD74BA"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 53,
+      "time": 2.1666666666666665,
+      "input": "scratch/assignment0069-render-frames/side-original-053.png",
+      "sha256": "FFE3DA743CD9AF4EDCB694A094A34A176C980070BB13E2169968E762B5218F56",
+      "pixelSha256": "F9B0F4871A6422E0543008C47D9237E165AD011793516A2BDC321D0614F82506"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 53,
+      "time": 2.1666666666666665,
+      "input": "scratch/assignment0069-render-frames/side-candidate-053.png",
+      "sha256": "CC0F37A72A123BDEA65C032290B16B653FE3D05DB5C0031E0BD76B8BCDF74249",
+      "pixelSha256": "95EF74763276DB62E15FA61B83CDE146472C35260C4DEBB757EBFFE18100628F"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 55,
+      "time": 2.25,
+      "input": "scratch/assignment0069-render-frames/side-original-055.png",
+      "sha256": "29F02558C32A58FF21ADF8DE000DB8B3698DFC4A7E0CE569FC80390A27655731",
+      "pixelSha256": "3CA7CDF900D3888C111A985B69F4417598EB2DF6A856A72B2F68E002310E1CBD"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 55,
+      "time": 2.25,
+      "input": "scratch/assignment0069-render-frames/side-candidate-055.png",
+      "sha256": "FE673FC69AD32D8F692E2F51DBA5D69E3F5C70FF4A755D0F5A1456C4F33CE2D0",
+      "pixelSha256": "040A673E1A267236DE8D6CB53D181645569D7B807B33D8CD3D2DAF8F574D246C"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 57,
+      "time": 2.3333333333333335,
+      "input": "scratch/assignment0069-render-frames/side-original-057.png",
+      "sha256": "C7054A453A0FF589294C460D0C7E44E243A82D83EBC267D9E55C6463CB74949B",
+      "pixelSha256": "E828B0DBBD6C01E51E3E490B10D33BBB63E635AD2C7A05E0ECDEF7214D916E29"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 57,
+      "time": 2.3333333333333335,
+      "input": "scratch/assignment0069-render-frames/side-candidate-057.png",
+      "sha256": "13B17A97FB825B442B72CE20D930235684A633D26C66B256C72D810727FD99E9",
+      "pixelSha256": "F8E4C565ECDB311C5C2F443C2179D223821F52B6F4BDE7DA3C07D827C407C80D"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 59,
+      "time": 2.4166666666666665,
+      "input": "scratch/assignment0069-render-frames/side-original-059.png",
+      "sha256": "E4304F3511A56A248EAFDCE24FA4F17B925E492CBAA1BDD515A3DC5B7829E88F",
+      "pixelSha256": "451963A6687546670BB07FB7E0E10C533C7725AD012735E51315EEFD3022B1A4"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 59,
+      "time": 2.4166666666666665,
+      "input": "scratch/assignment0069-render-frames/side-candidate-059.png",
+      "sha256": "79A88C00963D24CF1A8BA856FB2512D98CE436A2C9E66C9369DB5A369F50476F",
+      "pixelSha256": "3903E2C6C089FD216BBB3C7A11D7AB3D9C95E99C1FA773EDAACBA8A16DBE141A"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 61,
+      "time": 2.5,
+      "input": "scratch/assignment0069-render-frames/side-original-061.png",
+      "sha256": "2B14CEE98BC50BA707C1E2C381B1ACA6A29E5248DB0102B1B75A72E6DBA5FDED",
+      "pixelSha256": "BFFD215E29592D5FB2B16705B2827BA93AFC651AC348B4E78B7A5BCDEA9BDBF7"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 61,
+      "time": 2.5,
+      "input": "scratch/assignment0069-render-frames/side-candidate-061.png",
+      "sha256": "8A5550B36F0A37B263AE00AE19C2D2309013F7E241676C09F8C3F6108C78970E",
+      "pixelSha256": "CDAF8587113E7166E3A368B76384F635AC3883A250FADA689784BFC69A540CB4"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 63,
+      "time": 2.5833333333333335,
+      "input": "scratch/assignment0069-render-frames/side-original-063.png",
+      "sha256": "F8B15A7C329536A3F6152FF572CAE254FB2E57C2F6674D422EAE2CE810F05696",
+      "pixelSha256": "FDFD5E5377BF68791AB59F6C217EADBE355C486A573591C37D49BCC02D29B547"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 63,
+      "time": 2.5833333333333335,
+      "input": "scratch/assignment0069-render-frames/side-candidate-063.png",
+      "sha256": "D121514D96B1D0CDC57EFECF7B86195AD228E0D81834CF48667CE33B7DE09173",
+      "pixelSha256": "08C71E14889292B7B6945D2A98F2D23CE668C1230D001D713AA01CB7784AC055"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 65,
+      "time": 2.6666666666666665,
+      "input": "scratch/assignment0069-render-frames/side-original-065.png",
+      "sha256": "CDE77353987C0720D3AC0127DDC0F20B4FAC42B870EE40C82C12AAF94D958E56",
+      "pixelSha256": "4C69C96A2557E30D82180CC7DCE3A4A68CE795515662D4C490BE800B97E0392C"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 65,
+      "time": 2.6666666666666665,
+      "input": "scratch/assignment0069-render-frames/side-candidate-065.png",
+      "sha256": "3E7FD62A13D4B4EDF564F6B1A2AA1CFEAFD05A16DE8E2E96185082B1FA8C4CB6",
+      "pixelSha256": "D1459AAC72A7304A01AC84418D52319DA728D9A51A34647ADB8D4CA9A5297585"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 67,
+      "time": 2.75,
+      "input": "scratch/assignment0069-render-frames/side-original-067.png",
+      "sha256": "186C31AC9C46C35DA3FCD488282702065F37F9827FB2CB8F548A4B3827CA6DF8",
+      "pixelSha256": "DE4A7DE4EA6F4E886708EBEDB75D1AFE8432A52BBE18D9F26D00A22C465D8C46"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 67,
+      "time": 2.75,
+      "input": "scratch/assignment0069-render-frames/side-candidate-067.png",
+      "sha256": "70FB567D081A1F8A3204E5CC6C284CA6007A4B2F9357479BF9DEDDA8A2EAF02F",
+      "pixelSha256": "230648AA60679F72FBF2D86F50C82BECC78E2E1F75A749653BB70024B3845711"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 69,
+      "time": 2.8333333333333335,
+      "input": "scratch/assignment0069-render-frames/side-original-069.png",
+      "sha256": "95B6F5AC92C2680426206310E4DA79A3DD17836F2645E9423DC2A8F32EB202A3",
+      "pixelSha256": "300D8A40FFF7E96232305914EC3177AD2E5540E3D6E14EBA82B2639D1418A594"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 69,
+      "time": 2.8333333333333335,
+      "input": "scratch/assignment0069-render-frames/side-candidate-069.png",
+      "sha256": "28023F7B0E380C5B6508B4FAD8551CE071D7FA604123319BCCC47C8C232D1733",
+      "pixelSha256": "993E8C31BD6B2482DBE13CE6F7FAD6A76DE3A997A0E3AE38802D4141AA5F4D75"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 71,
+      "time": 2.9166666666666665,
+      "input": "scratch/assignment0069-render-frames/side-original-071.png",
+      "sha256": "1FC68A1750A4D24DBD6E8CFE1236B84C1A4F9155678A7C92707558BDDF873904",
+      "pixelSha256": "74A8DABC9E29A13E3FDB52FD3D2E2A335503826213A892A18F57C676470B5BF3"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 71,
+      "time": 2.9166666666666665,
+      "input": "scratch/assignment0069-render-frames/side-candidate-071.png",
+      "sha256": "56D2A495E1D2688C22072DF94B3CF2F9806E73FD19EF1FB40F9AEDF56C9528A8",
+      "pixelSha256": "894461B03D92D3E2BF7B160F6F4E7D805023DEC77644F68447BA1430BF3D96BB"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 73,
+      "time": 3.0,
+      "input": "scratch/assignment0069-render-frames/side-original-073.png",
+      "sha256": "1416C9FC9F9174FC92291F3A760E14109544C0CD83A8F9DA12F8B34593556138",
+      "pixelSha256": "621B8CDC1FACAB672F51A3B3128D9ED9B8FE7C67B29098B43A80C8FFF8D764C8"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 73,
+      "time": 3.0,
+      "input": "scratch/assignment0069-render-frames/side-candidate-073.png",
+      "sha256": "9F8CE5002EE8E6DD3BC1F9EB2AFF868DB815D1CAAB8B11CB0BDDAC6B6D1D485C",
+      "pixelSha256": "C542B1BB52D58CDBF1776B5167645421535F1097CFEADDAED347F2175A4A16EE"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 75,
+      "time": 3.0833333333333335,
+      "input": "scratch/assignment0069-render-frames/side-original-075.png",
+      "sha256": "BA243785E28177825BCC5AEA170575D6B5E98EE8255375D8EBE8AA017B98FE78",
+      "pixelSha256": "A653FB20C6EB5009586C884E906AC248785218F0E64EE9F81763714DBC134C8E"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 75,
+      "time": 3.0833333333333335,
+      "input": "scratch/assignment0069-render-frames/side-candidate-075.png",
+      "sha256": "48DA801C12729E0429FC55CA1FFA2E1F686AC82A729FA312156607A3FEA20579",
+      "pixelSha256": "9C0EC30FC915B6B47EED5BD8801A11B762212AE6CBFE60F74825A61194D42F67"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 77,
+      "time": 3.1666666666666665,
+      "input": "scratch/assignment0069-render-frames/side-original-077.png",
+      "sha256": "ECFDEBD03516B497F30B85BDE98649AB95B930BCE1433FF5CDC1933E3D2FF1F2",
+      "pixelSha256": "41BFE04F45CE0AE50962A9EE8383FBB45704D30BEF14D8FE7EEAF07B484A0F85"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 77,
+      "time": 3.1666666666666665,
+      "input": "scratch/assignment0069-render-frames/side-candidate-077.png",
+      "sha256": "B1832A7A8EFC938E14A294BC638BFC520F761539ED23EC5CAFAA85A019CE0E19",
+      "pixelSha256": "D77F1AD5F4E517030157A97391DA04ACB2850FEE9120D0EB13AF368E689C91A7"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 79,
+      "time": 3.25,
+      "input": "scratch/assignment0069-render-frames/side-original-079.png",
+      "sha256": "05DDB0C2663D016B8ADCADB49F72C89E78F05A0F2AF1DB5BBBD1ADD2578FF069",
+      "pixelSha256": "D4AD313EE00C36CE21A87008A083BFFFC5437F1863039B71B9ACDB5FE2FE7413"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 79,
+      "time": 3.25,
+      "input": "scratch/assignment0069-render-frames/side-candidate-079.png",
+      "sha256": "9F0E93AF3C9B4B323F2BD2C69C82C92E2C8B99D71F5A616E182F594AEEAD39E5",
+      "pixelSha256": "5045E22F22FAD2542B04531D6EAD530986A2F986D1E2C9B72AC9B684788F33E7"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 81,
+      "time": 3.3333333333333335,
+      "input": "scratch/assignment0069-render-frames/side-original-081.png",
+      "sha256": "7CBABB1AB8AD82B4AC60CC5F598803B7E6BD89880BCCDAA3CDAD956B92E8B3D6",
+      "pixelSha256": "2FB278011ECE0AE9B602D889F56CC2C33B8003FE23CF1CDACC2D5CD7F83BB648"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 81,
+      "time": 3.3333333333333335,
+      "input": "scratch/assignment0069-render-frames/side-candidate-081.png",
+      "sha256": "D93B28763A9675E50D90F86FA0822C89A4E6F244F7254263639E513BD61C7C2A",
+      "pixelSha256": "17E048B2819B8BB9EF663C70488C31F74C5E3429A14230E4EB298AC5C6691205"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 83,
+      "time": 3.4166666666666665,
+      "input": "scratch/assignment0069-render-frames/side-original-083.png",
+      "sha256": "6774207E07A98184E3EF4B189160067E49BD621118F26CA97E8B01F924ABC9C2",
+      "pixelSha256": "0B643201B98A164FD06873D616C8A892FAA780BA5C68F62EAE009823C2CE169E"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 83,
+      "time": 3.4166666666666665,
+      "input": "scratch/assignment0069-render-frames/side-candidate-083.png",
+      "sha256": "4E4CD5FEAED1D16AE1268199CF060B701BAA2D536361BFA638C1AE86B05BE7D5",
+      "pixelSha256": "0BAF3052D31100C751959CF7BEC3D429ED8FEB115590D7116113B90DAA2A7AB5"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 85,
+      "time": 3.5,
+      "input": "scratch/assignment0069-render-frames/side-original-085.png",
+      "sha256": "9AE066435AA0443B8B4A06126DF0F8825495C2F20BE555D271A78EE6D75D2C21",
+      "pixelSha256": "A019633073686050AD46F3E77ADED56E34AE3BB430B90E5B95C6CEB8ED0500C5"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 85,
+      "time": 3.5,
+      "input": "scratch/assignment0069-render-frames/side-candidate-085.png",
+      "sha256": "B3EDD253249FD7852BE64E1E0CEB5F1801777BF836D21F9BB89C98BC4EDE0F42",
+      "pixelSha256": "EE51B740D9F580A8517EB353220D041D38B0569B3142CB7243BD8AD8920A91A9"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 87,
+      "time": 3.5833333333333335,
+      "input": "scratch/assignment0069-render-frames/side-original-087.png",
+      "sha256": "A203C58C8E575CEEA8F1E9B1843DE07CE1551106DBB03DCCC0528C77C79A8A73",
+      "pixelSha256": "F0371FC1FE257834142DC8E4E663AA3AED70030AB654A01B94EE78F1395345F8"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 87,
+      "time": 3.5833333333333335,
+      "input": "scratch/assignment0069-render-frames/side-candidate-087.png",
+      "sha256": "FD2C8FCB9E362A66F9FF47D7B334968F3D9C0F1C3261FE99921E0B1E7EAEFF08",
+      "pixelSha256": "4431A626EAD3F54702DF8EAE4BAF0F2FEB940F89C87A20851894F2DC14FD235E"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 89,
+      "time": 3.6666666666666665,
+      "input": "scratch/assignment0069-render-frames/side-original-089.png",
+      "sha256": "3A03173B8CF42F45FDE5ED118E6FF2FBCF1197DB3B0265432163E38C3DAEB2F6",
+      "pixelSha256": "3C6FE5B53041F90643C982F17470A53A6F6EB406165186461F1C4FF11946FA29"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 89,
+      "time": 3.6666666666666665,
+      "input": "scratch/assignment0069-render-frames/side-candidate-089.png",
+      "sha256": "AAEC35FD9039A20CEF7FB759E23C1F173785938DB8E2BFA202576E0CBF780F5C",
+      "pixelSha256": "844739987F189F1872168B5AEF4C157E89DB833FA543EB1EA381423058C2DB6E"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 91,
+      "time": 3.75,
+      "input": "scratch/assignment0069-render-frames/side-original-091.png",
+      "sha256": "F9A36E08F119CC7AC414969CA15401E534977987E745EBC1E1D59EB6E6111358",
+      "pixelSha256": "881AF341F8E65234E8EF1556E0052040B0C30410F4457B7CCD3EDEDB8E946E5D"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 91,
+      "time": 3.75,
+      "input": "scratch/assignment0069-render-frames/side-candidate-091.png",
+      "sha256": "5F7EE0451E26581C5A7AB4C8F76A07ACEBC396D07CA3AFEBA90A2E88505A381B",
+      "pixelSha256": "5BF1E970B5E9BA4593C6BFB8541615F7A65D8FE27A9C8080A028543F9951C8D3"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 93,
+      "time": 3.8333333333333335,
+      "input": "scratch/assignment0069-render-frames/side-original-093.png",
+      "sha256": "50319A345AFFEFC0311CF322D57F2E584C19897BAE64752592B896E73D47A16B",
+      "pixelSha256": "CDAF95B2028E7779E99559A8344EBE8F52D44ACA91D761B0040A8374C8BB3E27"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 93,
+      "time": 3.8333333333333335,
+      "input": "scratch/assignment0069-render-frames/side-candidate-093.png",
+      "sha256": "934657B9C7A82727CFFD5C978C2EEA4D21272ECABCA8C9F621AFD02C21E63BC3",
+      "pixelSha256": "397859603EF2ACB768861FEC0F4E28E1C86902C928106F8EE5726A9F2A727C7B"
+    },
+    {
+      "view": "side",
+      "label": "original",
+      "frame": 95,
+      "time": 3.9166666666666665,
+      "input": "scratch/assignment0069-render-frames/side-original-095.png",
+      "sha256": "30A24DF3D64DEC81012EDE1AD5C4B8DBC2D0A57913481539BEDB49B5FF588BE0",
+      "pixelSha256": "93571A6A73532CBEEB8B5A20C2FE68B1D9A2F205F4C827ADB32D55AA74D8507B"
+    },
+    {
+      "view": "side",
+      "label": "candidate",
+      "frame": 95,
+      "time": 3.9166666666666665,
+      "input": "scratch/assignment0069-render-frames/side-candidate-095.png",
+      "sha256": "F40A092137F0CF2824822D72087B3CBF6ECC14CA0B7000742EB83A1668AD3BB6",
+      "pixelSha256": "A3F7E88C944D1FA8DC2F12D739FC8B73B96DFF6487A48A634D325894E301A6A3"
+    }
+  ],
+  "authoredNewAnimation": false,
+  "processing": "Real render tiles arranged in lossless WebP atlases. GIFs add labels and palette quantization. No pose interpolation or image warping."
+}

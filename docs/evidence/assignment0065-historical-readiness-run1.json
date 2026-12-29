@@ -1,0 +1,623 @@
+{
+  "status": "Complete",
+  "timeouts": 0,
+  "passed": 7,
+  "filter": "",
+  "group": "Review",
+  "failed": 1,
+  "run": 8,
+  "cases": [
+    {
+      "notes": [
+        "isolated Mock debit and Flush returned success at revision 2"
+      ],
+      "name": "J01 isolated 006.5 Mock supports 006.5 service debit and Flush",
+      "diagnostics": [
+        {
+          "playerId": -610001,
+          "template": "RealMockTemplate",
+          "live": {
+            "Creatures": {
+              "TEST_ONLY_NM001": {
+                "Bound": true,
+                "SpeciesId": "NM001"
+              }
+            },
+            "Revision": 2,
+            "SchemaVersion": 1,
+            "StarterHatched": true,
+            "Coins": 7,
+            "StarterEggAvailable": false,
+            "Receipts": {
+              "TEST_ONLY_DEBIT": "TEST_ONLY_NM001"
+            },
+            "Placements": []
+          },
+          "adapter": "legacy",
+          "stored": {
+            "Revision": 2,
+            "StarterHatched": true,
+            "Receipts": {
+              "TEST_ONLY_DEBIT": "TEST_ONLY_NM001"
+            },
+            "Placements": [],
+            "IncomeLedger": {
+              "Applied": 7,
+              "Total": 7,
+              "Sequence": 1,
+              "Amount": 7,
+              "Token": "TEST_LEASE_0311",
+              "Generation": 1
+            },
+            "Creatures": {
+              "TEST_ONLY_NM001": {
+                "Bound": true,
+                "SpeciesId": "NM001"
+              }
+            },
+            "Writer": {
+              "LeaseExpiresAt": 1798537784,
+              "Token": "TEST_LEASE_0311",
+              "Generation": 1
+            },
+            "StarterEggAvailable": false,
+            "Coins": 7,
+            "SchemaVersion": 1
+          }
+        }
+      ],
+      "group": "Review",
+      "status": "pass"
+    },
+    {
+      "notes": [
+        "returned=true error=nil liveRevision=1 storedRevision=1 liveCoins=0 storedCoins=0"
+      ],
+      "name": "J02 006.5 service accepts DataStoreAdapter committed gameplay record",
+      "diagnostics": [
+        {
+          "playerId": -610002,
+          "template": "NativeTemplate",
+          "live": {
+            "StarterEggAvailable": false,
+            "Revision": 1,
+            "Coins": 0,
+            "StarterHatched": true,
+            "SchemaVersion": 1,
+            "Creatures": {
+              "TEST_ONLY_NM001": {
+                "Bound": true,
+                "SpeciesId": "NM001"
+              }
+            },
+            "Receipts": {
+              "TEST_ONLY_DEBIT": "TEST_ONLY_NM001"
+            },
+            "Placements": []
+          },
+          "adapter": {
+            "records": {
+              "Review_-610002": {
+                "Revision": 1,
+                "StarterHatched": true,
+                "Receipts": {
+                  "TEST_ONLY_DEBIT": "TEST_ONLY_NM001"
+                },
+                "Placements": [],
+                "IncomeLedger": {
+                  "Applied": 0,
+                  "Total": 0,
+                  "Sequence": 0,
+                  "Amount": 0,
+                  "Generation": 0,
+                  "Token": ""
+                },
+                "StarterEggAvailable": false,
+                "Writer": {
+                  "LeaseExpiresAt": 1120,
+                  "Token": "TEST_LEASE_0312",
+                  "Generation": 1
+                },
+                "Creatures": {
+                  "TEST_ONLY_NM001": {
+                    "Bound": true,
+                    "SpeciesId": "NM001"
+                  }
+                },
+                "SchemaVersion": 1,
+                "Coins": 0
+              }
+            },
+            "calls": [
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610002"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610002"
+              }
+            ],
+            "users": {
+              "Review_-610002": []
+            },
+            "metadata": {
+              "Review_-610002": []
+            }
+          },
+          "stored": {
+            "Revision": 1,
+            "StarterHatched": true,
+            "Receipts": {
+              "TEST_ONLY_DEBIT": "TEST_ONLY_NM001"
+            },
+            "Placements": [],
+            "IncomeLedger": {
+              "Applied": 0,
+              "Total": 0,
+              "Sequence": 0,
+              "Amount": 0,
+              "Generation": 0,
+              "Token": ""
+            },
+            "StarterEggAvailable": false,
+            "Writer": {
+              "LeaseExpiresAt": 1120,
+              "Token": "TEST_LEASE_0312",
+              "Generation": 1
+            },
+            "Creatures": {
+              "TEST_ONLY_NM001": {
+                "Bound": true,
+                "SpeciesId": "NM001"
+              }
+            },
+            "SchemaVersion": 1,
+            "Coins": 0
+          }
+        }
+      ],
+      "group": "Review",
+      "status": "pass"
+    },
+    {
+      "notes": [
+        "first=false/Unknown retry=true/nil retained=false"
+      ],
+      "name": "J03 DataStoreAdapter Release is idempotent after ambiguous success",
+      "diagnostics": [
+        {
+          "playerId": -610003,
+          "adapter": {
+            "records": {
+              "Review_-610003": {
+                "Revision": 0,
+                "StarterHatched": false,
+                "Receipts": [],
+                "Placements": [],
+                "StarterEggAvailable": true,
+                "Writer": {
+                  "Released": true,
+                  "LeaseExpiresAt": 0,
+                  "Token": "TEST_LEASE_0313",
+                  "Generation": 1
+                },
+                "Creatures": [],
+                "SchemaVersion": 1,
+                "Coins": 100
+              }
+            },
+            "calls": [
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610003"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610003"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610003"
+              }
+            ],
+            "users": {
+              "Review_-610003": []
+            },
+            "metadata": {
+              "Review_-610003": []
+            }
+          },
+          "template": "NativeTemplate",
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Placements": [],
+            "StarterEggAvailable": true,
+            "Writer": {
+              "Released": true,
+              "LeaseExpiresAt": 0,
+              "Token": "TEST_LEASE_0313",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "SchemaVersion": 1,
+            "Coins": 100
+          }
+        }
+      ],
+      "group": "Review",
+      "status": "pass"
+    },
+    {
+      "notes": [
+        "fresh-server acquisition=Committed"
+      ],
+      "name": "J04 released DataStore record permits a fresh server generation",
+      "diagnostics": [
+        {
+          "playerId": -610004,
+          "adapter": {
+            "records": {
+              "Review_-610004": {
+                "Revision": 0,
+                "StarterHatched": false,
+                "Receipts": [],
+                "Placements": [],
+                "StarterEggAvailable": true,
+                "Writer": {
+                  "LeaseExpiresAt": 1120,
+                  "Token": "NEW_SERVER_TOKEN",
+                  "Generation": 1
+                },
+                "Creatures": [],
+                "SchemaVersion": 1,
+                "Coins": 100
+              }
+            },
+            "calls": [
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              }
+            ],
+            "users": {
+              "Review_-610004": []
+            },
+            "metadata": {
+              "Review_-610004": []
+            }
+          },
+          "template": "NativeTemplate",
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Placements": [],
+            "StarterEggAvailable": true,
+            "Writer": {
+              "LeaseExpiresAt": 1120,
+              "Token": "NEW_SERVER_TOKEN",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "SchemaVersion": 1,
+            "Coins": 100
+          }
+        }
+      ],
+      "group": "Review",
+      "status": "pass"
+    },
+    {
+      "notes": [
+        "shutdown=false loaded=false loadError=Closing writable=false"
+      ],
+      "name": "J05 Shutdown prevents an in flight Load from becoming writable",
+      "diagnostics": [
+        {
+          "playerId": -610005,
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [
+              {
+                "kind": "Acquire",
+                "userId": -610005,
+                "label": "load"
+              },
+              {
+                "userId": -610005,
+                "kind": "Release"
+              }
+            ],
+            "steps": [
+              {
+                "raised": false,
+                "label": "load",
+                "released": true,
+                "epoch": 1,
+                "userId": -610005,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Acquire",
+                "entered": true
+              }
+            ],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "template": "ProposalTemplate",
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 100,
+            "StarterEggAvailable": true,
+            "Writer": {
+              "LeaseExpiresAt": 0,
+              "Token": "TEST_LEASE_0314",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Placements": [],
+            "Receipts": []
+          }
+        }
+      ],
+      "group": "Review",
+      "status": "pass"
+    },
+    {
+      "message": "ServerStorage.UnitTest.Cases.Review_Test:6: ReceiptConflict\nServerStorage.UnitTest.Cases.Review_Test:6\nServerStorage.UnitTest.RunUnitTest:12\n",
+      "notes": [
+        "legacy replay=false/ReceiptConflict transformInvoked=false"
+      ],
+      "name": "J06 legacy hatch receipt replays through proposed operation API",
+      "diagnostics": [
+        {
+          "playerId": -610006,
+          "template": "ProposalTemplate",
+          "live": {
+            "Placements": [],
+            "Revision": 1,
+            "Receipts": {
+              "LEGACY": "saved-result"
+            },
+            "StarterHatched": false,
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "SchemaVersion": 1,
+            "Coins": 90
+          },
+          "adapter": {
+            "nextStep": 1,
+            "leases": {
+              "-610006": true
+            },
+            "calls": [
+              {
+                "userId": -610006,
+                "kind": "Acquire"
+              },
+              {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "LEGACY": "saved-result"
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "legacy",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -610006,
+                "coins": 90
+              }
+            ],
+            "steps": [
+              {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "LEGACY": "saved-result"
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "legacy",
+                "released": true,
+                "epoch": 1,
+                "userId": -610006,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            ],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "stored": {
+            "IncomeLedger": {
+              "Applied": 0,
+              "Total": 0,
+              "Sequence": 0,
+              "Amount": 0,
+              "Token": "",
+              "Generation": 0
+            },
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 90,
+            "Placements": [],
+            "Receipts": {
+              "LEGACY": "saved-result"
+            },
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "TEST_LEASE_0315",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "Creatures": [],
+            "Revision": 1
+          }
+        }
+      ],
+      "group": "Review",
+      "status": "fail"
+    },
+    {
+      "notes": [
+        "post-release Update=Conflict"
+      ],
+      "name": "J07 isolated 006.5 Mock rejects Update after Release",
+      "diagnostics": [
+        {
+          "playerId": -610007,
+          "template": "RealMockTemplate",
+          "live": {
+            "Creatures": [],
+            "Revision": 0,
+            "SchemaVersion": 1,
+            "StarterHatched": false,
+            "Coins": 100,
+            "StarterEggAvailable": true,
+            "Receipts": [],
+            "Placements": []
+          },
+          "adapter": "legacy",
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Placements": [],
+            "Creatures": [],
+            "Writer": {
+              "LeaseExpiresAt": 1798537784,
+              "Token": "TEST_LEASE_0316",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "SchemaVersion": 1,
+            "Coins": 100
+          }
+        }
+      ],
+      "group": "Review",
+      "status": "pass"
+    },
+    {
+      "notes": [
+        "Acquire=Committed retainedUserIds=1 retainedMetadata=keep"
+      ],
+      "name": "J08 DataStoreAdapter preserves existing user IDs and metadata",
+      "diagnostics": [
+        {
+          "playerId": -610008,
+          "template": "NativeTemplate",
+          "live": {
+            "Creatures": [],
+            "Revision": 0,
+            "SchemaVersion": 1,
+            "StarterHatched": false,
+            "Coins": 100,
+            "StarterEggAvailable": true,
+            "Receipts": [],
+            "Placements": []
+          },
+          "adapter": {
+            "records": {
+              "Review_-610008": {
+                "Revision": 0,
+                "StarterHatched": false,
+                "Receipts": [],
+                "Placements": [],
+                "Coins": 100,
+                "Writer": {
+                  "LeaseExpiresAt": 1120,
+                  "Token": "TEST_LEASE_0317",
+                  "Generation": 1
+                },
+                "StarterEggAvailable": true,
+                "SchemaVersion": 1,
+                "Creatures": []
+              }
+            },
+            "calls": [
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610008"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610008"
+              }
+            ],
+            "users": {
+              "Review_-610008": [
+                12345
+              ]
+            },
+            "metadata": {
+              "Review_-610008": {
+                "ReviewMarker": "keep"
+              }
+            }
+          },
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Placements": [],
+            "Coins": 100,
+            "Writer": {
+              "LeaseExpiresAt": 1120,
+              "Token": "TEST_LEASE_0317",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "SchemaVersion": 1,
+            "Creatures": []
+          }
+        }
+      ],
+      "group": "Review",
+      "status": "pass"
+    }
+  ],
+  "rawSha256": "52A2BC3F909F32862B83E560F27647FFECF785377ED47FB48EBA1EC3CAD70773"
+}

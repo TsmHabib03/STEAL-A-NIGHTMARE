@@ -1,0 +1,1414 @@
+{
+  "blenderVersion": "5.3.1",
+  "source": {
+    "actions": [
+      {
+        "name": "NM001_Tucklet_Idle_v003",
+        "frameRange": [
+          1.0,
+          97.0
+        ],
+        "curves": [
+          {
+            "path": "pose.bones[\"Puff\"].scale",
+            "axis": 0,
+            "keys": 3,
+            "minimum": 1.0,
+            "maximum": 1.0169999599456787
+          },
+          {
+            "path": "pose.bones[\"Puff\"].scale",
+            "axis": 1,
+            "keys": 3,
+            "minimum": 1.0,
+            "maximum": 1.0420000553131104
+          },
+          {
+            "path": "pose.bones[\"Puff\"].scale",
+            "axis": 2,
+            "keys": 3,
+            "minimum": 1.0,
+            "maximum": 1.0190000534057617
+          }
+        ]
+      }
+    ],
+    "rigs": [
+      {
+        "name": "NM001_Tucklet_v003_Rig",
+        "bones": [
+          "Root",
+          "Puff",
+          "Corner_L",
+          "Corner_R",
+          "Carry"
+        ],
+        "samples": [
+          {
+            "frame": 1,
+            "bones": {
+              "Root": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Puff": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Corner_L": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Corner_R": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Carry": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          {
+            "frame": 25,
+            "bones": {
+              "Root": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Puff": {
+                "scale": [
+                  1.0084998607635498,
+                  1.0210001468658447,
+                  1.0095000267028809
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Corner_L": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Corner_R": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Carry": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          {
+            "frame": 49,
+            "bones": {
+              "Root": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Puff": {
+                "scale": [
+                  1.0169999599456787,
+                  1.0420000553131104,
+                  1.0190000534057617
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Corner_L": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Corner_R": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Carry": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          {
+            "frame": 73,
+            "bones": {
+              "Root": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Puff": {
+                "scale": [
+                  1.008500099182129,
+                  1.0209999084472656,
+                  1.0095000267028809
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Corner_L": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Corner_R": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Carry": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          {
+            "frame": 97,
+            "bones": {
+              "Root": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Puff": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Corner_L": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Corner_R": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Carry": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "meshes": [
+      {
+        "name": "NM001_Tucklet_v003",
+        "modifiers": [
+          {
+            "type": "ARMATURE",
+            "target": "NM001_Tucklet_v003_Rig"
+          }
+        ],
+        "vertexGroups": [
+          "Root",
+          "Puff",
+          "Corner_L",
+          "Corner_R"
+        ]
+      }
+    ]
+  },
+  "exportedFbx": {
+    "actions": [
+      {
+        "name": "NM001_Tucklet_v003_Rig.001|NM001_Tucklet_v003.001",
+        "frameRange": [
+          2.0,
+          98.0
+        ],
+        "curves": [
+          {
+            "path": "pose.bones[\"Root\"].location",
+            "axis": 0,
+            "keys": 2,
+            "minimum": 0.0,
+            "maximum": 0.0
+          },
+          {
+            "path": "pose.bones[\"Root\"].location",
+            "axis": 1,
+            "keys": 2,
+            "minimum": 0.0,
+            "maximum": 0.0
+          },
+          {
+            "path": "pose.bones[\"Root\"].location",
+            "axis": 2,
+            "keys": 2,
+            "minimum": 0.0,
+            "maximum": 0.0
+          },
+          {
+            "path": "pose.bones[\"Root\"].rotation_quaternion",
+            "axis": 0,
+            "keys": 2,
+            "minimum": 1.0,
+            "maximum": 1.0
+          },
+          {
+            "path": "pose.bones[\"Root\"].rotation_quaternion",
+            "axis": 1,
+            "keys": 2,
+            "minimum": 8.146034247147327e-08,
+            "maximum": 8.146034247147327e-08
+          },
+          {
+            "path": "pose.bones[\"Root\"].rotation_quaternion",
+            "axis": 2,
+            "keys": 2,
+            "minimum": 0.0,
+            "maximum": 0.0
+          },
+          {
+            "path": "pose.bones[\"Root\"].rotation_quaternion",
+            "axis": 3,
+            "keys": 2,
+            "minimum": 0.0,
+            "maximum": 0.0
+          },
+          {
+            "path": "pose.bones[\"Root\"].scale",
+            "axis": 0,
+            "keys": 2,
+            "minimum": 1.0,
+            "maximum": 1.0
+          },
+          {
+            "path": "pose.bones[\"Root\"].scale",
+            "axis": 1,
+            "keys": 2,
+            "minimum": 1.0,
+            "maximum": 1.0
+          },
+          {
+            "path": "pose.bones[\"Root\"].scale",
+            "axis": 2,
+            "keys": 2,
+            "minimum": 1.0,
+            "maximum": 1.0
+          },
+          {
+            "path": "pose.bones[\"Puff\"].location",
+            "axis": 0,
+            "keys": 43,
+            "minimum": 0.0,
+            "maximum": 0.0
+          },
+          {
+            "path": "pose.bones[\"Puff\"].location",
+            "axis": 1,
+            "keys": 43,
+            "minimum": 2.9802322387695312e-08,
+            "maximum": 2.9802322387695312e-08
+          },
+          {
+            "path": "pose.bones[\"Puff\"].location",
+            "axis": 2,
+            "keys": 43,
+            "minimum": 0.0,
+            "maximum": 0.0
+          },
+          {
+            "path": "pose.bones[\"Puff\"].rotation_quaternion",
+            "axis": 0,
+            "keys": 43,
+            "minimum": 1.0,
+            "maximum": 1.0
+          },
+          {
+            "path": "pose.bones[\"Puff\"].rotation_quaternion",
+            "axis": 1,
+            "keys": 43,
+            "minimum": 0.0,
+            "maximum": 0.0
+          },
+          {
+            "path": "pose.bones[\"Puff\"].rotation_quaternion",
+            "axis": 2,
+            "keys": 43,
+            "minimum": 0.0,
+            "maximum": 0.0
+          },
+          {
+            "path": "pose.bones[\"Puff\"].rotation_quaternion",
+            "axis": 3,
+            "keys": 43,
+            "minimum": 0.0,
+            "maximum": 0.0
+          },
+          {
+            "path": "pose.bones[\"Puff\"].scale",
+            "axis": 0,
+            "keys": 43,
+            "minimum": 1.0,
+            "maximum": 1.0157407522201538
+          },
+          {
+            "path": "pose.bones[\"Puff\"].scale",
+            "axis": 1,
+            "keys": 43,
+            "minimum": 1.0,
+            "maximum": 1.0417873859405518
+          },
+          {
+            "path": "pose.bones[\"Puff\"].scale",
+            "axis": 2,
+            "keys": 43,
+            "minimum": 1.0,
+            "maximum": 1.0179057121276855
+          },
+          {
+            "path": "pose.bones[\"Corner_L\"].location",
+            "axis": 0,
+            "keys": 2,
+            "minimum": 6.705522537231445e-08,
+            "maximum": 6.705522537231445e-08
+          },
+          {
+            "path": "pose.bones[\"Corner_L\"].location",
+            "axis": 1,
+            "keys": 2,
+            "minimum": 2.2351741790771484e-08,
+            "maximum": 2.2351741790771484e-08
+          },
+          {
+            "path": "pose.bones[\"Corner_L\"].location",
+            "axis": 2,
+            "keys": 2,
+            "minimum": -4.470348358154297e-08,
+            "maximum": -4.470348358154297e-08
+          },
+          {
+            "path": "pose.bones[\"Corner_L\"].rotation_quaternion",
+            "axis": 0,
+            "keys": 2,
+            "minimum": 1.0,
+            "maximum": 1.0
+          },
+          {
+            "path": "pose.bones[\"Corner_L\"].rotation_quaternion",
+            "axis": 1,
+            "keys": 2,
+            "minimum": 9.313225746154785e-09,
+            "maximum": 9.313225746154785e-09
+          },
+          {
+            "path": "pose.bones[\"Corner_L\"].rotation_quaternion",
+            "axis": 2,
+            "keys": 2,
+            "minimum": -2.514570951461792e-08,
+            "maximum": -2.514570951461792e-08
+          },
+          {
+            "path": "pose.bones[\"Corner_L\"].rotation_quaternion",
+            "axis": 3,
+            "keys": 2,
+            "minimum": -2.421438694000244e-08,
+            "maximum": -2.421438694000244e-08
+          },
+          {
+            "path": "pose.bones[\"Corner_L\"].scale",
+            "axis": 0,
+            "keys": 2,
+            "minimum": 1.0,
+            "maximum": 1.0
+          },
+          {
+            "path": "pose.bones[\"Corner_L\"].scale",
+            "axis": 1,
+            "keys": 2,
+            "minimum": 1.0,
+            "maximum": 1.0
+          },
+          {
+            "path": "pose.bones[\"Corner_L\"].scale",
+            "axis": 2,
+            "keys": 2,
+            "minimum": 0.9999999403953552,
+            "maximum": 0.9999999403953552
+          },
+          {
+            "path": "pose.bones[\"Corner_R\"].location",
+            "axis": 0,
+            "keys": 2,
+            "minimum": -6.705522537231445e-08,
+            "maximum": -6.705522537231445e-08
+          },
+          {
+            "path": "pose.bones[\"Corner_R\"].location",
+            "axis": 1,
+            "keys": 2,
+            "minimum": 2.2351741790771484e-08,
+            "maximum": 2.2351741790771484e-08
+          },
+          {
+            "path": "pose.bones[\"Corner_R\"].location",
+            "axis": 2,
+            "keys": 2,
+            "minimum": -4.470348358154297e-08,
+            "maximum": -4.470348358154297e-08
+          },
+          {
+            "path": "pose.bones[\"Corner_R\"].rotation_quaternion",
+            "axis": 0,
+            "keys": 2,
+            "minimum": 1.0,
+            "maximum": 1.0
+          },
+          {
+            "path": "pose.bones[\"Corner_R\"].rotation_quaternion",
+            "axis": 1,
+            "keys": 2,
+            "minimum": 9.313225746154785e-09,
+            "maximum": 9.313225746154785e-09
+          },
+          {
+            "path": "pose.bones[\"Corner_R\"].rotation_quaternion",
+            "axis": 2,
+            "keys": 2,
+            "minimum": 2.514570951461792e-08,
+            "maximum": 2.514570951461792e-08
+          },
+          {
+            "path": "pose.bones[\"Corner_R\"].rotation_quaternion",
+            "axis": 3,
+            "keys": 2,
+            "minimum": 2.421438694000244e-08,
+            "maximum": 2.421438694000244e-08
+          },
+          {
+            "path": "pose.bones[\"Corner_R\"].scale",
+            "axis": 0,
+            "keys": 2,
+            "minimum": 1.0,
+            "maximum": 1.0
+          },
+          {
+            "path": "pose.bones[\"Corner_R\"].scale",
+            "axis": 1,
+            "keys": 2,
+            "minimum": 1.0,
+            "maximum": 1.0
+          },
+          {
+            "path": "pose.bones[\"Corner_R\"].scale",
+            "axis": 2,
+            "keys": 2,
+            "minimum": 0.9999999403953552,
+            "maximum": 0.9999999403953552
+          },
+          {
+            "path": "pose.bones[\"Carry\"].location",
+            "axis": 0,
+            "keys": 2,
+            "minimum": 0.0,
+            "maximum": 0.0
+          },
+          {
+            "path": "pose.bones[\"Carry\"].location",
+            "axis": 1,
+            "keys": 2,
+            "minimum": 0.0,
+            "maximum": 0.0
+          },
+          {
+            "path": "pose.bones[\"Carry\"].location",
+            "axis": 2,
+            "keys": 2,
+            "minimum": 0.0,
+            "maximum": 0.0
+          },
+          {
+            "path": "pose.bones[\"Carry\"].rotation_quaternion",
+            "axis": 0,
+            "keys": 2,
+            "minimum": 1.0,
+            "maximum": 1.0
+          },
+          {
+            "path": "pose.bones[\"Carry\"].rotation_quaternion",
+            "axis": 1,
+            "keys": 2,
+            "minimum": 0.0,
+            "maximum": 0.0
+          },
+          {
+            "path": "pose.bones[\"Carry\"].rotation_quaternion",
+            "axis": 2,
+            "keys": 2,
+            "minimum": 0.0,
+            "maximum": 0.0
+          },
+          {
+            "path": "pose.bones[\"Carry\"].rotation_quaternion",
+            "axis": 3,
+            "keys": 2,
+            "minimum": 0.0,
+            "maximum": 0.0
+          },
+          {
+            "path": "pose.bones[\"Carry\"].scale",
+            "axis": 0,
+            "keys": 2,
+            "minimum": 1.0,
+            "maximum": 1.0
+          },
+          {
+            "path": "pose.bones[\"Carry\"].scale",
+            "axis": 1,
+            "keys": 2,
+            "minimum": 1.0,
+            "maximum": 1.0
+          },
+          {
+            "path": "pose.bones[\"Carry\"].scale",
+            "axis": 2,
+            "keys": 2,
+            "minimum": 1.0,
+            "maximum": 1.0
+          }
+        ]
+      }
+    ],
+    "rigs": [
+      {
+        "name": "NM001_Tucklet_v003_Rig.001",
+        "bones": [
+          "Root",
+          "Puff",
+          "Corner_L",
+          "Corner_R",
+          "Carry"
+        ],
+        "samples": [
+          {
+            "frame": 1,
+            "bones": {
+              "Root": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  8.146034247147327e-08,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Puff": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  2.9802322387695312e-08,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Corner_L": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  0.9999999403953552
+                ],
+                "location": [
+                  6.705522537231445e-08,
+                  2.2351741790771484e-08,
+                  -4.470348358154297e-08
+                ],
+                "rotation": [
+                  1.0,
+                  9.313225746154785e-09,
+                  -2.514570951461792e-08,
+                  -2.421438694000244e-08
+                ]
+              },
+              "Corner_R": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  0.9999999403953552
+                ],
+                "location": [
+                  -6.705522537231445e-08,
+                  2.2351741790771484e-08,
+                  -4.470348358154297e-08
+                ],
+                "rotation": [
+                  1.0,
+                  9.313225746154785e-09,
+                  2.514570951461792e-08,
+                  2.421438694000244e-08
+                ]
+              },
+              "Carry": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          {
+            "frame": 25,
+            "bones": {
+              "Root": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  8.146034247147327e-08,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Puff": {
+                "scale": [
+                  1.0079727172851562,
+                  1.0196882486343384,
+                  1.008906602859497
+                ],
+                "location": [
+                  0.0,
+                  2.9802322387695312e-08,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Corner_L": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  0.9999999403953552
+                ],
+                "location": [
+                  6.705522537231445e-08,
+                  2.2351741790771484e-08,
+                  -4.470348358154297e-08
+                ],
+                "rotation": [
+                  1.0,
+                  9.313225746154785e-09,
+                  -2.514570951461792e-08,
+                  -2.421438694000244e-08
+                ]
+              },
+              "Corner_R": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  0.9999999403953552
+                ],
+                "location": [
+                  -6.705522537231445e-08,
+                  2.2351741790771484e-08,
+                  -4.470348358154297e-08
+                ],
+                "rotation": [
+                  1.0,
+                  9.313225746154785e-09,
+                  2.514570951461792e-08,
+                  2.421438694000244e-08
+                ]
+              },
+              "Carry": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          {
+            "frame": 49,
+            "bones": {
+              "Root": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  8.146034247147327e-08,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Puff": {
+                "scale": [
+                  1.0150294303894043,
+                  1.0415421724319458,
+                  1.0172061920166016
+                ],
+                "location": [
+                  0.0,
+                  2.9802322387695312e-08,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Corner_L": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  0.9999999403953552
+                ],
+                "location": [
+                  6.705522537231445e-08,
+                  2.2351741790771484e-08,
+                  -4.470348358154297e-08
+                ],
+                "rotation": [
+                  1.0,
+                  9.313225746154785e-09,
+                  -2.514570951461792e-08,
+                  -2.421438694000244e-08
+                ]
+              },
+              "Corner_R": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  0.9999999403953552
+                ],
+                "location": [
+                  -6.705522537231445e-08,
+                  2.2351741790771484e-08,
+                  -4.470348358154297e-08
+                ],
+                "rotation": [
+                  1.0,
+                  9.313225746154785e-09,
+                  2.514570951461792e-08,
+                  2.421438694000244e-08
+                ]
+              },
+              "Carry": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          {
+            "frame": 73,
+            "bones": {
+              "Root": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  8.146034247147327e-08,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Puff": {
+                "scale": [
+                  1.0090309381484985,
+                  1.022311806678772,
+                  1.01008939743042
+                ],
+                "location": [
+                  0.0,
+                  2.9802322387695312e-08,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Corner_L": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  0.9999999403953552
+                ],
+                "location": [
+                  6.705522537231445e-08,
+                  2.2351741790771484e-08,
+                  -4.470348358154297e-08
+                ],
+                "rotation": [
+                  1.0,
+                  9.313225746154785e-09,
+                  -2.514570951461792e-08,
+                  -2.421438694000244e-08
+                ]
+              },
+              "Corner_R": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  0.9999999403953552
+                ],
+                "location": [
+                  -6.705522537231445e-08,
+                  2.2351741790771484e-08,
+                  -4.470348358154297e-08
+                ],
+                "rotation": [
+                  1.0,
+                  9.313225746154785e-09,
+                  2.514570951461792e-08,
+                  2.421438694000244e-08
+                ]
+              },
+              "Carry": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          {
+            "frame": 97,
+            "bones": {
+              "Root": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  8.146034247147327e-08,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Puff": {
+                "scale": [
+                  1.0001029968261719,
+                  1.0001063346862793,
+                  1.0000481605529785
+                ],
+                "location": [
+                  0.0,
+                  2.9802322387695312e-08,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "Corner_L": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  0.9999999403953552
+                ],
+                "location": [
+                  6.705522537231445e-08,
+                  2.2351741790771484e-08,
+                  -4.470348358154297e-08
+                ],
+                "rotation": [
+                  1.0,
+                  9.313225746154785e-09,
+                  -2.514570951461792e-08,
+                  -2.421438694000244e-08
+                ]
+              },
+              "Corner_R": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  0.9999999403953552
+                ],
+                "location": [
+                  -6.705522537231445e-08,
+                  2.2351741790771484e-08,
+                  -4.470348358154297e-08
+                ],
+                "rotation": [
+                  1.0,
+                  9.313225746154785e-09,
+                  2.514570951461792e-08,
+                  2.421438694000244e-08
+                ]
+              },
+              "Carry": {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "location": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "rotation": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "meshes": [
+      {
+        "name": "NM001_Tucklet_v003.001",
+        "modifiers": [
+          {
+            "type": "ARMATURE",
+            "target": "NM001_Tucklet_v003_Rig.001"
+          }
+        ],
+        "vertexGroups": [
+          "Root",
+          "Puff",
+          "Corner_L",
+          "Corner_R"
+        ]
+      }
+    ]
+  },
+  "readOnly": true,
+  "savedAssets": false
+}

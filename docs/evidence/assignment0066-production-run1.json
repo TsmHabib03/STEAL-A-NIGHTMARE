@@ -1,0 +1,2535 @@
+{
+  "status": "Complete",
+  "timeouts": 0,
+  "passed": 33,
+  "filter": "",
+  "group": "Production",
+  "failed": 0,
+  "run": 33,
+  "cases": [
+    {
+      "notes": [],
+      "name": "N01 income ticks stay pending before batch deadline",
+      "diagnostics": [
+        {
+          "total": 0,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 15,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 14,
+                "UserId": -660001,
+                "Closed": false
+              }
+            ]
+          },
+          "calls": 0,
+          "coins": 100,
+          "credits": 0,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N02 fifteen seconds acknowledge one fifteen coin batch",
+      "diagnostics": [
+        {
+          "total": 15,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 30,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 0,
+                "UserId": -660001,
+                "Closed": false
+              }
+            ]
+          },
+          "calls": 1,
+          "coins": 115,
+          "credits": 1,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N03 delayed tick uses elapsed server time",
+      "diagnostics": [
+        {
+          "total": 37,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 52,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 0,
+                "UserId": -660001,
+                "Closed": false
+              }
+            ]
+          },
+          "calls": 1,
+          "coins": 137,
+          "credits": 1,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N04 rate change preserves both elapsed intervals",
+      "diagnostics": [
+        {
+          "total": 35,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 30,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 0,
+                "UserId": -660001,
+                "Closed": false
+              }
+            ]
+          },
+          "calls": 1,
+          "coins": 135,
+          "credits": 1,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N05 fractional elapsed amounts carry forward",
+      "diagnostics": [
+        {
+          "total": 30,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 45.5,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 0.5,
+                "UserId": -660001,
+                "Closed": false
+              }
+            ]
+          },
+          "calls": 2,
+          "coins": 130,
+          "credits": 2,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N06 earnings during a held worker remain separate",
+      "diagnostics": [
+        {
+          "total": 15,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 35,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 5,
+                "UserId": -660001,
+                "Closed": false
+              }
+            ]
+          },
+          "calls": 1,
+          "coins": 115,
+          "credits": 1,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N07 lost response with applied cursor acknowledges once",
+      "diagnostics": [
+        {
+          "total": 15,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 30,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 0,
+                "UserId": -660001,
+                "Closed": false
+              }
+            ]
+          },
+          "calls": 1,
+          "coins": 115,
+          "credits": 1,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N08 ambiguous pending income reconciles the same batch",
+      "diagnostics": [
+        {
+          "total": 15,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 32,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 2,
+                "UserId": -660001,
+                "Closed": false
+              }
+            ]
+          },
+          "calls": 2,
+          "coins": 115,
+          "credits": 1,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N09 backoff prevents work before its deadline",
+      "diagnostics": [
+        {
+          "total": 0,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Busy": false,
+                "Pending": 15,
+                "UserId": -660001,
+                "Closed": false,
+                "CircuitOpen": false,
+                "BatchAmount": 15,
+                "Closing": false,
+                "NextAttempt": 17,
+                "Error": "UnknownIncome",
+                "Attempts": 1
+              }
+            ]
+          },
+          "calls": 1,
+          "coins": 100,
+          "credits": 0,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N10 four failed attempts stop automatic retry",
+      "diagnostics": [
+        {
+          "total": 0,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Busy": false,
+                "Pending": 100,
+                "UserId": -660001,
+                "Closed": false,
+                "CircuitOpen": true,
+                "BatchAmount": 15,
+                "Closing": false,
+                "NextAttempt": 45,
+                "Error": "UnknownIncome",
+                "Attempts": 4
+              }
+            ]
+          },
+          "calls": 4,
+          "coins": 100,
+          "credits": 0,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N11 circuit resume settles retained income once",
+      "diagnostics": [
+        {
+          "total": 15,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 44,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 14,
+                "UserId": -660001,
+                "Closed": false
+              }
+            ]
+          },
+          "calls": 5,
+          "coins": 115,
+          "credits": 1,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N12 exception before grant permits safe later retry",
+      "diagnostics": [
+        {
+          "total": 15,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 32,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 2,
+                "UserId": -660001,
+                "Closed": false
+              }
+            ]
+          },
+          "calls": 2,
+          "coins": 115,
+          "credits": 1,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N13 external income cursor change fails closed",
+      "diagnostics": [
+        {
+          "total": 1,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Busy": false,
+                "Pending": 15,
+                "UserId": -660001,
+                "Closed": false,
+                "CircuitOpen": false,
+                "BatchAmount": 15,
+                "Closing": false,
+                "NextAttempt": 17,
+                "Error": "IncomeOwnershipConflict",
+                "Attempts": 1
+              }
+            ]
+          },
+          "calls": 0,
+          "coins": 100,
+          "credits": 0,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N14 six players use at most two dispatched workers",
+      "diagnostics": [
+        {
+          "total": 15,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 2,
+            "Accepted": false,
+            "Profiles": 6,
+            "Entries": [
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 30,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 0,
+                "UserId": -660011,
+                "Closed": false
+              },
+              {
+                "Busy": true,
+                "Pending": 15,
+                "UserId": -660012,
+                "Closed": false,
+                "CircuitOpen": false,
+                "Closing": false,
+                "BatchAmount": 15,
+                "NextAttempt": 15,
+                "Attempts": 0
+              },
+              {
+                "Busy": true,
+                "Pending": 15,
+                "UserId": -660013,
+                "Closed": false,
+                "CircuitOpen": false,
+                "Closing": false,
+                "BatchAmount": 15,
+                "NextAttempt": 15,
+                "Attempts": 0
+              },
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 15,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 15,
+                "UserId": -660014,
+                "Closed": false
+              },
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 15,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 15,
+                "UserId": -660015,
+                "Closed": false
+              },
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 15,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 15,
+                "UserId": -660016,
+                "Closed": false
+              }
+            ]
+          },
+          "calls": 1,
+          "coins": 115,
+          "credits": 1,
+          "checkpoints": 0,
+          "queuedWorkers": 2
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N15 seventh tracked profile is rejected",
+      "diagnostics": [
+        {
+          "total": 0,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 6,
+            "Entries": [
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 15,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 0,
+                "UserId": -660101,
+                "Closed": false
+              },
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 15,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 0,
+                "UserId": -660102,
+                "Closed": false
+              },
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 15,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 0,
+                "UserId": -660103,
+                "Closed": false
+              },
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 15,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 0,
+                "UserId": -660104,
+                "Closed": false
+              },
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 15,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 0,
+                "UserId": -660105,
+                "Closed": false
+              },
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 15,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 0,
+                "UserId": -660106,
+                "Closed": false
+              }
+            ]
+          },
+          "calls": 0,
+          "coins": 100,
+          "credits": 0,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N16 continuous income cannot starve checkpoint renewal",
+      "diagnostics": [
+        {
+          "total": 30,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 60,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 15,
+                "UserId": -660001,
+                "Closed": false
+              }
+            ]
+          },
+          "calls": 2,
+          "coins": 130,
+          "credits": 2,
+          "checkpoints": 1,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N17 zero income profiles receive checkpoints",
+      "diagnostics": [
+        {
+          "total": 0,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 60,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 0,
+                "UserId": -660001,
+                "Closed": false
+              }
+            ]
+          },
+          "calls": 0,
+          "coins": 100,
+          "credits": 0,
+          "checkpoints": 1,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N18 shutdown drains income before closing profile",
+      "diagnostics": [
+        {
+          "total": 7,
+          "scheduler": {
+            "Completed": true,
+            "ActiveWorkers": 0,
+            "Accepted": true,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 20,
+                "Busy": false,
+                "Closing": true,
+                "Pending": 0,
+                "UserId": -660001,
+                "Closed": true
+              }
+            ]
+          },
+          "calls": 1,
+          "coins": 107,
+          "credits": 1,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N19 shutdown retains unresolved batch and does not release profile",
+      "diagnostics": [
+        {
+          "total": 0,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": true,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Busy": false,
+                "Pending": 7,
+                "UserId": -660001,
+                "Closed": false,
+                "CircuitOpen": false,
+                "BatchAmount": 7,
+                "Closing": true,
+                "NextAttempt": 9,
+                "Error": "UnknownIncome",
+                "Attempts": 1
+              }
+            ]
+          },
+          "calls": 1,
+          "coins": 100,
+          "credits": 0,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N20 failed profile Close stays incomplete until retry",
+      "diagnostics": [
+        {
+          "total": 0,
+          "scheduler": {
+            "Completed": true,
+            "ActiveWorkers": 0,
+            "Accepted": true,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 2,
+                "Busy": false,
+                "Closing": true,
+                "Pending": 0,
+                "UserId": -660001,
+                "Closed": true
+              }
+            ]
+          },
+          "calls": 0,
+          "coins": 100,
+          "credits": 0,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N21 profile retention requires completed cleanup",
+      "diagnostics": [
+        {
+          "total": 0,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 0,
+            "Entries": []
+          },
+          "calls": 0,
+          "coins": 100,
+          "credits": 0,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N22 accrual capacity fails without acknowledging excess",
+      "diagnostics": [
+        {
+          "total": 0,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Busy": false,
+                "Pending": 0,
+                "UserId": -660001,
+                "Closed": false,
+                "CircuitOpen": false,
+                "Closing": false,
+                "NextAttempt": 15,
+                "Error": "AccrualCapacity",
+                "Attempts": 0
+              }
+            ]
+          },
+          "calls": 0,
+          "coins": 100,
+          "credits": 0,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N23 invalid rates and reversed time are rejected",
+      "diagnostics": [
+        {
+          "total": 0,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 1,
+            "Entries": [
+              {
+                "Attempts": 0,
+                "CircuitOpen": false,
+                "NextAttempt": 15,
+                "Busy": false,
+                "Closing": false,
+                "Pending": 0,
+                "UserId": -660001,
+                "Closed": false
+              }
+            ]
+          },
+          "calls": 0,
+          "coins": 100,
+          "credits": 0,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N24 gate enforces reserve and same frame burst cap",
+      "diagnostics": [],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N25 gate rejects provider failures",
+      "diagnostics": [],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N26 adapter deferral performs no store request",
+      "diagnostics": [
+        {
+          "playerId": -610001,
+          "template": "NativeTemplate",
+          "live": {
+            "Creatures": [],
+            "Revision": 0,
+            "SchemaVersion": 1,
+            "StarterHatched": false,
+            "Coins": 100,
+            "StarterEggAvailable": true,
+            "Receipts": [],
+            "Placements": []
+          },
+          "adapter": {
+            "records": {
+              "Review_-610001": {
+                "Revision": 0,
+                "StarterHatched": false,
+                "Receipts": [],
+                "Placements": [],
+                "Creatures": [],
+                "Writer": {
+                  "LeaseExpiresAt": 1120,
+                  "Token": "TEST_LEASE_0507",
+                  "Generation": 1
+                },
+                "StarterEggAvailable": true,
+                "SchemaVersion": 1,
+                "Coins": 100
+              }
+            },
+            "calls": [
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610001"
+              }
+            ],
+            "users": {
+              "Review_-610001": []
+            },
+            "metadata": {
+              "Review_-610001": []
+            }
+          },
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Placements": [],
+            "Creatures": [],
+            "Writer": {
+              "LeaseExpiresAt": 1120,
+              "Token": "TEST_LEASE_0507",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "SchemaVersion": 1,
+            "Coins": 100
+          }
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N27 clean checkpoint renews an idle writer lease",
+      "diagnostics": [
+        {
+          "playerId": -610002,
+          "template": "NativeTemplate",
+          "live": {
+            "Creatures": [],
+            "Revision": 0,
+            "SchemaVersion": 1,
+            "StarterHatched": false,
+            "Coins": 100,
+            "StarterEggAvailable": true,
+            "Receipts": [],
+            "Placements": []
+          },
+          "adapter": {
+            "records": {
+              "Review_-610002": {
+                "Revision": 0,
+                "StarterHatched": false,
+                "Receipts": [],
+                "Placements": [],
+                "Coins": 100,
+                "Writer": {
+                  "LeaseExpiresAt": 1165,
+                  "Token": "TEST_LEASE_0508",
+                  "Generation": 1
+                },
+                "StarterEggAvailable": true,
+                "SchemaVersion": 1,
+                "Creatures": []
+              }
+            },
+            "calls": [
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610002"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610002"
+              }
+            ],
+            "users": {
+              "Review_-610002": []
+            },
+            "metadata": {
+              "Review_-610002": []
+            }
+          },
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "Receipts": [],
+            "Placements": [],
+            "Coins": 100,
+            "Writer": {
+              "LeaseExpiresAt": 1165,
+              "Token": "TEST_LEASE_0508",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "SchemaVersion": 1,
+            "Creatures": []
+          }
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N28 income reconciliation cannot create a new grant",
+      "diagnostics": [
+        {
+          "playerId": -630001,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 100,
+            "Placements": [],
+            "Creatures": [],
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "TEST_LEASE_0509",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "IncomeLedger": {
+              "Applied": 0,
+              "Total": 13,
+              "Sequence": 1,
+              "Amount": 13,
+              "Token": "TEST_LEASE_0509",
+              "Generation": 1
+            },
+            "Receipts": []
+          },
+          "adapter": {
+            "nextStep": 0,
+            "leases": {
+              "-630001": true
+            },
+            "calls": [
+              {
+                "userId": -630001,
+                "kind": "Acquire"
+              },
+              {
+                "sequence": 1,
+                "kind": "CreditIncome",
+                "userId": -630001,
+                "amount": 13
+              }
+            ],
+            "steps": [],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": [
+            {
+              "StarterEggAvailable": true,
+              "Revision": 0,
+              "Placements": [],
+              "StarterHatched": false,
+              "Receipts": [],
+              "Creatures": [],
+              "SchemaVersion": 1,
+              "Coins": 113
+            }
+          ]
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N29 historical J06 unproven receipt remains quarantined",
+      "diagnostics": [
+        {
+          "playerId": -630002,
+          "subject": "Readiness0066",
+          "stored": {
+            "IncomeLedger": {
+              "Applied": 0,
+              "Total": 0,
+              "Sequence": 0,
+              "Amount": 0,
+              "Token": "",
+              "Generation": 0
+            },
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 90,
+            "Placements": [],
+            "Receipts": {
+              "LEGACY": "saved-result"
+            },
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "TEST_LEASE_0510",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "Creatures": [],
+            "Revision": 1
+          },
+          "adapter": {
+            "nextStep": 1,
+            "leases": {
+              "-630002": true
+            },
+            "calls": [
+              {
+                "userId": -630002,
+                "kind": "Acquire"
+              },
+              {
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "LEGACY": "saved-result"
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "legacy",
+                "expectedRevision": 0,
+                "kind": "Update",
+                "userId": -630002,
+                "coins": 90
+              }
+            ],
+            "steps": [
+              {
+                "raised": false,
+                "proposed": {
+                  "Placements": [],
+                  "Revision": 0,
+                  "Receipts": {
+                    "LEGACY": "saved-result"
+                  },
+                  "StarterHatched": false,
+                  "Creatures": [],
+                  "StarterEggAvailable": true,
+                  "SchemaVersion": 1,
+                  "Coins": 90
+                },
+                "label": "legacy",
+                "released": true,
+                "epoch": 1,
+                "userId": -630002,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Update",
+                "expectedRevision": 0,
+                "entered": true
+              }
+            ],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": [
+            {
+              "Placements": [],
+              "Revision": 1,
+              "Receipts": {
+                "LEGACY": "saved-result"
+              },
+              "StarterHatched": false,
+              "Creatures": [],
+              "StarterEggAvailable": true,
+              "SchemaVersion": 1,
+              "Coins": 90
+            }
+          ]
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N30 historical P10 completion waits for owned lease cleanup",
+      "diagnostics": [
+        {
+          "playerId": -630003,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 100,
+            "StarterEggAvailable": true,
+            "Writer": {
+              "LeaseExpiresAt": 0,
+              "Token": "TEST_LEASE_0511",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "Placements": [],
+            "Receipts": []
+          },
+          "adapter": {
+            "nextStep": 0,
+            "leases": [],
+            "calls": [
+              {
+                "kind": "Acquire",
+                "userId": -630003,
+                "label": "load"
+              },
+              {
+                "userId": -630003,
+                "kind": "Release"
+              }
+            ],
+            "steps": [
+              {
+                "raised": false,
+                "label": "load",
+                "released": true,
+                "epoch": 1,
+                "userId": -630003,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "Acquire",
+                "entered": true
+              }
+            ],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": [
+            {
+              "closed": true
+            }
+          ]
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N31 scheduled native batch survives budget deferral",
+      "diagnostics": [
+        {
+          "playerId": -610003,
+          "template": "NativeTemplate",
+          "live": {
+            "Creatures": [],
+            "Revision": 0,
+            "SchemaVersion": 1,
+            "StarterHatched": false,
+            "Coins": 115,
+            "StarterEggAvailable": true,
+            "Receipts": [],
+            "Placements": []
+          },
+          "adapter": {
+            "records": {
+              "Review_-610003": {
+                "IncomeLedger": {
+                  "Applied": 0,
+                  "Total": 15,
+                  "Sequence": 1,
+                  "Amount": 15,
+                  "Token": "TEST_LEASE_0512",
+                  "Generation": 1
+                },
+                "StarterHatched": false,
+                "Receipts": [],
+                "Placements": [],
+                "SchemaVersion": 1,
+                "Coins": 100,
+                "Writer": {
+                  "LeaseExpiresAt": 1120,
+                  "Token": "TEST_LEASE_0512",
+                  "Generation": 1
+                },
+                "StarterEggAvailable": true,
+                "Creatures": [],
+                "Revision": 0
+              }
+            },
+            "calls": [
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610003"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610003"
+              }
+            ],
+            "users": {
+              "Review_-610003": []
+            },
+            "metadata": {
+              "Review_-610003": []
+            }
+          },
+          "stored": {
+            "IncomeLedger": {
+              "Applied": 0,
+              "Total": 15,
+              "Sequence": 1,
+              "Amount": 15,
+              "Token": "TEST_LEASE_0512",
+              "Generation": 1
+            },
+            "StarterHatched": false,
+            "Receipts": [],
+            "Placements": [],
+            "SchemaVersion": 1,
+            "Coins": 100,
+            "Writer": {
+              "LeaseExpiresAt": 1120,
+              "Token": "TEST_LEASE_0512",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "Creatures": [],
+            "Revision": 0
+          }
+        },
+        {
+          "total": 0,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 0,
+            "Entries": []
+          },
+          "calls": 0,
+          "coins": 100,
+          "credits": 0,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [],
+      "name": "N32 scheduled income during held native shaped journal credit",
+      "diagnostics": [
+        {
+          "playerId": -630004,
+          "subject": "Readiness0066",
+          "stored": {
+            "Revision": 0,
+            "StarterHatched": false,
+            "SchemaVersion": 1,
+            "Coins": 100,
+            "Placements": [],
+            "Creatures": [],
+            "Writer": {
+              "LeaseExpiresAt": 120,
+              "Token": "TEST_LEASE_0513",
+              "Generation": 1
+            },
+            "StarterEggAvailable": true,
+            "IncomeLedger": {
+              "Applied": 0,
+              "Total": 15,
+              "Sequence": 1,
+              "Amount": 15,
+              "Token": "TEST_LEASE_0513",
+              "Generation": 1
+            },
+            "Receipts": []
+          },
+          "adapter": {
+            "nextStep": 0,
+            "leases": {
+              "-630004": true
+            },
+            "calls": [
+              {
+                "userId": -630004,
+                "kind": "Acquire"
+              },
+              {
+                "sequence": 1,
+                "amount": 15,
+                "kind": "CreditIncome",
+                "userId": -630004,
+                "label": "credit"
+              }
+            ],
+            "steps": [
+              {
+                "raised": false,
+                "label": "credit",
+                "released": true,
+                "epoch": 1,
+                "userId": -630004,
+                "completed": true,
+                "outcome": "Committed",
+                "kind": "CreditIncome",
+                "entered": true
+              }
+            ],
+            "epoch": 1,
+            "active": 0,
+            "closed": false
+          },
+          "liveSessions": [
+            {
+              "StarterEggAvailable": true,
+              "Revision": 0,
+              "Placements": [],
+              "StarterHatched": false,
+              "Receipts": [],
+              "Creatures": [],
+              "SchemaVersion": 1,
+              "Coins": 115
+            }
+          ]
+        },
+        {
+          "total": 0,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 0,
+            "Entries": []
+          },
+          "calls": 0,
+          "coins": 100,
+          "credits": 0,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    },
+    {
+      "notes": [
+        "six profiles, 360 seconds, 158 UpdateAsync calls including drain, 163 admitted total"
+      ],
+      "name": "N33 six native profiles budget gate conserves six minute income",
+      "diagnostics": [
+        {
+          "playerId": -610004,
+          "adapter": {
+            "records": {
+              "Review_-610004": {
+                "IncomeLedger": {
+                  "Applied": 360,
+                  "Total": 360,
+                  "Sequence": 17,
+                  "Amount": 15,
+                  "Generation": 1,
+                  "Token": "TEST_LEASE_0514"
+                },
+                "StarterHatched": false,
+                "Receipts": [],
+                "Placements": [],
+                "Coins": 460,
+                "SchemaVersion": 1,
+                "Writer": {
+                  "Released": true,
+                  "LeaseExpiresAt": 0,
+                  "Token": "TEST_LEASE_0514",
+                  "Generation": 1
+                },
+                "Creatures": [],
+                "StarterEggAvailable": true,
+                "Revision": 9
+              },
+              "Review_-650004": {
+                "IncomeLedger": {
+                  "Applied": 360,
+                  "Total": 360,
+                  "Sequence": 17,
+                  "Amount": 12,
+                  "Generation": 1,
+                  "Token": "TEST_LEASE_0515"
+                },
+                "StarterHatched": false,
+                "Receipts": [],
+                "Placements": [],
+                "SchemaVersion": 1,
+                "Coins": 460,
+                "Writer": {
+                  "Released": true,
+                  "LeaseExpiresAt": 0,
+                  "Token": "TEST_LEASE_0515",
+                  "Generation": 1
+                },
+                "StarterEggAvailable": true,
+                "Creatures": [],
+                "Revision": 8
+              },
+              "Review_-670004": {
+                "IncomeLedger": {
+                  "Applied": 360,
+                  "Total": 360,
+                  "Sequence": 17,
+                  "Amount": 11,
+                  "Generation": 1,
+                  "Token": "TEST_LEASE_0516"
+                },
+                "StarterHatched": false,
+                "Receipts": [],
+                "Placements": [],
+                "SchemaVersion": 1,
+                "Coins": 460,
+                "Writer": {
+                  "Released": true,
+                  "LeaseExpiresAt": 0,
+                  "Token": "TEST_LEASE_0516",
+                  "Generation": 1
+                },
+                "StarterEggAvailable": true,
+                "Creatures": [],
+                "Revision": 8
+              },
+              "Review_-640004": {
+                "IncomeLedger": {
+                  "Applied": 360,
+                  "Total": 360,
+                  "Sequence": 17,
+                  "Amount": 14,
+                  "Generation": 1,
+                  "Token": "TEST_LEASE_0517"
+                },
+                "StarterHatched": false,
+                "Receipts": [],
+                "Placements": [],
+                "SchemaVersion": 1,
+                "Coins": 460,
+                "Writer": {
+                  "Released": true,
+                  "LeaseExpiresAt": 0,
+                  "Token": "TEST_LEASE_0517",
+                  "Generation": 1
+                },
+                "StarterEggAvailable": true,
+                "Creatures": [],
+                "Revision": 8
+              },
+              "Review_-660004": {
+                "IncomeLedger": {
+                  "Applied": 360,
+                  "Total": 360,
+                  "Sequence": 17,
+                  "Amount": 13,
+                  "Generation": 1,
+                  "Token": "TEST_LEASE_0518"
+                },
+                "StarterHatched": false,
+                "Receipts": [],
+                "Placements": [],
+                "SchemaVersion": 1,
+                "Coins": 460,
+                "Writer": {
+                  "Released": true,
+                  "LeaseExpiresAt": 0,
+                  "Token": "TEST_LEASE_0518",
+                  "Generation": 1
+                },
+                "StarterEggAvailable": true,
+                "Creatures": [],
+                "Revision": 8
+              },
+              "Review_-630004": {
+                "IncomeLedger": {
+                  "Applied": 360,
+                  "Total": 360,
+                  "Sequence": 17,
+                  "Amount": 15,
+                  "Generation": 1,
+                  "Token": "TEST_LEASE_0519"
+                },
+                "StarterHatched": false,
+                "Receipts": [],
+                "Placements": [],
+                "Coins": 460,
+                "SchemaVersion": 1,
+                "Writer": {
+                  "Released": true,
+                  "LeaseExpiresAt": 0,
+                  "Token": "TEST_LEASE_0519",
+                  "Generation": 1
+                },
+                "Creatures": [],
+                "StarterEggAvailable": true,
+                "Revision": 9
+              }
+            },
+            "calls": [
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-640004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-610004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-660004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-670004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-650004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              },
+              {
+                "callbacks": 1,
+                "method": "UpdateAsync",
+                "key": "Review_-630004"
+              }
+            ],
+            "users": {
+              "Review_-610004": [],
+              "Review_-650004": [],
+              "Review_-670004": [],
+              "Review_-640004": [],
+              "Review_-660004": [],
+              "Review_-630004": []
+            },
+            "metadata": {
+              "Review_-610004": [],
+              "Review_-650004": [],
+              "Review_-670004": [],
+              "Review_-640004": [],
+              "Review_-660004": [],
+              "Review_-630004": []
+            }
+          },
+          "template": "NativeTemplate",
+          "stored": {
+            "IncomeLedger": {
+              "Applied": 360,
+              "Total": 360,
+              "Sequence": 17,
+              "Amount": 15,
+              "Generation": 1,
+              "Token": "TEST_LEASE_0514"
+            },
+            "StarterHatched": false,
+            "Receipts": [],
+            "Placements": [],
+            "Coins": 460,
+            "SchemaVersion": 1,
+            "Writer": {
+              "Released": true,
+              "LeaseExpiresAt": 0,
+              "Token": "TEST_LEASE_0514",
+              "Generation": 1
+            },
+            "Creatures": [],
+            "StarterEggAvailable": true,
+            "Revision": 9
+          }
+        },
+        {
+          "total": 0,
+          "scheduler": {
+            "Completed": false,
+            "ActiveWorkers": 0,
+            "Accepted": false,
+            "Profiles": 0,
+            "Entries": []
+          },
+          "calls": 0,
+          "coins": 100,
+          "credits": 0,
+          "checkpoints": 0,
+          "queuedWorkers": 0
+        }
+      ],
+      "group": "Production",
+      "status": "pass"
+    }
+  ],
+  "rawSha256": "F5E2EB63D6A3FA73F5DE0C39204CC7DF98FF50525DD3001257D259487E63A6DF"
+}

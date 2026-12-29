@@ -1,0 +1,47 @@
+{
+  "studios": [
+    {
+      "studio_id": "6fa3d359-f44b-472f-854d-1fd34876e734",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"ApiSetting\":\"unreadable\",\"CreatorId\":0,\"IsStudio\":true,\"GameId\":0,\"PlaceId\":0,\"ApiSettingReadable\":false}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "studio_id": "36da977e-e125-412d-8f88-fd060fb58218",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"ApiSetting\":\"unreadable\",\"CreatorId\":0,\"IsStudio\":true,\"GameId\":0,\"PlaceId\":0,\"ApiSettingReadable\":false}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "studio_id": "7181854c-f17a-4d72-a04e-f7ef9f3df97c",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"ApiSetting\":\"unreadable\",\"CreatorId\":0,\"IsStudio\":true,\"GameId\":0,\"PlaceId\":0,\"ApiSettingReadable\":false}"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ],
+  "permissions": {
+    "error": "PLACE_NOT_PUBLISHED",
+    "studio_id": "cc39f905-8da3-4ca1-9108-95dd7da94c0b"
+  },
+  "backendRequestsMade": 0,
+  "settingsChanged": false,
+  "published": false
+}

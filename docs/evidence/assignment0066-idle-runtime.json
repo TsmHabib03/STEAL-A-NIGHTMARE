@@ -1,0 +1,41 @@
+{
+  "hatch": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"before\":{\"Ok\":true,\"State\":{\"Plot\":\"Plot_01\",\"Revision\":0,\"StarterHatched\":false,\"Rate\":0,\"Coins\":100,\"Placements\":[],\"Creatures\":[],\"StarterEggAvailable\":true,\"Ready\":true}},\"hatch\":{\"Ok\":true,\"Message\":\"Starter Egg hatched. Your guaranteed Common Tucklet is ready.\",\"State\":{\"Plot\":\"Plot_01\",\"Revision\":1,\"StarterHatched\":true,\"Rate\":0,\"Coins\":0,\"Placements\":[],\"Creatures\":[{\"Id\":\"C00000001_12314797418\",\"SpeciesId\":\"NM001\",\"Bound\":true}],\"StarterEggAvailable\":false,\"Ready\":true}}}"
+      }
+    ],
+    "isError": false
+  },
+  "placement": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"Ok\":true,\"Message\":\"Tucklet placed. It now earns 1 Dream Coin per second.\",\"State\":{\"Plot\":\"Plot_01\",\"Revision\":2,\"StarterHatched\":true,\"Rate\":1,\"Coins\":0,\"Placements\":[\"C00000001_12314797418\"],\"Creatures\":[{\"Id\":\"C00000001_12314797418\",\"SpeciesId\":\"NM001\",\"Bound\":true,\"Slot\":1}],\"StarterEggAvailable\":false,\"Ready\":true}}"
+      }
+    ],
+    "isError": false
+  },
+  "start": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"Status\":\"Running\",\"Result\":{\"Keyframes\":97,\"AnimationReferences\":[],\"LocalRegistrationOnly\":true,\"PoseData\":{\"Puff\":{\"Count\":97,\"MaximumDelta\":3.552713678800501e-15},\"Corner_R\":{\"Count\":97,\"MaximumDelta\":0},\"Carry\":{\"Count\":97,\"MaximumDelta\":0},\"Corner_L\":{\"Count\":97,\"MaximumDelta\":0},\"Root\":{\"Count\":97,\"MaximumDelta\":0}},\"OriginalDisplays\":[{\"Bounds\":[4.980000019073486,3.010000228881836,3.406787633895874],\"Path\":\"Workspace.Displayed_C00000001_12314797418\",\"Gap\":0,\"Tracks\":[]}],\"Bones\":[\"Root\",\"Puff\",\"Corner_L\",\"Corner_R\",\"Carry\"],\"Parts\":[{\"Anchored\":true,\"Massless\":false,\"Name\":\"NM001_Tucklet_v003.001\",\"CanCollide\":false}],\"MissingPoseTargets\":[],\"SavedLoop\":true,\"SavedPriority\":\"Enum.AnimationPriority.Action\",\"SampleCount\":0,\"BoneMaximumDelta\":[],\"ReplicationVerified\":false}}"
+      }
+    ],
+    "isError": false
+  },
+  "playback": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"Status\":\"Complete\",\"Result\":{\"Keyframes\":97,\"AnimationReferences\":[],\"LocalRegistrationOnly\":true,\"Elapsed\":4.26281889999882,\"OriginalDisplays\":[{\"Bounds\":[4.980000019073486,3.010000228881836,3.406787633895874],\"Path\":\"Workspace.Displayed_C00000001_12314797418\",\"Gap\":0,\"Tracks\":[]}],\"PoseData\":{\"Puff\":{\"Count\":97,\"MaximumDelta\":3.552713678800501e-15},\"Corner_R\":{\"Count\":97,\"MaximumDelta\":0},\"Carry\":{\"Count\":97,\"MaximumDelta\":0},\"Corner_L\":{\"Count\":97,\"MaximumDelta\":0},\"Root\":{\"Count\":97,\"MaximumDelta\":0}},\"Parts\":[{\"Anchored\":true,\"Massless\":false,\"Name\":\"NM001_Tucklet_v003.001\",\"CanCollide\":false}],\"Bones\":[\"Root\",\"Puff\",\"Corner_L\",\"Corner_R\",\"Carry\"],\"SavedPriority\":\"Enum.AnimationPriority.Action\",\"Tracks\":[{\"Time\":0.3333324193954468,\"Length\":3.999999761581421,\"Looped\":true,\"Priority\":\"Enum.AnimationPriority.Idle\",\"Playing\":true}],\"SavedLoop\":true,\"MissingPoseTargets\":[],\"SampleCount\":256,\"BoneMaximumDelta\":{\"Puff\":0,\"Corner_R\":0,\"Corner_L\":0,\"Root\":0,\"Carry\":0},\"ReplicationVerified\":false}}"
+      }
+    ],
+    "isError": false
+  },
+  "probe": "tests/persistence-closure/IdleProbe.lua",
+  "sourceAssetModified": false,
+  "published": false
+}
